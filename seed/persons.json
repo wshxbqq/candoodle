@@ -1,0 +1,7151 @@
+[
+ {
+  "person": "比尔·盖茨",
+  "scope": "微软创始人",
+  "birthYear": 1955,
+  "birthplace": "美国西雅图",
+  "profile": "beat",
+  "rhythm": "user",
+  "chartOnly": false,
+  "initialScore": 100,
+  "phases": [
+   {
+    "name": "创业",
+    "glyph": "创",
+    "role": "程序员"
+   },
+   {
+    "name": "首富",
+    "glyph": "富",
+    "role": "微软掌门"
+   },
+   {
+    "name": "慈善",
+    "glyph": "善",
+    "role": "基金会"
+   }
+  ],
+  "sources": {
+   "百科": "https://en.wikipedia.org/wiki/Bill_Gates"
+  },
+  "events": [
+   {
+    "year": 1955,
+    "phase": "创业",
+    "label": "出生",
+    "title": "盖茨生于西雅图",
+    "detail": "1955 年生于美国西雅图。",
+    "close": 100,
+    "beats": 4
+   },
+   {
+    "year": 1968,
+    "phase": "创业",
+    "label": "湖畔中学",
+    "title": "第一次接触计算机",
+    "detail": "在湖畔中学，他第一次用上计算机。",
+    "close": 130,
+    "beats": 4
+   },
+   {
+    "year": 1973,
+    "phase": "创业",
+    "label": "考入哈佛",
+    "title": "进入哈佛大学",
+    "detail": "1973 年考入哈佛。",
+    "close": 160,
+    "beats": 4
+   },
+   {
+    "year": 1975,
+    "phase": "创业",
+    "label": "创办微软",
+    "title": "与艾伦创立微软",
+    "detail": "1975 年，他和保罗·艾伦创办微软。",
+    "close": 260,
+    "beats": 4
+   },
+   {
+    "year": 1980,
+    "phase": "创业",
+    "label": "IBM PC",
+    "title": "拿下 DOS 合同",
+    "detail": "为 IBM PC 提供操作系统，微软起飞。",
+    "close": 380,
+    "beats": 4
+   },
+   {
+    "year": 1985,
+    "phase": "创业",
+    "label": "Windows 1.0",
+    "title": "图形界面",
+    "detail": "Windows 1.0 发布。",
+    "close": 450,
+    "beats": 4
+   },
+   {
+    "year": 1986,
+    "phase": "首富",
+    "label": "微软上市",
+    "title": "纳斯达克上市",
+    "detail": "1986 年微软上市，他成为亿万富翁。",
+    "close": 480,
+    "beats": 4
+   },
+   {
+    "year": 1990,
+    "phase": "首富",
+    "label": "Windows 3.0",
+    "title": "销量爆发",
+    "detail": "Windows 3.0 大卖，微软进入黄金期。",
+    "close": 520,
+    "beats": 4
+   },
+   {
+    "year": 1994,
+    "phase": "首富",
+    "label": "结婚",
+    "title": "与梅琳达结婚",
+    "detail": "1994 年与梅琳达结婚。",
+    "close": 560,
+    "beats": 4
+   },
+   {
+    "year": 1995,
+    "phase": "首富",
+    "label": "Windows 95",
+    "title": "成为世界首富",
+    "detail": "Windows 95 发布，他成为世界首富。",
+    "close": 700,
+    "beats": 4
+   },
+   {
+    "year": 1998,
+    "phase": "首富",
+    "label": "反垄断诉讼",
+    "title": "美国政府起诉",
+    "detail": "美国司法部对微软提起反垄断诉讼。",
+    "close": 600,
+    "beats": 4
+   },
+   {
+    "year": 2000,
+    "phase": "首富",
+    "label": "盖茨基金会",
+    "title": "转向慈善",
+    "detail": "2000 年，盖茨基金会成立。",
+    "close": 650,
+    "beats": 4
+   },
+   {
+    "year": 2008,
+    "phase": "首富",
+    "label": "退出微软日常",
+    "title": "全职慈善",
+    "detail": "2008 年，他退出微软日常管理。",
+    "close": 680,
+    "beats": 4
+   },
+   {
+    "year": 2014,
+    "phase": "慈善",
+    "label": "交棒纳德拉",
+    "title": "萨提亚接任 CEO",
+    "detail": "2014 年，萨提亚·纳德拉接任微软 CEO。",
+    "close": 700,
+    "beats": 4
+   },
+   {
+    "year": 2020,
+    "phase": "慈善",
+    "label": "退出董事会",
+    "title": "专注慈善",
+    "detail": "2020 年，他退出微软董事会。",
+    "close": 700,
+    "beats": 4
+   },
+   {
+    "year": 2021,
+    "phase": "慈善",
+    "label": "离婚",
+    "title": "与梅琳达分手",
+    "detail": "2021 年，他与梅琳达宣布离婚。",
+    "close": 600,
+    "beats": 4
+   },
+   {
+    "year": 2024,
+    "phase": "慈善",
+    "label": "AI 与慈善",
+    "title": "继续投资",
+    "detail": "他继续投资 AI 与全球健康。",
+    "close": 650,
+    "beats": 4
+   },
+   {
+    "year": 2025,
+    "phase": "慈善",
+    "label": "基金会",
+    "title": "慈善继续",
+    "detail": "盖茨基金会继续运作。",
+    "close": 680,
+    "beats": 4
+   }
+  ],
+  "neonEnding": true
+ },
+ {
+  "person": "曹操",
+  "scope": "魏武帝 · 乱世枭雄",
+  "birthYear": 155,
+  "birthplace": "沛国谯县",
+  "profile": "beat",
+  "rhythm": "user",
+  "chartOnly": false,
+  "initialScore": 100,
+  "phases": [
+   {
+    "name": "洛阳",
+    "glyph": "洛",
+    "role": "宦官之后"
+   },
+   {
+    "name": "兖州",
+    "glyph": "兖",
+    "role": "兖州牧"
+   },
+   {
+    "name": "许都",
+    "glyph": "相",
+    "role": "汉丞相"
+   },
+   {
+    "name": "魏",
+    "glyph": "魏",
+    "role": "魏王"
+   }
+  ],
+  "sources": {
+   "三国志": "https://zh.wikisource.org/wiki/三國志"
+  },
+  "events": [
+   {
+    "year": 155,
+    "phase": "洛阳",
+    "label": "谯县出生",
+    "title": "生于沛国谯县",
+    "detail": "生于沛国谯县，父曹嵩为宦官养子。",
+    "close": 100,
+    "beats": 4
+   },
+   {
+    "year": 174,
+    "phase": "洛阳",
+    "label": "举孝廉",
+    "title": "举孝廉，任洛阳北部尉",
+    "detail": "举孝廉，任洛阳北部尉，设五色棒。",
+    "close": 120,
+    "beats": 4
+   },
+   {
+    "year": 178,
+    "phase": "洛阳",
+    "label": "免官回乡",
+    "title": "受宋奇案牵连免官",
+    "detail": "受宋奇案牵连免官，回乡闲居。",
+    "close": 130,
+    "beats": 4
+   },
+   {
+    "year": 184,
+    "phase": "兖州",
+    "label": "黄巾起",
+    "title": "任骑都尉，迁济南相",
+    "detail": "黄巾起，任骑都尉，迁济南相，整肃吏治。",
+    "close": 165,
+    "beats": 4
+   },
+   {
+    "year": 189,
+    "phase": "兖州",
+    "label": "陈留起兵",
+    "title": "陈留起兵讨董卓",
+    "detail": "散家财，陈留起兵讨董卓。",
+    "close": 195,
+    "beats": 4
+   },
+   {
+    "year": 192,
+    "phase": "兖州",
+    "label": "收青州兵",
+    "title": "收编青州黄巾",
+    "detail": "收编青州黄巾三十万，实力大增。",
+    "close": 235,
+    "beats": 4
+   },
+   {
+    "year": 196,
+    "phase": "许都",
+    "label": "迎献帝都许",
+    "title": "迎汉献帝都许",
+    "detail": "迎汉献帝都许，挟天子以令诸侯。",
+    "close": 320,
+    "beats": 4
+   },
+   {
+    "year": 197,
+    "phase": "许都",
+    "label": "宛城之败",
+    "title": "宛城兵败，长子阵亡",
+    "detail": "张绣降而复叛，典韦、曹昂战死。",
+    "close": 285,
+    "beats": 4
+   },
+   {
+    "year": 198,
+    "phase": "许都",
+    "label": "下邳擒吕布",
+    "title": "下邳擒杀吕布",
+    "detail": "水淹下邳，擒杀吕布。",
+    "close": 330,
+    "beats": 4
+   },
+   {
+    "year": 200,
+    "phase": "许都",
+    "label": "官渡之战",
+    "title": "官渡以少胜多",
+    "detail": "官渡以少胜多，大破袁绍。",
+    "close": 480,
+    "beats": 4
+   },
+   {
+    "year": 202,
+    "phase": "许都",
+    "label": "击破袁氏",
+    "title": "击破袁谭袁尚",
+    "detail": "击破袁谭、袁尚，河北平定。",
+    "close": 520,
+    "beats": 4
+   },
+   {
+    "year": 207,
+    "phase": "许都",
+    "label": "白狼山",
+    "title": "白狼山破乌桓",
+    "detail": "白狼山破乌桓，辽东归附。",
+    "close": 550,
+    "beats": 4
+   },
+   {
+    "year": 208,
+    "phase": "许都",
+    "label": "赤壁之战",
+    "title": "赤壁大败",
+    "detail": "赤壁大败，统一天下之势受挫。",
+    "close": 260,
+    "beats": 4
+   },
+   {
+    "year": 211,
+    "phase": "许都",
+    "label": "潼关破马超",
+    "title": "潼关破马超",
+    "detail": "潼关破马超，平定关中。",
+    "close": 320,
+    "beats": 4
+   },
+   {
+    "year": 213,
+    "phase": "魏",
+    "label": "封魏公",
+    "title": "封魏公，建社稷",
+    "detail": "封魏公，建魏国社稷。",
+    "close": 370,
+    "beats": 4
+   },
+   {
+    "year": 215,
+    "phase": "魏",
+    "label": "取汉中",
+    "title": "西征张鲁，取汉中",
+    "detail": "西征张鲁，张鲁降，得汉中。",
+    "close": 420,
+    "beats": 4
+   },
+   {
+    "year": 216,
+    "phase": "魏",
+    "label": "进爵魏王",
+    "title": "进爵魏王",
+    "detail": "进爵魏王，位极人臣。",
+    "close": 430,
+    "beats": 4
+   },
+   {
+    "year": 219,
+    "phase": "魏",
+    "label": "汉中失守",
+    "title": "夏侯渊战死，撤出汉中",
+    "detail": "刘备攻汉中，夏侯渊战死，曹操撤出汉中。",
+    "close": 370,
+    "beats": 4
+   },
+   {
+    "year": 219,
+    "phase": "魏",
+    "label": "襄樊告急",
+    "title": "关羽水淹七军",
+    "detail": "关羽水淹七军，樊城告急。",
+    "close": 300,
+    "beats": 4
+   },
+   {
+    "year": 219,
+    "phase": "魏",
+    "label": "关羽败亡",
+    "title": "联合孙权，关羽败亡",
+    "detail": "联合孙权，关羽败走麦城。",
+    "close": 350,
+    "beats": 4
+   },
+   {
+    "year": 220,
+    "phase": "魏",
+    "label": "病逝洛阳",
+    "title": "病逝洛阳",
+    "detail": "病逝洛阳，遗令薄葬。",
+    "close": 340,
+    "beats": 4
+   }
+  ]
+ },
+ {
+  "person": "范冰冰",
+  "birthYear": 1981,
+  "birthplace": "山东青岛",
+  "scope": "从范爷顶流到一夜塌房",
+  "initialScore": 100,
+  "profile": "beat",
+  "phases": [
+   {
+    "name": "起步",
+    "glyph": "起",
+    "role": "演员"
+   },
+   {
+    "name": "登顶",
+    "glyph": "顶",
+    "role": "顶流 · 范爷"
+   },
+   {
+    "name": "塌房",
+    "glyph": "塌",
+    "role": "涉税停摆"
+   },
+   {
+    "name": "海外",
+    "glyph": "海",
+    "role": "海外复出"
+   }
+  ],
+  "events": [
+   {
+    "year": 1981,
+    "phase": "起步",
+    "label": "出生",
+    "title": "生于山东青岛",
+    "detail": "1981 年 9 月 16 日出生在青岛的海军家庭，六岁随父母搬到烟台。",
+    "close": 100,
+    "beats": 4
+   },
+   {
+    "year": 1998,
+    "phase": "起步",
+    "label": "还珠金锁",
+    "title": "《还珠格格》金锁走红",
+    "detail": "丫鬟金锁让她被全华语圈记住。",
+    "close": 150,
+    "beats": 4
+   },
+   {
+    "year": 2004,
+    "phase": "起步",
+    "label": "百花影后",
+    "title": "《手机》获百花奖最佳女演员",
+    "detail": "冯小刚《手机》拿下年度票房冠军，也把她送上影后。",
+    "close": 230,
+    "beats": 4
+   },
+   {
+    "year": 2007,
+    "phase": "登顶",
+    "label": "自立门户",
+    "title": "离开华谊成立个人工作室",
+    "detail": "单飞第一年拍八部电影，《苹果》入围柏林主竞赛。",
+    "close": 280,
+    "beats": 4
+   },
+   {
+    "year": 2010,
+    "phase": "登顶",
+    "label": "东京影后·龙袍",
+    "title": "《观音山》东京影后，戛纳龙袍出圈",
+    "detail": "东京封后同年，戛纳龙袍把「范爷」叫响。",
+    "close": 400,
+    "beats": 4
+   },
+   {
+    "year": 2013,
+    "phase": "登顶",
+    "label": "福布斯第一",
+    "title": "福布斯中国名人榜收入第一",
+    "detail": "2013–2017 连续五年蝉联名人榜收入榜首。",
+    "close": 520,
+    "beats": 4
+   },
+   {
+    "year": 2014,
+    "phase": "登顶",
+    "label": "武媚娘",
+    "title": "自制《武媚娘传奇》演武则天",
+    "detail": "八年筹备、亲自制片，演唯一女皇帝。",
+    "close": 600,
+    "beats": 4
+   },
+   {
+    "year": 2015,
+    "phase": "登顶",
+    "label": "「我们」",
+    "title": "与李晨公开恋情",
+    "detail": "一句「我们」官宣，热度登顶。",
+    "close": 640,
+    "beats": 2
+   },
+   {
+    "year": 2016,
+    "phase": "登顶",
+    "label": "潘金莲影后",
+    "title": "《我不是潘金莲》圣塞巴斯蒂安影后",
+    "detail": "银贝壳+金鸡双影后，演技获国际认可。",
+    "close": 740,
+    "beats": 4
+   },
+   {
+    "year": 2017,
+    "phase": "登顶",
+    "label": "戛纳评委",
+    "title": "任戛纳评委、入选 Time100",
+    "detail": "从红毯明星坐到评委席，影响力顶点。",
+    "close": 820,
+    "beats": 4
+   },
+   {
+    "year": 2018,
+    "phase": "塌房",
+    "label": "阴阳合同风波",
+    "title": "崔永元爆料，税务立案调查",
+    "detail": "6月 3 日税务机关宣布对其涉税问题立案。",
+    "close": 470,
+    "beats": 6
+   },
+   {
+    "year": 2018,
+    "phase": "塌房",
+    "label": "8.83 亿与道歉",
+    "title": "新华社通报补税罚款约 8.83 亿",
+    "detail": "10 月 3 日通报当天发道歉信；内地市场就此丢失。",
+    "close": 140,
+    "beats": 6
+   },
+   {
+    "year": 2019,
+    "phase": "塌房",
+    "label": "分手与停摆",
+    "title": "与李晨分手，作品被撤档换脸",
+    "detail": "「我们不再是我们」；最大的一块市场没了。",
+    "close": 100,
+    "beats": 4
+   },
+   {
+    "year": 2020,
+    "phase": "海外",
+    "label": "美妆自救",
+    "title": "Fan Beauty 与海外代言维持曝光",
+    "detail": "内地受限，靠美妆品牌与海外活动还罚款；起色有限。",
+    "close": 120,
+    "beats": 4
+   },
+   {
+    "year": 2021,
+    "phase": "海外",
+    "label": "品牌与海外封面",
+    "title": "Fan Beauty 破 3 亿、登海外杂志封面",
+    "detail": "GMV 破 3 亿，但内地作品仍难上映；回升很小。",
+    "close": 135,
+    "beats": 4
+   },
+   {
+    "year": 2022,
+    "phase": "海外",
+    "label": "好莱坞与釜山",
+    "title": "《355》上映、客串韩剧《Insider》",
+    "detail": "好莱坞与韩剧露脸、釜山获奖；仍是海外小步，内地缺席。",
+    "close": 145,
+    "beats": 4
+   },
+   {
+    "year": 2023,
+    "phase": "海外",
+    "label": "绿夜回归",
+    "title": "《绿夜》柏林全景单元回归银幕",
+    "detail": "五年后首部主演作品亮相柏林；只是海外小步回暖。",
+    "close": 155,
+    "beats": 4
+   },
+   {
+    "year": 2024,
+    "phase": "海外",
+    "label": "内地仍受限",
+    "title": "旧作回顾展映，新作仍难上映",
+    "detail": "两部旧作首次内地回顾展映；最大市场依旧缺席。",
+    "close": 145,
+    "beats": 4
+   },
+   {
+    "year": 2025,
+    "phase": "海外",
+    "label": "金马影后",
+    "title": "《地母》获第 62 届金马最佳女主角",
+    "detail": "电话连线领奖、内地消息被限；努力难补内地缺口。",
+    "close": 180,
+    "beats": 4
+   },
+   {
+    "year": 2026,
+    "phase": "海外",
+    "label": "海外回看",
+    "title": "海外影展活跃，内地仍受限",
+    "detail": "曲线停在低位：海外再努力，也补不回最大市场。",
+    "beats": 4
+   }
+  ],
+  "chartOnly": false,
+  "sources": {
+   "百科": "https://en.wikipedia.org/wiki/Fan_Bingbing",
+   "名利场": "https://www.vanityfair.com/hollywood/2019/03/the-untold-story-disappearance-of-fan-bingbing-worlds-biggest-movie-star",
+   "银幕": "https://www.screendaily.com/news/a-foggy-tale-wins-multiple-prizes-including-best-film-at-taiwans-golden-horse-awards/5211257.article"
+  },
+  "rhythm": "user"
+ },
+ {
+  "person": "梵高",
+  "scope": "后印象派画家",
+  "birthYear": 1853,
+  "birthplace": "荷兰津德尔特",
+  "profile": "beat",
+  "rhythm": "user",
+  "chartOnly": false,
+  "initialScore": 100,
+  "phases": [
+   {
+    "name": "荷兰",
+    "glyph": "荷",
+    "role": "画商学徒"
+   },
+   {
+    "name": "巴黎",
+    "glyph": "巴",
+    "role": "巴黎画家"
+   },
+   {
+    "name": "阿尔勒",
+    "glyph": "阿",
+    "role": "黄房子"
+   },
+   {
+    "name": "圣雷米",
+    "glyph": "圣",
+    "role": "病中画家"
+   }
+  ],
+  "sources": {
+   "梵高": "https://zh.wikipedia.org/wiki/梵高"
+  },
+  "events": [
+   {
+    "year": 1853,
+    "phase": "荷兰",
+    "label": "津德尔特出生",
+    "title": "生于荷兰津德尔特",
+    "detail": "生于荷兰津德尔特，父亲是牧师。",
+    "close": 100,
+    "beats": 4
+   },
+   {
+    "year": 1869,
+    "phase": "荷兰",
+    "label": "画店学徒",
+    "title": "在海牙画店做学徒",
+    "detail": "在海牙古比尔画店做学徒。",
+    "close": 115,
+    "beats": 4
+   },
+   {
+    "year": 1873,
+    "phase": "荷兰",
+    "label": "伦敦失恋",
+    "title": "伦敦分店，初恋被拒",
+    "detail": "调往伦敦分店，求婚被拒，日渐孤僻。",
+    "close": 105,
+    "beats": 4
+   },
+   {
+    "year": 1876,
+    "phase": "荷兰",
+    "label": "英国教书",
+    "title": "在拉姆斯盖特教书",
+    "detail": "在英国拉姆斯盖特教书、任牧师助手。",
+    "close": 98,
+    "beats": 4
+   },
+   {
+    "year": 1879,
+    "phase": "荷兰",
+    "label": "博里纳日传教",
+    "title": "矿区传教被解职",
+    "detail": "在博里纳日矿区传教，同年被教会解职。",
+    "close": 95,
+    "beats": 4
+   },
+   {
+    "year": 1880,
+    "phase": "荷兰",
+    "label": "决心画画",
+    "title": "决心做画家",
+    "detail": "决心做画家，开始系统学画。",
+    "close": 130,
+    "beats": 4
+   },
+   {
+    "year": 1881,
+    "phase": "荷兰",
+    "label": "海牙学画",
+    "title": "随莫夫学画",
+    "detail": "在海牙随表姐夫莫夫学画。",
+    "close": 150,
+    "beats": 4
+   },
+   {
+    "year": 1882,
+    "phase": "荷兰",
+    "label": "与西恩同居",
+    "title": "与西恩同居，遭家庭反对",
+    "detail": "与怀孕的妓女西恩同居，遭家庭反对。",
+    "close": 140,
+    "beats": 4
+   },
+   {
+    "year": 1885,
+    "phase": "荷兰",
+    "label": "吃土豆的人",
+    "title": "完成《吃土豆的人》",
+    "detail": "完成《吃土豆的人》，色调暗沉。",
+    "close": 210,
+    "beats": 4
+   },
+   {
+    "year": 1886,
+    "phase": "巴黎",
+    "label": "到巴黎",
+    "title": "到巴黎，遇印象派",
+    "detail": "到巴黎，接触印象派与浮世绘。",
+    "close": 270,
+    "beats": 4
+   },
+   {
+    "year": 1887,
+    "phase": "巴黎",
+    "label": "向日葵系列",
+    "title": "画向日葵系列",
+    "detail": "在巴黎画向日葵系列，色彩转亮。",
+    "close": 300,
+    "beats": 4
+   },
+   {
+    "year": 1888,
+    "phase": "阿尔勒",
+    "label": "阿尔勒",
+    "title": "南下阿尔勒，租黄房子",
+    "detail": "南下阿尔勒，租下黄房子。",
+    "close": 330,
+    "beats": 4
+   },
+   {
+    "year": 1888,
+    "phase": "阿尔勒",
+    "label": "高更到来",
+    "title": "高更到来，同住又争吵",
+    "detail": "高更到来，两人同住又争吵。",
+    "close": 370,
+    "beats": 4
+   },
+   {
+    "year": 1888,
+    "phase": "阿尔勒",
+    "label": "割耳",
+    "title": "割下左耳",
+    "detail": "割下左耳，高更离开。",
+    "close": 170,
+    "beats": 4
+   },
+   {
+    "year": 1889,
+    "phase": "圣雷米",
+    "label": "入圣雷米",
+    "title": "入圣雷米精神病院",
+    "detail": "自愿入圣雷米精神病院。",
+    "close": 150,
+    "beats": 4
+   },
+   {
+    "year": 1889,
+    "phase": "圣雷米",
+    "label": "星月夜",
+    "title": "画出《星月夜》",
+    "detail": "在病院画出《星月夜》。",
+    "close": 300,
+    "beats": 4
+   },
+   {
+    "year": 1890,
+    "phase": "圣雷米",
+    "label": "奥维尔",
+    "title": "移居奥维尔",
+    "detail": "移居奥维尔，接受加歇医生照料。",
+    "close": 260,
+    "beats": 4
+   },
+   {
+    "year": 1890,
+    "phase": "圣雷米",
+    "label": "麦田群鸦",
+    "title": "画《麦田群鸦》",
+    "detail": "画《麦田群鸦》，情绪急转直下。",
+    "close": 280,
+    "beats": 4
+   },
+   {
+    "year": 1890,
+    "phase": "圣雷米",
+    "label": "去世",
+    "title": "中枪身亡",
+    "detail": "中枪身亡，年仅三十七岁。",
+    "close": 120,
+    "beats": 4
+   }
+  ]
+ },
+ {
+  "person": "韩信",
+  "scope": "兵仙 · 淮阴侯",
+  "birthYear": -231,
+  "birthplace": "淮阴",
+  "profile": "beat",
+  "rhythm": "user",
+  "chartOnly": false,
+  "initialScore": 100,
+  "phases": [
+   {
+    "name": "淮阴",
+    "glyph": "淮",
+    "role": "落魄少年"
+   },
+   {
+    "name": "楚汉",
+    "glyph": "楚",
+    "role": "汉军大将"
+   },
+   {
+    "name": "王侯",
+    "glyph": "王",
+    "role": "齐王 · 楚王"
+   },
+   {
+    "name": "末路",
+    "glyph": "末",
+    "role": "淮阴侯"
+   }
+  ],
+  "sources": {
+   "百科": "https://zh.wikipedia.org/wiki/韩信"
+  },
+  "events": [
+   {
+    "year": -231,
+    "phase": "淮阴",
+    "label": "出生",
+    "title": "韩信生于淮阴",
+    "detail": "韩信生于淮阴，家贫无行。",
+    "close": 100,
+    "beats": 4
+   },
+   {
+    "year": -220,
+    "phase": "淮阴",
+    "label": "漂母饭信",
+    "title": "漂母分饭给他",
+    "detail": "他在城下钓鱼，漂母一连几十天分饭给他。",
+    "close": 120,
+    "beats": 4
+   },
+   {
+    "year": -215,
+    "phase": "淮阴",
+    "label": "胯下之辱",
+    "title": "受市井少年羞辱",
+    "detail": "市井少年逼他从胯下爬过，他忍了。",
+    "close": 90,
+    "beats": 4
+   },
+   {
+    "year": -209,
+    "phase": "淮阴",
+    "label": "投项梁",
+    "title": "投奔项梁起义军",
+    "detail": "他投项梁，项梁死后归项羽，只做郎中。",
+    "close": 130,
+    "beats": 4
+   },
+   {
+    "year": -206,
+    "phase": "楚汉",
+    "label": "投刘邦",
+    "title": "转投刘邦，仍不受用",
+    "detail": "他转投刘邦，起初也不被重用，连夜出走。",
+    "close": 160,
+    "beats": 4
+   },
+   {
+    "year": -206,
+    "phase": "楚汉",
+    "label": "萧何月下追韩信",
+    "title": "萧何把他追回来",
+    "detail": "萧何连夜追回韩信，力劝刘邦重用。",
+    "close": 220,
+    "beats": 4
+   },
+   {
+    "year": -206,
+    "phase": "楚汉",
+    "label": "登坛拜将",
+    "title": "被拜为大将",
+    "detail": "刘邦设坛拜将，把全军交给他。",
+    "close": 320,
+    "beats": 4
+   },
+   {
+    "year": -206,
+    "phase": "楚汉",
+    "label": "暗度陈仓",
+    "title": "还定三秦",
+    "detail": "明修栈道、暗度陈仓，汉军杀回关中。",
+    "close": 420,
+    "beats": 4
+   },
+   {
+    "year": -205,
+    "phase": "楚汉",
+    "label": "破魏豹",
+    "title": "声东击西破魏",
+    "detail": "木罂渡河，声东击西，破魏豹。",
+    "close": 460,
+    "beats": 4
+   },
+   {
+    "year": -204,
+    "phase": "楚汉",
+    "label": "背水一战",
+    "title": "井陉破赵",
+    "detail": "背水列阵，置之死地而后生，破赵二十万。",
+    "close": 560,
+    "beats": 4
+   },
+   {
+    "year": -204,
+    "phase": "楚汉",
+    "label": "灭代",
+    "title": "北上灭代",
+    "detail": "破代之后，再与赵军决战井陉。",
+    "close": 500,
+    "beats": 4
+   },
+   {
+    "year": -203,
+    "phase": "楚汉",
+    "label": "潍水破齐",
+    "title": "水淹齐楚联军",
+    "detail": "潍水之战，他借水势大破齐楚联军。",
+    "close": 650,
+    "beats": 4
+   },
+   {
+    "year": -203,
+    "phase": "楚汉",
+    "label": "封齐王",
+    "title": "请封齐王",
+    "detail": "他拿下齐地，被立为齐王。",
+    "close": 720,
+    "beats": 4
+   },
+   {
+    "year": -202,
+    "phase": "楚汉",
+    "label": "垓下十面埋伏",
+    "title": "围项羽于垓下",
+    "detail": "十面埋伏，四面楚歌，项羽自刎乌江。",
+    "close": 800,
+    "beats": 4
+   },
+   {
+    "year": -202,
+    "phase": "王侯",
+    "label": "封楚王",
+    "title": "改封楚王",
+    "detail": "天下已定，刘邦改封他为楚王。",
+    "close": 820,
+    "beats": 4
+   },
+   {
+    "year": -201,
+    "phase": "王侯",
+    "label": "贬淮阴侯",
+    "title": "被夺兵权",
+    "detail": "有人告他谋反，刘邦把他贬为淮阴侯。",
+    "close": 480,
+    "beats": 4
+   },
+   {
+    "year": -200,
+    "phase": "末路",
+    "label": "与樊哙为伍",
+    "title": "郁郁不得志",
+    "detail": "他称病不朝，与樊哙等同列，心中不平。",
+    "close": 420,
+    "beats": 4
+   },
+   {
+    "year": -196,
+    "phase": "末路",
+    "label": "吕后诱杀",
+    "title": "长乐宫钟室被杀",
+    "detail": "吕后与萧何设计，把他诱入长乐宫钟室杀害。",
+    "close": 100,
+    "beats": 4
+   },
+   {
+    "year": -196,
+    "phase": "末路",
+    "label": "夷三族",
+    "title": "父族母族妻族被诛",
+    "detail": "韩信死后，三族被夷。",
+    "close": 80,
+    "beats": 4
+   }
+  ],
+  "neonEnding": true
+ },
+ {
+  "person": "华特·迪士尼",
+  "scope": "迪士尼创始人",
+  "birthYear": 1901,
+  "birthplace": "美国芝加哥",
+  "profile": "beat",
+  "rhythm": "user",
+  "chartOnly": false,
+  "initialScore": 100,
+  "phases": [
+   {
+    "name": "早年",
+    "glyph": "早",
+    "role": "动画师"
+   },
+   {
+    "name": "米老鼠",
+    "glyph": "鼠",
+    "role": "动画王国"
+   },
+   {
+    "name": "乐园",
+    "glyph": "园",
+    "role": "主题乐园"
+   }
+  ],
+  "sources": {
+   "百科": "https://en.wikipedia.org/wiki/Walt_Disney"
+  },
+  "events": [
+   {
+    "year": 1901,
+    "phase": "早年",
+    "label": "出生",
+    "title": "迪士尼生于芝加哥",
+    "detail": "1901 年生于美国芝加哥。",
+    "close": 100,
+    "beats": 4
+   },
+   {
+    "year": 1918,
+    "phase": "早年",
+    "label": "红十字会",
+    "title": "一战救护车司机",
+    "detail": "一战期间在红十字会做救护车司机。",
+    "close": 120,
+    "beats": 4
+   },
+   {
+    "year": 1923,
+    "phase": "早年",
+    "label": "闯好莱坞",
+    "title": "与哥哥创办工作室",
+    "detail": "1923 年，他到好莱坞和哥哥创办动画工作室。",
+    "close": 150,
+    "beats": 4
+   },
+   {
+    "year": 1928,
+    "phase": "米老鼠",
+    "label": "失去 Oswald",
+    "title": "版权被夺",
+    "detail": "1928 年，他失去了 Oswald 的版权，几乎破产。",
+    "close": 60,
+    "beats": 4
+   },
+   {
+    "year": 1928,
+    "phase": "米老鼠",
+    "label": "米老鼠诞生",
+    "title": "《汽船威利》",
+    "detail": "他在火车上画出米老鼠，《汽船威利》一炮而红。",
+    "close": 300,
+    "beats": 4
+   },
+   {
+    "year": 1932,
+    "phase": "米老鼠",
+    "label": "彩色动画",
+    "title": "《花与树》",
+    "detail": "《花与树》成为首部彩色动画。",
+    "close": 400,
+    "beats": 4
+   },
+   {
+    "year": 1934,
+    "phase": "米老鼠",
+    "label": "唐老鸭",
+    "title": "唐老鸭诞生",
+    "detail": "1934 年，唐老鸭第一次出现。",
+    "close": 450,
+    "beats": 4
+   },
+   {
+    "year": 1937,
+    "phase": "米老鼠",
+    "label": "《白雪公主》",
+    "title": "首部动画长片",
+    "detail": "《白雪公主》上映，动画长片时代开始。",
+    "close": 600,
+    "beats": 4
+   },
+   {
+    "year": 1940,
+    "phase": "米老鼠",
+    "label": "《幻想曲》",
+    "title": "音乐与动画",
+    "detail": "《幻想曲》把古典音乐搬进动画。",
+    "close": 620,
+    "beats": 4
+   },
+   {
+    "year": 1941,
+    "phase": "乐园",
+    "label": "动画师罢工",
+    "title": "工作室危机",
+    "detail": "1941 年动画师罢工，工作室陷入危机。",
+    "close": 350,
+    "beats": 4
+   },
+   {
+    "year": 1945,
+    "phase": "乐园",
+    "label": "战后重建",
+    "title": "重回正轨",
+    "detail": "战后工作室重新出发。",
+    "close": 400,
+    "beats": 4
+   },
+   {
+    "year": 1950,
+    "phase": "乐园",
+    "label": "《灰姑娘》",
+    "title": "票房大卖",
+    "detail": "《灰姑娘》上映，迪士尼重回巅峰。",
+    "close": 500,
+    "beats": 4
+   },
+   {
+    "year": 1954,
+    "phase": "乐园",
+    "label": "迪士尼电视",
+    "title": "进军电视",
+    "detail": "1954 年，迪士尼进军电视。",
+    "close": 680,
+    "beats": 4
+   },
+   {
+    "year": 1955,
+    "phase": "乐园",
+    "label": "迪士尼乐园",
+    "title": "开园",
+    "detail": "1955 年，加州迪士尼乐园开园。",
+    "close": 700,
+    "beats": 4
+   },
+   {
+    "year": 1964,
+    "phase": "乐园",
+    "label": "《欢乐满人间》",
+    "title": "奥斯卡",
+    "detail": "《欢乐满人间》大获成功。",
+    "close": 750,
+    "beats": 4
+   },
+   {
+    "year": 1966,
+    "phase": "乐园",
+    "label": "逝世",
+    "title": "迪士尼去世",
+    "detail": "1966 年，华特·迪士尼去世。",
+    "close": 700,
+    "beats": 4
+   },
+   {
+    "year": 1971,
+    "phase": "乐园",
+    "label": "迪士尼世界",
+    "title": "佛州开园",
+    "detail": "1971 年，佛州迪士尼世界开园。",
+    "close": 720,
+    "beats": 4
+   },
+   {
+    "year": 2023,
+    "phase": "乐园",
+    "label": "百年迪士尼",
+    "title": "百年庆典",
+    "detail": "2023 年，迪士尼迎来百年。",
+    "close": 760,
+    "beats": 4
+   }
+  ],
+  "neonEnding": true
+ },
+ {
+  "profile": "beat",
+  "person": "贾跃亭",
+  "scope": "乐视帝国 · 千亿到破产",
+  "birthYear": 1973,
+  "birthDate": "1973-12-15",
+  "birthplace": "山西襄汾",
+  "initialScore": 100,
+  "bpm": 112.5,
+  "phases": [
+   {
+    "name": "县城起步",
+    "glyph": "起",
+    "role": "税务所技术员"
+   },
+   {
+    "name": "乐视上市",
+    "glyph": "视",
+    "role": "乐视网董事长"
+   },
+   {
+    "name": "生态化反",
+    "glyph": "生",
+    "role": "乐视控股创始人"
+   },
+   {
+    "name": "出走美国",
+    "glyph": "走",
+    "role": "法拉第未来创始人"
+   },
+   {
+    "name": "破产重组",
+    "glyph": "破",
+    "role": "破产重组债务人"
+   },
+   {
+    "name": "造车与机器人",
+    "glyph": "车",
+    "role": "FF 联席 CEO"
+   }
+  ],
+  "sources": {
+   "中文百科": "https://zh.wikipedia.org/wiki/贾跃亭",
+   "英文百科": "https://en.wikipedia.org/wiki/Jia_Yueting",
+   "FF公司史": "https://en.wikipedia.org/wiki/Faraday_Future",
+   "证监会处罚": "http://www.csrc.gov.cn/",
+   "内华达质疑": "https://www.reuters.com/article/us-leeco-debt/leeco-founder-defies-china-return-order-stays-in-u-s-for-car-fundraising-idUSKBN1ER0DS",
+   "赴美报道": "https://www.yicaiglobal.com/news/leshi-claims-jia-yueting-will-return-to-china-soon",
+   "失信与责令回国": "http://www.cs.com.cn/sylm/jsbd/201712/t20171225_5640101.html",
+   "恒大入股": "https://www.scmp.com/business/companies/article/2152405/evergrande-pays-us85385-million-stake-troubled-electric-vehicle",
+   "破产申请": "https://www.theverge.com/2019/10/14/20913519/faraday-future-jia-yueting-china-chapter-11-bankruptcy-leeco",
+   "破产确认": "https://www.ff.com/us/press-room/confirmation-of-Chapter-11-plan-for-YT-Jia/",
+   "FF上市": "https://www.electrive.com/2021/07/23/faraday-launches-on-the-us-stock-market/",
+   "联席CEO": "https://app-us.ff.com/ff-v3/news/1084?lang=en-US",
+   "甘薇离婚": "https://zh.wikipedia.org/wiki/贾跃亭"
+  },
+  "events": [
+   {
+    "year": 1973,
+    "phase": "县城起步",
+    "label": "出生",
+    "title": "生于山西襄汾",
+    "detail": "1973 年出生于山西襄汾。",
+    "close": 100,
+    "beats": 4
+   },
+   {
+    "year": 1995,
+    "phase": "县城起步",
+    "label": "县城技术员",
+    "title": "地税局的网络技术员",
+    "detail": "从山西省财政税务专科学校毕业，回垣曲县地税局做网络维护。",
+    "close": 108,
+    "beats": 2
+   },
+   {
+    "year": 2002,
+    "phase": "县城起步",
+    "label": "创办西贝尔",
+    "title": "太原创办西贝尔通信",
+    "detail": "在太原办起通信公司，做无线流媒体业务。",
+    "close": 124,
+    "beats": 2
+   },
+   {
+    "year": 2003,
+    "phase": "县城起步",
+    "label": "进京办公司",
+    "title": "带团队进北京",
+    "detail": "在北京创建西伯尔通信，第二年做出无线流媒体平台。",
+    "close": 140,
+    "beats": 2
+   },
+   {
+    "year": 2004,
+    "phase": "乐视上市",
+    "label": "乐视网成立",
+    "title": "乐视网在北京注册成立",
+    "detail": "靠买影视版权搭内容库，慢慢把版权做成主业务。",
+    "close": 168,
+    "beats": 4
+   },
+   {
+    "year": 2010,
+    "phase": "乐视上市",
+    "label": "乐视网上市",
+    "title": "创业板上市，发行价 29.20 元",
+    "detail": "2010 年 8 月在深交所创业板上市，成为首家上市的网络视频公司。",
+    "close": 320,
+    "beats": 4
+   },
+   {
+    "year": 2012,
+    "phase": "乐视上市",
+    "label": "做起硬件",
+    "title": "乐视盒子和超级电视",
+    "detail": "设乐视致新，推出盒子与超级电视，讲“平台＋内容＋终端＋应用”。",
+    "close": 380,
+    "beats": 2
+   },
+   {
+    "year": 2013,
+    "phase": "乐视上市",
+    "label": "收购花儿影视",
+    "title": "收购花儿影视",
+    "detail": "业务从视频扩到影视、体育、手机和汽车。",
+    "close": 415,
+    "beats": 2
+   },
+   {
+    "year": 2014,
+    "phase": "生态化反",
+    "label": "SEE 计划",
+    "title": "宣布 SEE 计划，要造超级汽车",
+    "detail": "同年获福布斯中文版“中国上市公司最佳 CEO”第一名。",
+    "close": 480,
+    "beats": 4
+   },
+   {
+    "year": 2015,
+    "phase": "生态化反",
+    "label": "千亿市值",
+    "title": "市值冲上千亿元",
+    "detail": "“生态化反”讲到最热，七大子生态一起烧钱扩张。",
+    "close": 610,
+    "beats": 4
+   },
+   {
+    "year": 2016,
+    "phase": "生态化反",
+    "label": "四款齐发",
+    "title": "一场发布会推出四款产品",
+    "detail": "手机、电视、VR 头盔和超级汽车同台，全生态收入接近百亿元。",
+    "close": 640,
+    "beats": 4
+   },
+   {
+    "year": 2016,
+    "phase": "生态化反",
+    "label": "遭公开质疑",
+    "title": "内华达州财政部长称其为“庞氏骗局”",
+    "detail": "对方称乐视靠不断宣布新项目融资，去补上一个项目的缺口。",
+    "close": 585,
+    "beats": 4
+   },
+   {
+    "year": 2017,
+    "phase": "出走美国",
+    "label": "辞总经理",
+    "title": "辞去乐视网总经理",
+    "detail": "改任董事长，总经理由梁军接任。",
+    "close": 430,
+    "beats": 2
+   },
+   {
+    "year": 2017,
+    "phase": "出走美国",
+    "label": "赴美未归",
+    "title": "赴美处理 FF 融资，此后再未回国",
+    "detail": "7 月 5 日赴美，次日辞去乐视网全部职务，转任乐视汽车全球董事长。",
+    "close": 300,
+    "beats": 4
+   },
+   {
+    "year": 2017,
+    "phase": "出走美国",
+    "label": "责令回国",
+    "title": "被列失信被执行人，监管责令回国",
+    "detail": "2017-12-11 被北京三中院列为失信被执行人；12 月 25 日北京证监局责令年底前回国，他没有回。",
+    "close": 220,
+    "beats": 4
+   },
+   {
+    "year": 2018,
+    "phase": "出走美国",
+    "label": "甘薇回国",
+    "title": "妻子甘薇回国处理债务",
+    "detail": "她称减持股票所得 97 亿元等资金都投入了乐视体系，此为甘薇方面说法。",
+    "close": 215,
+    "beats": 2
+   },
+   {
+    "year": 2018,
+    "phase": "出走美国",
+    "label": "恒大入股",
+    "title": "恒大健康入股法拉第未来",
+    "detail": "以 67.47 亿港元收购 FF 母公司 Smart King 45% 股权，承诺三年投 20 亿美元。",
+    "close": 275,
+    "beats": 4
+   },
+   {
+    "year": 2018,
+    "phase": "出走美国",
+    "label": "和解与冻结",
+    "title": "与恒大和解，加州法院冻结资产",
+    "detail": "恒大持股降为 32%；同月美国联邦法院冻结他的 FF 股份和加州庄园。",
+    "close": 200,
+    "beats": 2
+   },
+   {
+    "year": 2019,
+    "phase": "破产重组",
+    "label": "被立案",
+    "title": "证监会立案调查",
+    "detail": "乐视网与他收到调查通知书，涉嫌信息披露违法违规。",
+    "close": 155,
+    "beats": 4
+   },
+   {
+    "year": 2019,
+    "phase": "破产重组",
+    "label": "辞FF CEO",
+    "title": "辞去 FF CEO，改任 CPUO",
+    "detail": "CEO 由毕福康接任，他转做首席产品和用户官。",
+    "close": 130,
+    "beats": 2
+   },
+   {
+    "year": 2019,
+    "phase": "破产重组",
+    "label": "个人破产",
+    "title": "在美国申请个人破产重组",
+    "detail": "个人债务超过 36 亿美元，方案是设债权人信托、把美国资产转给债权人。",
+    "close": 105,
+    "beats": 4
+   },
+   {
+    "year": 2020,
+    "phase": "破产重组",
+    "label": "重组完成",
+    "title": "破产重组程序完成",
+    "detail": "5 月法院确认重组计划，6 月 26 日程序走完。",
+    "close": 135,
+    "beats": 2
+   },
+   {
+    "year": 2021,
+    "phase": "破产重组",
+    "label": "终身禁入",
+    "title": "证监会罚 2.412 亿元，终身市场禁入",
+    "detail": "认定乐视网 2007 至 2016 年连续财务造假、欺诈发行。",
+    "close": 88,
+    "beats": 4
+   },
+   {
+    "year": 2021,
+    "phase": "造车与机器人",
+    "label": "FF 上市",
+    "title": "法拉第未来在纳斯达克上市",
+    "detail": "与 PSAC 合并挂牌，代码 FFIE，募资约 10 亿美元造 FF 91。",
+    "close": 300,
+    "beats": 4
+   },
+   {
+    "year": 2023,
+    "phase": "造车与机器人",
+    "label": "限制消费",
+    "title": "北京金融法院发出限制消费令",
+    "detail": "申请人是中国证监会，事由为未按时履行生效法律文书确定的义务。",
+    "close": 190,
+    "beats": 2
+   },
+   {
+    "year": 2023,
+    "phase": "造车与机器人",
+    "label": "开始交车",
+    "title": "FF 91 开始向车主交付",
+    "detail": "2014 年立项，九年后第一批量产车交到车主手里。",
+    "close": 235,
+    "beats": 4
+   },
+   {
+    "year": 2024,
+    "phase": "造车与机器人",
+    "label": "并股保壳",
+    "title": "股价长期低于 1 美元，靠并股保壳",
+    "detail": "交付的整车数量始终很少，公司转向更便宜的第二品牌 Faraday X。",
+    "close": 150,
+    "beats": 4
+   },
+   {
+    "year": 2025,
+    "phase": "造车与机器人",
+    "label": "重回前台",
+    "title": "出任法拉第未来联席 CEO",
+    "detail": "公司称股权激励直接与市值和股价挂钩。",
+    "close": 200,
+    "beats": 4
+   },
+   {
+    "year": 2025,
+    "phase": "造车与机器人",
+    "label": "宣布离婚",
+    "title": "甘薇在微博宣布离婚",
+    "detail": "两人 2008 年结婚，2019 年甘薇提出离婚。",
+    "close": 175,
+    "beats": 2
+   }
+  ],
+  "chartOnly": false,
+  "rhythm": "user"
+ },
+ {
+  "person": "凯撒",
+  "scope": "罗马终身独裁官",
+  "birthYear": -100,
+  "birthplace": "罗马",
+  "profile": "beat",
+  "rhythm": "user",
+  "chartOnly": false,
+  "initialScore": 100,
+  "phases": [
+   {
+    "name": "罗马",
+    "glyph": "罗",
+    "role": "贵族青年"
+   },
+   {
+    "name": "高卢",
+    "glyph": "卢",
+    "role": "高卢总督"
+   },
+   {
+    "name": "内战",
+    "glyph": "战",
+    "role": "内战统帅"
+   },
+   {
+    "name": "独裁",
+    "glyph": "独",
+    "role": "终身独裁官"
+   }
+  ],
+  "sources": {
+   "凯撒": "https://zh.wikipedia.org/wiki/尤利乌斯·凯撒"
+  },
+  "events": [
+   {
+    "year": -100,
+    "phase": "罗马",
+    "label": "罗马出生",
+    "title": "生于罗马贵族家庭",
+    "detail": "生于罗马贵族尤利乌斯家族。",
+    "close": 100,
+    "beats": 4
+   },
+   {
+    "year": -84,
+    "phase": "罗马",
+    "label": "少年丧父",
+    "title": "少年丧父，任朱庇特祭司",
+    "detail": "少年丧父，被提名为朱庇特祭司。",
+    "close": 110,
+    "beats": 4
+   },
+   {
+    "year": -82,
+    "phase": "罗马",
+    "label": "苏拉通缉",
+    "title": "苏拉通缉，流亡东方",
+    "detail": "苏拉独裁，凯撒被通缉，流亡东方。",
+    "close": 80,
+    "beats": 4
+   },
+   {
+    "year": -75,
+    "phase": "罗马",
+    "label": "海盗俘虏",
+    "title": "被海盗俘虏",
+    "detail": "被海盗俘虏，赎身后将其处死。",
+    "close": 110,
+    "beats": 4
+   },
+   {
+    "year": -73,
+    "phase": "罗马",
+    "label": "当选祭司",
+    "title": "当选祭司",
+    "detail": "当选祭司，步入政坛。",
+    "close": 130,
+    "beats": 4
+   },
+   {
+    "year": -69,
+    "phase": "罗马",
+    "label": "财务官",
+    "title": "任西班牙财务官",
+    "detail": "任西班牙行省财务官。",
+    "close": 140,
+    "beats": 4
+   },
+   {
+    "year": -63,
+    "phase": "罗马",
+    "label": "大祭司长",
+    "title": "当选大祭司长",
+    "detail": "当选大祭司长；卡提林阴谋辩论中反对处死阴谋者，被政敌指为同谋。",
+    "close": 170,
+    "beats": 4
+   },
+   {
+    "year": -62,
+    "phase": "罗马",
+    "label": "大法官",
+    "title": "任罗马大法官",
+    "detail": "任罗马大法官，次年出任西班牙总督。",
+    "close": 185,
+    "beats": 4
+   },
+   {
+    "year": -60,
+    "phase": "罗马",
+    "label": "前三头",
+    "title": "前三头同盟",
+    "detail": "与庞培、克拉苏结前三头同盟。",
+    "close": 220,
+    "beats": 4
+   },
+   {
+    "year": -59,
+    "phase": "罗马",
+    "label": "任执政官",
+    "title": "任罗马执政官",
+    "detail": "任罗马执政官，推动土地法。",
+    "close": 250,
+    "beats": 4
+   },
+   {
+    "year": -58,
+    "phase": "高卢",
+    "label": "高卢战争",
+    "title": "高卢战争开始",
+    "detail": "出任高卢总督，发动高卢战争。",
+    "close": 280,
+    "beats": 4
+   },
+   {
+    "year": -55,
+    "phase": "高卢",
+    "label": "渡莱茵河",
+    "title": "渡莱茵河，征不列颠",
+    "detail": "架桥渡莱茵河，两次渡海征不列颠。",
+    "close": 320,
+    "beats": 4
+   },
+   {
+    "year": -52,
+    "phase": "高卢",
+    "label": "阿莱西亚",
+    "title": "阿莱西亚合围",
+    "detail": "阿莱西亚合围，高卢全境平定。",
+    "close": 560,
+    "beats": 4
+   },
+   {
+    "year": -49,
+    "phase": "内战",
+    "label": "卢比孔河",
+    "title": "渡过卢比孔河",
+    "detail": "渡过卢比孔河，内战爆发。",
+    "close": 570,
+    "beats": 4
+   },
+   {
+    "year": -48,
+    "phase": "内战",
+    "label": "法萨卢斯",
+    "title": "法萨卢斯击败庞培",
+    "detail": "法萨卢斯击败庞培，庞培死于埃及。",
+    "close": 600,
+    "beats": 4
+   },
+   {
+    "year": -48,
+    "phase": "内战",
+    "label": "亚历山大里亚",
+    "title": "亚历山大里亚战争",
+    "detail": "追至埃及，卷入亚历山大里亚战争。",
+    "close": 605,
+    "beats": 4
+   },
+   {
+    "year": -47,
+    "phase": "内战",
+    "label": "我来我见我胜",
+    "title": "本都速胜",
+    "detail": "本都一役速胜，留下「我来，我见，我胜」。",
+    "close": 610,
+    "beats": 4
+   },
+   {
+    "year": -46,
+    "phase": "独裁",
+    "label": "十年独裁官",
+    "title": "任十年独裁官",
+    "detail": "任十年任期独裁官，改革罗马。",
+    "close": 640,
+    "beats": 4
+   },
+   {
+    "year": -45,
+    "phase": "独裁",
+    "label": "蒙达之战",
+    "title": "蒙达之战，内战终结",
+    "detail": "蒙达之战击败庞培余党，内战终结。",
+    "close": 650,
+    "beats": 4
+   },
+   {
+    "year": -44,
+    "phase": "独裁",
+    "label": "终身独裁官",
+    "title": "任终身独裁官",
+    "detail": "前 44 年 2 月，被授终身独裁官。",
+    "close": 645,
+    "beats": 4
+   },
+   {
+    "year": -44,
+    "phase": "独裁",
+    "label": "被刺",
+    "title": "元老院中被刺",
+    "detail": "三月十五日，元老院中被刺身亡。",
+    "close": 180,
+    "beats": 4
+   }
+  ]
+ },
+ {
+  "profile": "beat",
+  "person": "梁家辉",
+  "birthYear": 1958,
+  "birthplace": "香港",
+  "scope": "香港电影人",
+  "bpm": 112.5,
+  "initialScore": 100,
+  "phases": [
+   {
+    "name": "训练",
+    "glyph": "训",
+    "role": "训练班学员"
+   },
+   {
+    "name": "封帝",
+    "glyph": "帝",
+    "role": "电影演员"
+   },
+   {
+    "name": "摆摊",
+    "glyph": "摊",
+    "role": "被封杀小贩"
+   },
+   {
+    "name": "复出",
+    "glyph": "复",
+    "role": "电影演员"
+   },
+   {
+    "name": "千面",
+    "glyph": "千",
+    "role": "实力派演员"
+   },
+   {
+    "name": "三金",
+    "glyph": "金",
+    "role": "三金影帝"
+   }
+  ],
+  "sources": {
+   "金像3": "https://www.hkfaa.com/winnerlist03.html",
+   "金像12": "https://www.hkfaa.com/winnerlist12.html",
+   "金像25": "https://www.hkfaa.com/winnerlist25.html",
+   "金像32": "https://www.hkfaa.com/winnerlist32.html",
+   "金马27": "https://www.goldenhorse.org.tw/awards/nw/?ins=18&sc=8&search_regist_year=1990&serach_type=award",
+   "金像44": "https://www.hk01.com/電影/60341719/金像獎2026-梁家輝第5度奪影帝落淚多謝太太-佢忍咗我44年",
+   "金鸡39": "https://www.hk01.com/電影/60409328/金雞獎2026-梁家輝-捕風追影-封帝-繼梁朝偉後獲三金影帝港人",
+   "封杀摆摊": "https://global.hk01.com/電影/60340242/金像奖2026-梁家辉26岁夺影帝创纪录-惨被封杀铜锣湾做小贩维生",
+   "维基": "https://zh.wikipedia.org/wiki/梁家輝",
+   "监狱风云票房": "https://zhuanlan.zhihu.com/p/118495188",
+   "情人": "https://en.wikipedia.org/wiki/The_Lover_(1992_film)",
+   "深夜食堂票房": "https://zh.wikipedia.org/zh-hk/深夜食堂_(2019年电影)",
+   "捕风追影票房": "https://www.sina.cn/news/detail/5332328306968120.html"
+  },
+  "events": [
+   {
+    "year": 1958,
+    "phase": "训练",
+    "label": "出生",
+    "title": "生于香港",
+    "detail": "1958 年生于香港，母亲在戏院售票，自幼免费看电影。",
+    "close": 104,
+    "beats": 4
+   },
+   {
+    "year": 1980,
+    "phase": "训练",
+    "label": "考入无线艺训班",
+    "title": "考入无线艺训班",
+    "detail": "与刘德华同班，曾为周润发配戏。",
+    "close": 106,
+    "beats": 4
+   },
+   {
+    "year": 1981,
+    "phase": "训练",
+    "label": "被赶出训练班",
+    "title": "被赶出训练班",
+    "detail": "不守规矩被退学，自资办杂志。",
+    "close": 96,
+    "beats": 4
+   },
+   {
+    "year": 1983,
+    "phase": "封帝",
+    "label": "《垂帘听政》饰咸丰",
+    "title": "《垂帘听政》饰咸丰",
+    "detail": "李翰祥邀到北京故宫实景拍摄。",
+    "close": 140,
+    "beats": 4
+   },
+   {
+    "year": 1984,
+    "phase": "封帝",
+    "label": "26岁最年轻影帝",
+    "title": "26岁最年轻影帝",
+    "detail": "凭《垂帘听政》获第3届金像最佳男主角。",
+    "close": 235,
+    "beats": 4
+   },
+   {
+    "year": 1984,
+    "phase": "摆摊",
+    "label": "拒写悔过书遭封杀",
+    "title": "拒写悔过书遭封杀",
+    "detail": "因赴内地拍戏被台湾禁令封杀，片商弃用。",
+    "close": 120,
+    "beats": 4
+   },
+   {
+    "year": 1985,
+    "phase": "摆摊",
+    "label": "铜锣湾摆摊维生",
+    "title": "铜锣湾摆摊维生",
+    "detail": "卖皮革手镯，被路人认出「你咪就係個影帝」。",
+    "close": 85,
+    "beats": 4
+   },
+   {
+    "year": 1987,
+    "phase": "复出",
+    "label": "《监狱风云》回归",
+    "title": "《监狱风云》回归",
+    "detail": "周润发引荐，票房3162万港元年度亚军。",
+    "close": 170,
+    "beats": 4
+   },
+   {
+    "year": 1990,
+    "phase": "复出",
+    "label": "金马最佳男主角",
+    "title": "金马最佳男主角",
+    "detail": "凭《爱在别乡的季节》获第27届金马影帝。",
+    "close": 245,
+    "beats": 4
+   },
+   {
+    "year": 1992,
+    "phase": "复出",
+    "label": "《情人》国际成名",
+    "title": "《情人》国际成名",
+    "detail": "法国片，观影人次315万、年度第七。",
+    "close": 295,
+    "beats": 4
+   },
+   {
+    "year": 1993,
+    "phase": "复出",
+    "label": "黑玫瑰二封影帝",
+    "title": "黑玫瑰二封影帝",
+    "detail": "凭喜剧《92黑玫瑰对黑玫瑰》再夺金像。",
+    "close": 350,
+    "beats": 4
+   },
+   {
+    "year": 1997,
+    "phase": "千面",
+    "label": "《黑金》周朝先",
+    "title": "《黑金》周朝先",
+    "detail": "获金像提名，「坐马自达」成经典台词。",
+    "close": 380,
+    "beats": 4
+   },
+   {
+    "year": 2006,
+    "phase": "千面",
+    "label": "两度醉驾",
+    "title": "两度醉驾",
+    "detail": "2002 年首次醉驾罚款 1.2 万港元、停牌 18 个月；2005 年再犯，2006 年 1 月判监禁 2 个月缓刑 3 年、罚款 1 万、停牌 3 年。",
+    "close": 335,
+    "beats": 4
+   },
+   {
+    "year": 2006,
+    "phase": "千面",
+    "label": "《黑社会》三封影帝",
+    "title": "《黑社会》三封影帝",
+    "detail": "饰大D，距上次封帝14年。",
+    "close": 440,
+    "beats": 4
+   },
+   {
+    "year": 2013,
+    "phase": "千面",
+    "label": "《寒战》四封影帝",
+    "title": "《寒战》四封影帝",
+    "detail": "饰李文彬，第32届金像最佳男主角。",
+    "close": 540,
+    "beats": 4
+   },
+   {
+    "year": 2014,
+    "phase": "千面",
+    "label": "智取威虎山座山雕",
+    "title": "智取威虎山座山雕",
+    "detail": "反派崔三爷，2015 年获第 5 届北京国际电影节最佳男配角。",
+    "close": 575,
+    "beats": 4
+   },
+   {
+    "year": 2019,
+    "phase": "千面",
+    "label": "首执导筒遇冷",
+    "title": "首执导筒遇冷",
+    "detail": "自导自演《深夜食堂》，票房2412万、豆瓣5.5。",
+    "close": 505,
+    "beats": 4
+   },
+   {
+    "year": 2025,
+    "phase": "三金",
+    "label": "《捕风追影》翻红",
+    "title": "《捕风追影》翻红",
+    "detail": "饰傅隆生，票房12.65亿、豆瓣8.2。",
+    "close": 645,
+    "beats": 4
+   },
+   {
+    "year": 2026,
+    "phase": "三金",
+    "label": "第五度金像影帝",
+    "title": "第五度金像影帝",
+    "detail": "第44届，入行44年，仅次梁朝伟。",
+    "close": 705,
+    "beats": 2
+   },
+   {
+    "year": 2026,
+    "phase": "三金",
+    "label": "金鸡三金大满贯",
+    "title": "金鸡三金大满贯",
+    "detail": "第39届金鸡影帝，集齐金马金像金鸡。",
+    "close": 790,
+    "beats": 4
+   }
+  ],
+  "rhythm": "user"
+ },
+ {
+  "person": "令狐冲",
+  "scope": "华山首徒 · 笑傲江湖",
+  "birthYear": 1500,
+  "birthplace": "华山",
+  "profile": "beat",
+  "rhythm": "user",
+  "chartOnly": false,
+  "initialScore": 100,
+  "phases": [
+   {
+    "name": "华山",
+    "glyph": "华",
+    "role": "华山派首徒"
+   },
+   {
+    "name": "逐出",
+    "glyph": "逐",
+    "role": "被逐弟子"
+   },
+   {
+    "name": "江湖",
+    "glyph": "江",
+    "role": "恒山掌门"
+   },
+   {
+    "name": "归隐",
+    "glyph": "隐",
+    "role": "笑傲江湖"
+   }
+  ],
+  "sources": {
+   "原著": "https://zh.wikisource.org/wiki/倚天屠龍記"
+  },
+  "events": [
+   {
+    "year": 1500,
+    "phase": "华山",
+    "label": "出生",
+    "title": "令狐冲出生",
+    "detail": "令狐冲出生，被华山派收养。",
+    "close": 100,
+    "beats": 4
+   },
+   {
+    "year": 1512,
+    "phase": "华山",
+    "label": "华山派大师兄",
+    "title": "岳不群首徒",
+    "detail": "他成了华山派大师兄，洒脱不羁。",
+    "close": 220,
+    "beats": 4
+   },
+   {
+    "year": 1514,
+    "phase": "华山",
+    "label": "岳灵珊",
+    "title": "与小师妹青梅竹马",
+    "detail": "与小师妹岳灵珊一起练剑长大。",
+    "close": 240,
+    "beats": 4
+   },
+   {
+    "year": 1516,
+    "phase": "华山",
+    "label": "思过崖",
+    "title": "被罚面壁思过",
+    "detail": "被罚上思过崖面壁，遇见风清扬。",
+    "close": 230,
+    "beats": 4
+   },
+   {
+    "year": 1516,
+    "phase": "华山",
+    "label": "独孤九剑",
+    "title": "学得独孤九剑",
+    "detail": "风清扬传他独孤九剑，剑法大成。",
+    "close": 420,
+    "beats": 4
+   },
+   {
+    "year": 1517,
+    "phase": "逐出",
+    "label": "重伤",
+    "title": "被桃谷六仙乱治",
+    "detail": "重伤后被桃谷六仙胡乱输气，内力大乱。",
+    "close": 200,
+    "beats": 4
+   },
+   {
+    "year": 1518,
+    "phase": "逐出",
+    "label": "被逐出师门",
+    "title": "岳不群将他逐出华山",
+    "detail": "岳不群以“结交魔教”为名，把他逐出师门。",
+    "close": 120,
+    "beats": 4
+   },
+   {
+    "year": 1518,
+    "phase": "逐出",
+    "label": "岳不群真面目",
+    "title": "伪君子现形",
+    "detail": "他渐渐看清师父岳不群的真面目。",
+    "close": 110,
+    "beats": 4
+   },
+   {
+    "year": 1519,
+    "phase": "江湖",
+    "label": "洛阳绿竹巷",
+    "title": "遇见任盈盈",
+    "detail": "洛阳绿竹巷，他遇见了任盈盈。",
+    "close": 180,
+    "beats": 4
+   },
+   {
+    "year": 1519,
+    "phase": "江湖",
+    "label": "学琴",
+    "title": "与任盈盈学琴",
+    "detail": "两人以琴相交，情愫暗生。",
+    "close": 190,
+    "beats": 4
+   },
+   {
+    "year": 1520,
+    "phase": "江湖",
+    "label": "五霸冈",
+    "title": "群雄为他寻医",
+    "detail": "五霸冈上，江湖群雄为救他四处寻医。",
+    "close": 320,
+    "beats": 4
+   },
+   {
+    "year": 1520,
+    "phase": "江湖",
+    "label": "梅庄",
+    "title": "向问天救任我行",
+    "detail": "梅庄地牢，向问天与他救出任我行。",
+    "close": 400,
+    "beats": 4
+   },
+   {
+    "year": 1521,
+    "phase": "江湖",
+    "label": "少林三战",
+    "title": "三场比剑",
+    "detail": "少林寺三战，他代表恒山出战。",
+    "close": 460,
+    "beats": 4
+   },
+   {
+    "year": 1521,
+    "phase": "江湖",
+    "label": "恒山掌门",
+    "title": "接任恒山掌门",
+    "detail": "他接任恒山掌门，成了尼姑们的掌门。",
+    "close": 520,
+    "beats": 4
+   },
+   {
+    "year": 1522,
+    "phase": "江湖",
+    "label": "黑木崖",
+    "title": "决战东方不败",
+    "detail": "黑木崖一战，东方不败陨落。",
+    "close": 680,
+    "beats": 4
+   },
+   {
+    "year": 1522,
+    "phase": "江湖",
+    "label": "任我行暴毙",
+    "title": "任我行突然身亡",
+    "detail": "任我行暴毙，江湖格局再变。",
+    "close": 700,
+    "beats": 4
+   },
+   {
+    "year": 1523,
+    "phase": "归隐",
+    "label": "与任盈盈成婚",
+    "title": "琴箫合奏",
+    "detail": "他与任盈盈成婚，合奏《笑傲江湖》。",
+    "close": 760,
+    "beats": 4
+   },
+   {
+    "year": 1523,
+    "phase": "归隐",
+    "label": "归隐",
+    "title": "放下江湖",
+    "detail": "两人归隐，不再问江湖事。",
+    "close": 800,
+    "beats": 4
+   },
+   {
+    "year": 1523,
+    "phase": "归隐",
+    "label": "笑傲江湖曲",
+    "title": "曲终人散",
+    "detail": "一曲《笑傲江湖》终了，江湖只剩传说。",
+    "close": 810,
+    "beats": 4
+   }
+  ],
+  "neonEnding": true
+ },
+ {
+  "person": "刘德华",
+  "birthYear": 1961,
+  "birthplace": "香港新界大埔",
+  "scope": "娱乐圈常青树 · 四十年起落",
+  "initialScore": 100,
+  "profile": "beat",
+  "phases": [
+   {
+    "name": "训练班出道",
+    "glyph": "训",
+    "role": "无线艺员训练班学员"
+   },
+   {
+    "name": "无线五虎",
+    "glyph": "视",
+    "role": "无线电视小生"
+   },
+   {
+    "name": "影坛崛起",
+    "glyph": "影",
+    "role": "电影演员 · 歌手"
+   },
+   {
+    "name": "天王时代",
+    "glyph": "王",
+    "role": "四大天王之一"
+   },
+   {
+    "name": "影帝转型",
+    "glyph": "帝",
+    "role": "影帝 · 监制"
+   },
+   {
+    "name": "常青至今",
+    "glyph": "恒",
+    "role": "演员 · 歌手 · 监制"
+   }
+  ],
+  "events": [
+   {
+    "year": 1961,
+    "phase": "训练班出道",
+    "label": "出生",
+    "title": "生于香港新界大埔",
+    "detail": "1961 年出生于香港新界大埔。",
+    "close": 100,
+    "beats": 4
+   },
+   {
+    "year": 1981,
+    "phase": "训练班出道",
+    "label": "训练班毕业出道",
+    "title": "训练班毕业出道",
+    "detail": "1980 年考入无线第 10 期艺员训练班，1981 年毕业出道。",
+    "close": 115,
+    "beats": 2
+   },
+   {
+    "year": 1982,
+    "phase": "无线五虎",
+    "label": "《猎鹰》首担男主",
+    "title": "《猎鹰》首担男主",
+    "detail": "首部担正剧集《猎鹰》走红；同年《投奔怒海》获金像奖最佳新演员提名。",
+    "close": 152,
+    "beats": 2
+   },
+   {
+    "year": 1983,
+    "phase": "无线五虎",
+    "label": "《神雕侠侣》杨过",
+    "title": "《神雕侠侣》杨过",
+    "detail": "与黄日华等并称无线五虎将；杨过一角获金庸认可。",
+    "close": 235,
+    "beats": 4
+   },
+   {
+    "year": 1985,
+    "phase": "无线五虎",
+    "label": "拒签长约遭雪藏",
+    "title": "拒签长约遭雪藏",
+    "detail": "不愿续签五年长约，被无线雪藏约400天，无戏可拍。",
+    "close": 118,
+    "beats": 4
+   },
+   {
+    "year": 1986,
+    "phase": "影坛崛起",
+    "label": "邵逸夫调解解冻",
+    "title": "邵逸夫调解解冻",
+    "detail": "邵逸夫出面调解，双方和解签新约，重心转向电影。",
+    "close": 168,
+    "beats": 2
+   },
+   {
+    "year": 1988,
+    "phase": "影坛崛起",
+    "label": "《旺角卡门》首提影帝",
+    "title": "《旺角卡门》首提影帝",
+    "detail": "王家卫导演处女作，首次获金像奖最佳男主角提名。",
+    "close": 228,
+    "beats": 2
+   },
+   {
+    "year": 1990,
+    "phase": "影坛崛起",
+    "label": "《天若有情》",
+    "title": "《天若有情》",
+    "detail": "华Dee与JOJO的生死恋打动华语观众；《可不可以》夺首座十大中文金曲。",
+    "close": 285,
+    "beats": 2
+   },
+   {
+    "year": 1991,
+    "phase": "影坛崛起",
+    "label": "创办天幕公司",
+    "title": "创办天幕公司",
+    "detail": "天幕首部《九一神雕侠侣》票房两千多万港元。",
+    "close": 325,
+    "beats": 2
+   },
+   {
+    "year": 1992,
+    "phase": "天王时代",
+    "label": "获封四大天王",
+    "title": "获封四大天王",
+    "detail": "与张学友、黎明、郭富城并称四大天王；《真我的风采》八白金。",
+    "close": 405,
+    "beats": 4
+   },
+   {
+    "year": 1994,
+    "phase": "天王时代",
+    "label": "《忘情水》大卖",
+    "title": "《忘情水》大卖",
+    "detail": "亚洲销量超300万张，是他销量最高的唱片。",
+    "close": 465,
+    "beats": 2
+   },
+   {
+    "year": 1995,
+    "phase": "天王时代",
+    "label": "天幕亏损四千万",
+    "title": "天幕亏损四千万",
+    "detail": "天幕累计亏损逾4000万港元濒临破产，他接戏拍广告还债。",
+    "close": 305,
+    "beats": 4
+   },
+   {
+    "year": 1997,
+    "phase": "天王时代",
+    "label": "《香港制造》夺最佳电影",
+    "title": "《香港制造》夺最佳电影",
+    "detail": "投资陈果独立电影，获金像奖最佳电影、最佳导演。",
+    "close": 350,
+    "beats": 2
+   },
+   {
+    "year": 1999,
+    "phase": "影帝转型",
+    "label": "《暗战》转型",
+    "title": "《暗战》转型",
+    "detail": "杜琪峰执导，摆脱偶像演法，深入角色内心。",
+    "close": 405,
+    "beats": 2
+   },
+   {
+    "year": 2000,
+    "phase": "影帝转型",
+    "label": "首夺金像影帝",
+    "title": "首夺金像影帝",
+    "detail": "凭《暗战》获第19届金像奖最佳男主角。",
+    "close": 485,
+    "beats": 4
+   },
+   {
+    "year": 2002,
+    "phase": "影帝转型",
+    "label": "《无间道》5500万",
+    "title": "《无间道》5500万",
+    "detail": "香港票房5500万港元，年度港片冠军。",
+    "close": 545,
+    "beats": 2
+   },
+   {
+    "year": 2002,
+    "phase": "影帝转型",
+    "label": "遭合伙人索偿1.5亿",
+    "title": "遭合伙人索偿1.5亿",
+    "detail": "中建电讯入禀索偿1.536亿港元并申请禁制令，年底和解，另组映艺。",
+    "close": 385,
+    "beats": 4
+   },
+   {
+    "year": 2004,
+    "phase": "影帝转型",
+    "label": "金马金像双影帝",
+    "title": "金马金像双影帝",
+    "detail": "《无间道III》夺第41届金马影帝；同年《大只佬》再夺金像影帝。",
+    "close": 565,
+    "beats": 4
+   },
+   {
+    "year": 2006,
+    "phase": "影帝转型",
+    "label": "扶新导演《疯狂的石头》",
+    "title": "扶新导演《疯狂的石头》",
+    "detail": "亚洲新星导计划资助宁浩，内地票房2300多万。",
+    "close": 605,
+    "beats": 2
+   },
+   {
+    "year": 2008,
+    "phase": "影帝转型",
+    "label": "《门徒》最佳男配",
+    "title": "《门徒》最佳男配",
+    "detail": "演毒枭林昆，获第27届金像奖最佳男配角。",
+    "close": 635,
+    "beats": 2
+   },
+   {
+    "year": 2011,
+    "phase": "影帝转型",
+    "label": "投资并主演《桃姐》",
+    "title": "投资并主演《桃姐》",
+    "detail": "与许鞍华、叶德娴合作，改编自真人真事。",
+    "close": 685,
+    "beats": 2
+   },
+   {
+    "year": 2012,
+    "phase": "影帝转型",
+    "label": "《桃姐》双料影帝",
+    "title": "《桃姐》双料影帝",
+    "detail": "先后夺第48届金马奖、第31届金像奖最佳男主角。",
+    "close": 765,
+    "beats": 4
+   },
+   {
+    "year": 2013,
+    "phase": "影帝转型",
+    "label": "《盲探》锡切斯影帝",
+    "title": "《盲探》锡切斯影帝",
+    "detail": "首获国际影展影帝（西班牙锡切斯电影节）。",
+    "close": 795,
+    "beats": 2
+   },
+   {
+    "year": 2015,
+    "phase": "影帝转型",
+    "label": "《失孤》演寻子农民",
+    "title": "《失孤》演寻子农民",
+    "detail": "颠覆演出获肯定，翌年获华表奖优秀男演员。",
+    "close": 825,
+    "beats": 2
+   },
+   {
+    "year": 2017,
+    "phase": "常青至今",
+    "label": "泰国坠马重伤",
+    "title": "泰国坠马重伤",
+    "detail": "拍广告坠马致盆骨撕裂、腰脊骨裂，医疗专机返港，8月复出。",
+    "close": 645,
+    "beats": 4
+   },
+   {
+    "year": 2018,
+    "phase": "常青至今",
+    "label": "红馆演唱会腰斩",
+    "title": "红馆演唱会腰斩",
+    "detail": "喉咙发炎，12月28日宣布取消余下7场；补场后因疫情取消。",
+    "close": 605,
+    "beats": 2
+   },
+   {
+    "year": 2019,
+    "phase": "常青至今",
+    "label": "《扫毒2》13.12亿",
+    "title": "《扫毒2》13.12亿",
+    "detail": "内地票房13.12亿人民币，创港产片内地纪录。",
+    "close": 705,
+    "beats": 2
+   },
+   {
+    "year": 2020,
+    "phase": "常青至今",
+    "label": "《拆弹专家2》13.14亿",
+    "title": "《拆弹专家2》13.14亿",
+    "detail": "内地13.14亿人民币，刷新港产片内地纪录。",
+    "close": 745,
+    "beats": 2
+   },
+   {
+    "year": 2022,
+    "phase": "常青至今",
+    "label": "奥迪广告文案风波",
+    "title": "奥迪广告文案风波",
+    "detail": "《小满》广告文案涉抄袭，他回应「对原创百分百尊重」，后和解。",
+    "close": 705,
+    "beats": 2
+   },
+   {
+    "year": 2023,
+    "phase": "常青至今",
+    "label": "《流浪地球2》40.3亿",
+    "title": "《流浪地球2》40.3亿",
+    "detail": "饰图恒宇，内地票房40.3亿人民币，个人主演票房新高。",
+    "close": 885,
+    "beats": 4
+   },
+   {
+    "year": 2024,
+    "phase": "常青至今",
+    "label": "《红毯先生》撤档",
+    "title": "《红毯先生》撤档",
+    "detail": "春节档票房9418万人民币，2月16日撤档、3月15日重映，少见亏本。",
+    "close": 805,
+    "beats": 2
+   },
+   {
+    "year": 2026,
+    "phase": "常青至今",
+    "label": "荣誉博士·红馆跨年",
+    "title": "荣誉博士·红馆跨年",
+    "detail": "8月获浸会大学荣誉文学博士；12月起红馆20场跨年个唱。",
+    "close": 865,
+    "beats": 4
+   }
+  ],
+  "rhythm": "user"
+ },
+ {
+  "profile": "beat",
+  "person": "迈克尔·杰克逊",
+  "scope": "KING OF POP",
+  "birthYear": 1958,
+  "birthDate": "1958-08-29",
+  "birthplace": "美国印第安纳州加里",
+  "initialScore": 100,
+  "bpm": 112.5,
+  "phases": [
+   {
+    "name": "摩城少年",
+    "glyph": "童",
+    "role": "杰克逊五兄弟主唱"
+   },
+   {
+    "name": "个人起步",
+    "glyph": "声",
+    "role": "独唱歌手"
+   },
+   {
+    "name": "舞台巅峰",
+    "glyph": "舞",
+    "role": "歌手 · 舞者"
+   },
+   {
+    "name": "世界舞台",
+    "glyph": "巡",
+    "role": "唱作人 · 舞台表演者"
+   },
+   {
+    "name": "舞台起落",
+    "glyph": "歌",
+    "role": "流行音乐人"
+   },
+   {
+    "name": "最后谢幕",
+    "glyph": "幕",
+    "role": "歌手 · 舞者"
+   }
+  ],
+  "sources": {
+   "布拉格站": "https://english.radio.cz/25-years-michael-jackson-enchanted-prague-8727540",
+   "格莱美资料": "https://www.grammy.com/artists/michael-jackson/13202/",
+   "格莱美纪录": "https://www.grammy.com/news/michael-jackson-a-record-setter/",
+   "榜单回顾": "https://www.worldradiohistory.com/Archive-All-Music/Billboard/00s/2009/BB-2009-07-11.pdf",
+   "Ben": "https://www.history.com/this-day-in-history/September-2/michael-jackson-earns-his-12th-and-final-solo-1-with-you-are-not-alone",
+   "摇滚名人堂": "https://rockhall.com/inductees/michael-jackson/",
+   "国会图书馆": "https://www.loc.gov/item/86708393/",
+   "生平年表": "https://www.cbsnews.com/news/michael-jackson-timeline/",
+   "歌曲署名": "https://wearetheworldfoundation.org/the-song/credits/",
+   "Bad": "https://store-us.michaeljackson.com/products/bad-cd",
+   "公告牌专辑": "https://www.worldradiohistory.com/Archive-All-Music/Billboard/00s/2009/BB-2009-07-11.pdf",
+   "NFL": "https://www.nfl.com/photos/super-bowl-xxvii-09000d5d801f2c87",
+   "巡演中断": "https://www.latimes.com/la-me-jacksontimeline-jackson-cancels-world-tour-story.html",
+   "公告牌空降": "https://www.worldradiohistory.com/Archive-All-Music/Billboard/90s/1995/BB-1995-09-02.pdf",
+   "纽约特演": "https://www.latimes.com/archives/la-xpm-1995-12-13-ca-13510-story.html",
+   "组合名人堂": "https://rockhall.com/inductees/jackson-5/",
+   "Invincible": "https://www.worldradiohistory.com/Archive-All-Music/Billboard/00s/2001/BB-2001-11-17.pdf",
+   "复出计划": "https://www.abc.net.au/news/2009-06-26/history-key-dates-in-michael-jacksons-life/1333196"
+  },
+  "events": [
+   {
+    "year": 1958,
+    "phase": "摩城少年",
+    "label": "出生",
+    "title": "生于美国印第安纳州加里",
+    "detail": "1958 年出生于美国印第安纳州加里。",
+    "close": 100,
+    "beats": 4
+   },
+   {
+    "year": 1969,
+    "phase": "摩城少年",
+    "label": "摩城首单问世",
+    "title": "摩城首单问世",
+    "detail": "他和兄弟们推出《I Want You Back》。",
+    "close": 116,
+    "beats": 4
+   },
+   {
+    "year": 1970,
+    "phase": "摩城少年",
+    "label": "第一次登上美国榜首",
+    "title": "第一次登上美国榜首",
+    "detail": "《I Want You Back》夺得美国单曲榜冠军。",
+    "close": 155,
+    "beats": 2
+   },
+   {
+    "year": 1970,
+    "phase": "摩城少年",
+    "label": "《ABC》接棒",
+    "title": "《ABC》接棒",
+    "detail": "组合第二支美国冠军单曲。",
+    "close": 169,
+    "beats": 2
+   },
+   {
+    "year": 1970,
+    "phase": "摩城少年",
+    "label": "第三次夺冠",
+    "title": "第三次夺冠",
+    "detail": "《The Love You Save》登顶。",
+    "close": 182,
+    "beats": 2
+   },
+   {
+    "year": 1970,
+    "phase": "摩城少年",
+    "label": "出道四连冠",
+    "title": "出道四连冠",
+    "detail": "《I’ll Be There》让组合连续第四次登顶。",
+    "close": 205,
+    "beats": 4
+   },
+   {
+    "year": 1972,
+    "phase": "个人起步",
+    "label": "《Ben》单飞夺冠",
+    "title": "《Ben》单飞夺冠",
+    "detail": "他第一次以个人名义登顶美国单曲榜。",
+    "close": 229,
+    "beats": 4
+   },
+   {
+    "year": 1979,
+    "phase": "个人起步",
+    "label": "《Off the Wall》问世",
+    "title": "《Off the Wall》问世",
+    "detail": "与昆西·琼斯合作，把迪斯科、放克和灵魂乐唱进一张唱片。",
+    "close": 270,
+    "beats": 4
+   },
+   {
+    "year": 1980,
+    "phase": "个人起步",
+    "label": "首座格莱美",
+    "title": "首座格莱美",
+    "detail": "《Don’t Stop ’Til You Get Enough》获最佳R&B男歌手。",
+    "close": 299,
+    "beats": 4
+   },
+   {
+    "year": 1982,
+    "phase": "舞台巅峰",
+    "label": "《Thriller》发行",
+    "title": "《Thriller》发行",
+    "detail": "昆西·琼斯与他再度合作，推出这张九首歌的专辑。",
+    "close": 370,
+    "beats": 4
+   },
+   {
+    "year": 1983,
+    "phase": "舞台巅峰",
+    "label": "《Billie Jean》登顶",
+    "title": "《Billie Jean》登顶",
+    "detail": "在美国单曲榜拿到冠军。",
+    "close": 395,
+    "beats": 2
+   },
+   {
+    "year": 1983,
+    "phase": "舞台巅峰",
+    "label": "《Beat It》再登顶",
+    "title": "《Beat It》再登顶",
+    "detail": "同张专辑的另一支单曲也拿到冠军。",
+    "close": 421,
+    "beats": 2
+   },
+   {
+    "year": 1983,
+    "phase": "舞台巅峰",
+    "label": "月球漫步走上电视",
+    "title": "月球漫步走上电视",
+    "detail": "摩城25周年特辑中，他唱着《Billie Jean》向后滑步。",
+    "close": 510,
+    "beats": 4
+   },
+   {
+    "year": 1983,
+    "phase": "舞台巅峰",
+    "label": "《Thriller》变成短片",
+    "title": "《Thriller》变成短片",
+    "detail": "同名音乐短片把歌曲拍成了惊悚歌舞故事。",
+    "close": 546,
+    "beats": 4
+   },
+   {
+    "year": 1984,
+    "phase": "舞台巅峰",
+    "label": "拍摄广告时受伤",
+    "title": "拍摄广告时受伤",
+    "detail": "一月，拍摄百事广告时头发起火，头皮烧伤。",
+    "close": 459,
+    "beats": 4
+   },
+   {
+    "year": 1984,
+    "phase": "舞台巅峰",
+    "label": "一夜领走八座格莱美",
+    "title": "一夜领走八座格莱美",
+    "detail": "二月，《Thriller》获年度专辑，《Beat It》获年度制作。",
+    "close": 637,
+    "beats": 4
+   },
+   {
+    "year": 1985,
+    "phase": "世界舞台",
+    "label": "写下《We Are the World》",
+    "title": "写下《We Are the World》",
+    "detail": "他与莱昂内尔·里奇合作创作这首赈灾歌曲。",
+    "close": 659,
+    "beats": 4
+   },
+   {
+    "year": 1987,
+    "phase": "世界舞台",
+    "label": "《Bad》发行",
+    "title": "《Bad》发行",
+    "detail": "时隔近五年，他推出《Thriller》之后的新专辑。",
+    "close": 687,
+    "beats": 4
+   },
+   {
+    "year": 1988,
+    "phase": "世界舞台",
+    "label": "一张专辑，五首冠军",
+    "title": "一张专辑，五首冠军",
+    "detail": "《Bad》成为首张诞生五首美国冠军单曲的专辑。",
+    "close": 746,
+    "beats": 4
+   },
+   {
+    "year": 1991,
+    "phase": "世界舞台",
+    "label": "《Dangerous》登顶",
+    "title": "《Dangerous》登顶",
+    "detail": "新专辑首周登上美国专辑榜榜首。",
+    "close": 765,
+    "beats": 4
+   },
+   {
+    "year": 1993,
+    "phase": "世界舞台",
+    "label": "站上超级碗中场",
+    "title": "站上超级碗中场",
+    "detail": "一月，他在玫瑰碗球场领衔中场秀。",
+    "close": 801,
+    "beats": 4
+   },
+   {
+    "year": 1993,
+    "phase": "世界舞台",
+    "label": "世界巡演提前结束",
+    "title": "世界巡演提前结束",
+    "detail": "十一月，他宣布取消《Dangerous》巡演余下场次。",
+    "close": 545,
+    "beats": 4
+   },
+   {
+    "year": 1995,
+    "phase": "舞台起落",
+    "label": "新歌空降冠军",
+    "title": "新歌空降冠军",
+    "detail": "《You Are Not Alone》成为首支空降美国单曲榜榜首的歌。",
+    "close": 661,
+    "beats": 4
+   },
+   {
+    "year": 1995,
+    "phase": "舞台起落",
+    "label": "纽约特演延期",
+    "title": "纽约特演延期",
+    "detail": "十二月，他排练时晕倒，原定的HBO特演延期。",
+    "close": 529,
+    "beats": 4
+   },
+   {
+    "year": 1996,
+    "phase": "舞台起落",
+    "label": "布拉格开唱",
+    "title": "重回巡演舞台",
+    "detail": "《HIStory》世界巡演从布拉格启程。",
+    "close": 579,
+    "beats": 4
+   },
+   {
+    "year": 1997,
+    "phase": "舞台起落",
+    "label": "兄弟们一起入堂",
+    "title": "兄弟们一起入堂",
+    "detail": "杰克逊五兄弟入选摇滚名人堂。",
+    "close": 596,
+    "beats": 4
+   },
+   {
+    "year": 2001,
+    "phase": "舞台起落",
+    "label": "以个人身份再入堂",
+    "title": "以个人身份再入堂",
+    "detail": "这一次，名人堂铭牌上是他自己的名字。",
+    "close": 637,
+    "beats": 2
+   },
+   {
+    "year": 2001,
+    "phase": "舞台起落",
+    "label": "《Invincible》登顶",
+    "title": "《Invincible》登顶",
+    "detail": "十一月，新专辑空降美国专辑榜榜首。",
+    "close": 663,
+    "beats": 2
+   },
+   {
+    "year": 2009,
+    "phase": "最后谢幕",
+    "label": "宣布伦敦复出演唱会",
+    "title": "宣布伦敦复出演唱会",
+    "detail": "三月，他在伦敦公布《This Is It》演出计划。",
+    "close": 708,
+    "beats": 4
+   },
+   {
+    "year": 2009,
+    "phase": "最后谢幕",
+    "label": "未能赴约的舞台",
+    "title": "未能赴约的舞台",
+    "detail": "6月25日，迈克尔·杰克逊去世，享年50岁。",
+    "beats": 4
+   }
+  ]
+ },
+ {
+  "person": "拿破仑",
+  "scope": "法兰西第一帝国皇帝",
+  "birthYear": 1769,
+  "birthplace": "科西嘉阿雅克肖",
+  "profile": "beat",
+  "rhythm": "user",
+  "chartOnly": false,
+  "initialScore": 100,
+  "phases": [
+   {
+    "name": "科西嘉",
+    "glyph": "科",
+    "role": "科西嘉少年"
+   },
+   {
+    "name": "意大利",
+    "glyph": "意",
+    "role": "意大利军团"
+   },
+   {
+    "name": "帝国",
+    "glyph": "帝",
+    "role": "法兰西皇帝"
+   },
+   {
+    "name": "流放",
+    "glyph": "放",
+    "role": "厄尔巴与圣赫勒拿"
+   }
+  ],
+  "sources": {
+   "拿破仑": "https://zh.wikipedia.org/wiki/拿破仑一世"
+  },
+  "events": [
+   {
+    "year": 1769,
+    "phase": "科西嘉",
+    "label": "阿雅克肖出生",
+    "title": "生于科西嘉阿雅克肖",
+    "detail": "生于科西嘉岛阿雅克肖，家中次子。",
+    "close": 100,
+    "beats": 4
+   },
+   {
+    "year": 1779,
+    "phase": "科西嘉",
+    "label": "军校",
+    "title": "入布里埃纳军校",
+    "detail": "入布里埃纳军校，同学笑他口音。",
+    "close": 115,
+    "beats": 4
+   },
+   {
+    "year": 1785,
+    "phase": "科西嘉",
+    "label": "炮兵少尉",
+    "title": "任炮兵少尉",
+    "detail": "毕业于巴黎军校，任炮兵少尉。",
+    "close": 125,
+    "beats": 4
+   },
+   {
+    "year": 1793,
+    "phase": "科西嘉",
+    "label": "土伦",
+    "title": "土伦战役立功",
+    "detail": "土伦战役立功，晋升准将。",
+    "close": 170,
+    "beats": 4
+   },
+   {
+    "year": 1795,
+    "phase": "意大利",
+    "label": "镇压保王党",
+    "title": "镇压保王党起义",
+    "detail": "葡月镇压保王党，声名鹊起。",
+    "close": 200,
+    "beats": 4
+   },
+   {
+    "year": 1796,
+    "phase": "意大利",
+    "label": "意大利",
+    "title": "意大利战役连捷",
+    "detail": "意大利战役连战连捷，名声大噪。",
+    "close": 240,
+    "beats": 4
+   },
+   {
+    "year": 1797,
+    "phase": "意大利",
+    "label": "坎波福尔米奥",
+    "title": "坎波福尔米奥和约",
+    "detail": "迫使奥地利签订坎波福尔米奥和约。",
+    "close": 260,
+    "beats": 4
+   },
+   {
+    "year": 1798,
+    "phase": "意大利",
+    "label": "埃及",
+    "title": "远征埃及",
+    "detail": "远征埃及，舰队被纳尔逊歼灭。",
+    "close": 250,
+    "beats": 4
+   },
+   {
+    "year": 1799,
+    "phase": "帝国",
+    "label": "雾月政变",
+    "title": "雾月政变",
+    "detail": "雾月政变，任第一执政。",
+    "close": 330,
+    "beats": 4
+   },
+   {
+    "year": 1800,
+    "phase": "帝国",
+    "label": "马伦戈",
+    "title": "马伦戈战役",
+    "detail": "翻越阿尔卑斯，马伦戈险胜。",
+    "close": 360,
+    "beats": 4
+   },
+   {
+    "year": 1802,
+    "phase": "帝国",
+    "label": "终身执政",
+    "title": "任终身执政",
+    "detail": "任终身执政，权力巩固。",
+    "close": 390,
+    "beats": 4
+   },
+   {
+    "year": 1804,
+    "phase": "帝国",
+    "label": "加冕称帝",
+    "title": "加冕称帝",
+    "detail": "加冕称帝，建立法兰西第一帝国。",
+    "close": 430,
+    "beats": 4
+   },
+   {
+    "year": 1805,
+    "phase": "帝国",
+    "label": "奥斯特里茨",
+    "title": "奥斯特里茨大捷",
+    "detail": "奥斯特里茨大捷，击败俄奥联军。",
+    "close": 520,
+    "beats": 4
+   },
+   {
+    "year": 1806,
+    "phase": "帝国",
+    "label": "耶拿",
+    "title": "耶拿击溃普鲁士",
+    "detail": "耶拿战役击溃普鲁士。",
+    "close": 560,
+    "beats": 4
+   },
+   {
+    "year": 1807,
+    "phase": "帝国",
+    "label": "提尔西特",
+    "title": "提尔西特和约",
+    "detail": "提尔西特和约，称雄欧洲。",
+    "close": 600,
+    "beats": 4
+   },
+   {
+    "year": 1809,
+    "phase": "帝国",
+    "label": "瓦格拉姆",
+    "title": "瓦格拉姆再胜奥军",
+    "detail": "瓦格拉姆再胜奥军，迫使奥国求和。",
+    "close": 610,
+    "beats": 4
+   },
+   {
+    "year": 1810,
+    "phase": "帝国",
+    "label": "娶奥地利公主",
+    "title": "娶玛丽·路易丝",
+    "detail": "娶奥地利公主玛丽·路易丝，与哈布斯堡联姻。",
+    "close": 615,
+    "beats": 4
+   },
+   {
+    "year": 1812,
+    "phase": "帝国",
+    "label": "远征俄国",
+    "title": "远征俄国",
+    "detail": "远征俄国，六十万大军几乎覆没。",
+    "close": 280,
+    "beats": 4
+   },
+   {
+    "year": 1813,
+    "phase": "帝国",
+    "label": "莱比锡",
+    "title": "莱比锡战败",
+    "detail": "莱比锡战败，帝国动摇。",
+    "close": 210,
+    "beats": 4
+   },
+   {
+    "year": 1814,
+    "phase": "流放",
+    "label": "退位",
+    "title": "退位，流放厄尔巴",
+    "detail": "退位，流放厄尔巴岛。",
+    "close": 150,
+    "beats": 4
+   },
+   {
+    "year": 1815,
+    "phase": "流放",
+    "label": "百日王朝",
+    "title": "逃离厄尔巴",
+    "detail": "逃离厄尔巴，百日王朝。",
+    "close": 280,
+    "beats": 4
+   },
+   {
+    "year": 1815,
+    "phase": "流放",
+    "label": "滑铁卢",
+    "title": "滑铁卢战败",
+    "detail": "滑铁卢战败，帝国终结。",
+    "close": 90,
+    "beats": 4
+   },
+   {
+    "year": 1821,
+    "phase": "流放",
+    "label": "圣赫勒拿",
+    "title": "病逝圣赫勒拿",
+    "detail": "流放圣赫勒拿，病逝岛上。",
+    "close": 80,
+    "beats": 4
+   }
+  ]
+ },
+ {
+  "profile": "beat",
+  "person": "尼古拉斯·凯奇",
+  "scope": "影帝 · “烂片之王” · 还债翻身",
+  "birthYear": 1964,
+  "birthDate": "1964-01-07",
+  "birthplace": "美国加州长滩",
+  "initialScore": 100,
+  "bpm": 112.5,
+  "phases": [
+   {
+    "name": "改名起步",
+    "glyph": "改",
+    "role": "新人演员"
+   },
+   {
+    "name": "独立片宠儿",
+    "glyph": "演",
+    "role": "独立电影演员"
+   },
+   {
+    "name": "影帝与动作巨星",
+    "glyph": "帝",
+    "role": "奥斯卡影帝 · 动作明星"
+   },
+   {
+    "name": "商业大片期",
+    "glyph": "商",
+    "role": "商业片主演"
+   },
+   {
+    "name": "债务危机",
+    "glyph": "债",
+    "role": "负债演员"
+   },
+   {
+    "name": "还债烂片期",
+    "glyph": "还",
+    "role": "多产演员"
+   },
+   {
+    "name": "口碑翻身",
+    "glyph": "翻",
+    "role": "性格演员 · 制片"
+   }
+  ],
+  "sources": {
+   "维基生平": "https://en.wikipedia.org/wiki/Nicolas_Cage",
+   "作品表": "https://en.wikipedia.org/wiki/Nicolas_Cage_filmography",
+   "奥斯卡68届": "https://en.wikipedia.org/wiki/68th_Academy_Awards",
+   "开放的美国学府": "https://en.wikipedia.org/wiki/Fast_Times_at_Ridgemont_High",
+   "山谷女孩": "https://en.wikipedia.org/wiki/Valley_Girl_(1983_film)",
+   "Birdy": "https://en.wikipedia.org/wiki/Birdy_(film)",
+   "月色撩人": "https://en.wikipedia.org/wiki/Moonstruck",
+   "我心狂野": "https://en.wikipedia.org/wiki/Wild_at_Heart_(film)",
+   "远离拉斯维加斯": "https://en.wikipedia.org/wiki/Leaving_Las_Vegas_(film)",
+   "勇闯夺命岛": "https://en.wikipedia.org/wiki/The_Rock_(film)",
+   "空中监狱": "https://en.wikipedia.org/wiki/Con_Air",
+   "变脸": "https://en.wikipedia.org/wiki/Face/Off",
+   "天使之城": "https://en.wikipedia.org/wiki/City_of_Angels_(film)",
+   "极速60秒": "https://en.wikipedia.org/wiki/Gone_in_60_Seconds_(2000_film)",
+   "改编剧本": "https://en.wikipedia.org/wiki/Adaptation_(film)",
+   "国家宝藏": "https://en.wikipedia.org/wiki/National_Treasure_(film)",
+   "战争之王": "https://en.wikipedia.org/wiki/Lord_of_War",
+   "异教徒": "https://en.wikipedia.org/wiki/The_Wicker_Man_(2006_film)",
+   "国家宝藏2": "https://en.wikipedia.org/wiki/National_Treasure:_Book_of_Secrets",
+   "灵魂战车2": "https://en.wikipedia.org/wiki/Ghost_Rider:_Spirit_of_Vengeance",
+   "疯狂原始人": "https://en.wikipedia.org/wiki/The_Croods",
+   "末日迷踪": "https://en.wikipedia.org/wiki/Left_Behind_(2014_film)",
+   "狗咬狗": "https://en.wikipedia.org/wiki/Dog_Eat_Dog_(2016_film)",
+   "妈妈与爸爸": "https://en.wikipedia.org/wiki/Mom_and_Dad_(2017_film)",
+   "曼蒂": "https://en.wikipedia.org/wiki/Mandy_(2018_film)",
+   "平行宇宙": "https://en.wikipedia.org/wiki/Spider-Man:_Into_the_Spider-Verse",
+   "猪": "https://en.wikipedia.org/wiki/Pig_(2021_film)",
+   "梦想情景": "https://en.wikipedia.org/wiki/Dream_Scenario",
+   "长腿": "https://en.wikipedia.org/wiki/Longlegs",
+   "Spider-Noir": "https://en.wikipedia.org/wiki/Spider-Noir",
+   "GQ2022": "https://www.gq.com/story/nicolas-cage-april-cover-profile",
+   "NYT2019": "https://www.nytimes.com/interactive/2019/08/07/magazine/nicolas-cage-interview.html"
+  },
+  "events": [
+   {
+    "year": 1964,
+    "phase": "改名起步",
+    "label": "出生",
+    "title": "生于美国加州长滩",
+    "detail": "1964 年出生于美国加州长滩。",
+    "close": 100,
+    "beats": 4
+   },
+   {
+    "year": 1982,
+    "phase": "改名起步",
+    "label": "《开放的美国学府》",
+    "title": "银幕首秀",
+    "detail": "银幕首秀《开放的美国学府》，署名仍是科波拉。",
+    "close": 110,
+    "beats": 2
+   },
+   {
+    "year": 1983,
+    "phase": "改名起步",
+    "label": "改名凯奇",
+    "title": "改名凯奇首演主角",
+    "detail": "脱离科波拉姓氏改名凯奇，首次主演《山谷女孩》。",
+    "close": 128,
+    "beats": 2
+   },
+   {
+    "year": 1984,
+    "phase": "改名起步",
+    "label": "《Birdy》",
+    "title": "为戏拔牙",
+    "detail": "为演伤兵拔掉两颗门牙，出演《Birdy》。",
+    "close": 145,
+    "beats": 2
+   },
+   {
+    "year": 1987,
+    "phase": "独立片宠儿",
+    "label": "《月色撩人》",
+    "title": "《月色撩人》突破",
+    "detail": "主演《月色撩人》获金球奖最佳男主角提名，事业突破。",
+    "close": 185,
+    "beats": 4
+   },
+   {
+    "year": 1990,
+    "phase": "独立片宠儿",
+    "label": "《我心狂野》",
+    "title": "戛纳金棕榈",
+    "detail": "主演林奇《我心狂野》，获戛纳电影节金棕榈奖。",
+    "close": 220,
+    "beats": 2
+   },
+   {
+    "year": 1995,
+    "phase": "影帝与动作巨星",
+    "label": "《远离拉斯维加斯》",
+    "title": "《远离拉斯维加斯》",
+    "detail": "主演独立片《远离拉斯维加斯》，饰酗酒编剧。",
+    "close": 250,
+    "beats": 4
+   },
+   {
+    "year": 1996,
+    "phase": "影帝与动作巨星",
+    "label": "奥斯卡影帝",
+    "title": "奥斯卡最佳男主角",
+    "detail": "凭《远离拉斯维加斯》获第68届奥斯卡最佳男主角。",
+    "close": 550,
+    "beats": 4
+   },
+   {
+    "year": 1996,
+    "phase": "影帝与动作巨星",
+    "label": "《勇闯夺命岛》",
+    "title": "转型动作明星",
+    "detail": "主演动作片《勇闯夺命岛》，全球票房约3.36亿美元。",
+    "close": 600,
+    "beats": 2
+   },
+   {
+    "year": 1997,
+    "phase": "影帝与动作巨星",
+    "label": "《空中监狱》",
+    "title": "《空中监狱》",
+    "detail": "《空中监狱》全球票房约2.24亿美元。",
+    "close": 640,
+    "beats": 2
+   },
+   {
+    "year": 1997,
+    "phase": "影帝与动作巨星",
+    "label": "《变脸》",
+    "title": "《变脸》",
+    "detail": "与特拉沃尔塔互换角色，《变脸》全球约2.46亿美元。",
+    "close": 690,
+    "beats": 2
+   },
+   {
+    "year": 1998,
+    "phase": "影帝与动作巨星",
+    "label": "《天使之城》",
+    "title": "《天使之城》",
+    "detail": "主演浪漫奇幻片《天使之城》，翻拍自《柏林苍穹下》。",
+    "close": 720,
+    "beats": 2
+   },
+   {
+    "year": 2000,
+    "phase": "影帝与动作巨星",
+    "label": "《极速60秒》",
+    "title": "《极速60秒》",
+    "detail": "主演盗车动作片《极速60秒》，全球票房约2.37亿美元。",
+    "close": 760,
+    "beats": 2
+   },
+   {
+    "year": 2002,
+    "phase": "影帝与动作巨星",
+    "label": "《改编剧本》",
+    "title": "再提奥斯卡",
+    "detail": "在《改编剧本》中分饰两角，第二次获奥斯卡最佳男主角提名。",
+    "close": 820,
+    "beats": 4
+   },
+   {
+    "year": 2004,
+    "phase": "商业大片期",
+    "label": "《国家宝藏》",
+    "title": "《国家宝藏》",
+    "detail": "主演寻宝冒险片《国家宝藏》，全球票房约3.48亿美元。",
+    "close": 880,
+    "beats": 4
+   },
+   {
+    "year": 2005,
+    "phase": "商业大片期",
+    "label": "《战争之王》",
+    "title": "《战争之王》",
+    "detail": "主演《战争之王》，表演获好评但票房冷淡。",
+    "close": 850,
+    "beats": 4
+   },
+   {
+    "year": 2006,
+    "phase": "商业大片期",
+    "label": "《异教徒》",
+    "title": "《异教徒》恶评",
+    "detail": "翻拍《异教徒》遭恶评，未能收回4000万美元成本。",
+    "close": 800,
+    "beats": 4
+   },
+   {
+    "year": 2007,
+    "phase": "商业大片期",
+    "label": "《国家宝藏2》",
+    "title": "生涯票房巅峰",
+    "detail": "《国家宝藏2》全球票房约4.59亿美元，创生涯票房巅峰。",
+    "close": 950,
+    "beats": 4
+   },
+   {
+    "year": 2009,
+    "phase": "债务危机",
+    "label": "债务危机",
+    "title": "债务危机爆发",
+    "detail": "IRS追讨2007年度逾620万美元欠税；他起诉前财务经理索赔2000万美元。",
+    "close": 450,
+    "beats": 4
+   },
+   {
+    "year": 2010,
+    "phase": "债务危机",
+    "label": "卖宅还债",
+    "title": "卖宅还债",
+    "detail": "曾拥 15 处住宅、城堡与私人岛；Bel Air 豪宅 2010 年 11 月以 1050 万美元售出。",
+    "close": 400,
+    "beats": 2
+   },
+   {
+    "year": 2011,
+    "phase": "还债烂片期",
+    "label": "VOD还债",
+    "title": "大量接片还债",
+    "detail": "为还债大量接片，开启直发视频时期，自称像流水线。",
+    "close": 350,
+    "beats": 2
+   },
+   {
+    "year": 2012,
+    "phase": "还债烂片期",
+    "label": "《灵魂战车2》",
+    "title": "《灵魂战车2》",
+    "detail": "《灵魂战车2》恶评，票房较前作大幅回落。",
+    "close": 300,
+    "beats": 2
+   },
+   {
+    "year": 2013,
+    "phase": "还债烂片期",
+    "label": "《疯狂原始人》",
+    "title": "配音票房大卖",
+    "detail": "配音《疯狂原始人》，全球票房约5.87亿美元，生涯最高。",
+    "close": 360,
+    "beats": 2
+   },
+   {
+    "year": 2014,
+    "phase": "还债烂片期",
+    "label": "《末日迷踪》",
+    "title": "《末日迷踪》零好评",
+    "detail": "《末日迷踪》烂番茄0%好评，获金酸梅三项提名。",
+    "close": 120,
+    "beats": 2
+   },
+   {
+    "year": 2016,
+    "phase": "还债烂片期",
+    "label": "《狗咬狗》",
+    "title": "戛纳闭幕片",
+    "detail": "《狗咬狗》任戛纳导演双周闭幕片，获邪典好评。",
+    "close": 140,
+    "beats": 2
+   },
+   {
+    "year": 2017,
+    "phase": "还债烂片期",
+    "label": "《妈妈与爸爸》",
+    "title": "《妈妈与爸爸》",
+    "detail": "主演邪典喜剧《妈妈与爸爸》，约翰·沃特斯列年度第四。",
+    "close": 90,
+    "beats": 2
+   },
+   {
+    "year": 2018,
+    "phase": "口碑翻身",
+    "label": "《曼蒂》",
+    "title": "《曼蒂》口碑翻身",
+    "detail": "《曼蒂》圣丹斯首映获盛赞，被视为表演回归。",
+    "close": 400,
+    "beats": 4
+   },
+   {
+    "year": 2018,
+    "phase": "口碑翻身",
+    "label": "《平行宇宙》",
+    "title": "配音蜘蛛侠Noir",
+    "detail": "配音《蜘蛛侠：平行宇宙》蜘蛛侠Noir，全球约3.95亿美元。",
+    "close": 440,
+    "beats": 2
+   },
+   {
+    "year": 2020,
+    "phase": "口碑翻身",
+    "label": "无债一身轻",
+    "title": "还清全部债务",
+    "detail": "据GQ报道约2020年还清全部债务，始终未申请破产。",
+    "close": 500,
+    "beats": 4
+   },
+   {
+    "year": 2021,
+    "phase": "口碑翻身",
+    "label": "《猪》",
+    "title": "《猪》获赞誉",
+    "detail": "主演《猪》获评论界赞誉，提名评论家选择奖最佳男主角。",
+    "close": 540,
+    "beats": 2
+   },
+   {
+    "year": 2023,
+    "phase": "口碑翻身",
+    "label": "《梦想情景》",
+    "title": "第五次金球提名",
+    "detail": "主演《梦想情景》，获第五次金球奖最佳男主角提名。",
+    "close": 580,
+    "beats": 4
+   },
+   {
+    "year": 2024,
+    "phase": "口碑翻身",
+    "label": "《长腿》",
+    "title": "《长腿》票房黑马",
+    "detail": "主演恐怖片《长腿》，不足1000万美元成本收全球约1.28亿美元。",
+    "close": 850,
+    "beats": 4
+   },
+   {
+    "year": 2026,
+    "phase": "口碑翻身",
+    "label": "《Spider-Noir》",
+    "title": "剧集获艾美奖",
+    "detail": "主演真人版剧集《Spider-Noir》（此前“获五项艾美奖”未能核实，已删）。",
+    "beats": 4
+   }
+  ],
+  "chartOnly": false,
+  "rhythm": "user"
+ },
+ {
+  "person": "乔布斯",
+  "scope": "苹果公司创始人",
+  "birthYear": 1955,
+  "birthplace": "旧金山",
+  "profile": "beat",
+  "rhythm": "user",
+  "chartOnly": false,
+  "initialScore": 100,
+  "phases": [
+   {
+    "name": "车库",
+    "glyph": "创",
+    "role": "苹果创始人"
+   },
+   {
+    "name": "出走",
+    "glyph": "走",
+    "role": "被逐者"
+   },
+   {
+    "name": "回归",
+    "glyph": "归",
+    "role": "回归掌门"
+   },
+   {
+    "name": "巅峰",
+    "glyph": "峰",
+    "role": "苹果 CEO"
+   }
+  ],
+  "sources": {
+   "乔布斯": "https://zh.wikipedia.org/wiki/史蒂夫·乔布斯"
+  },
+  "events": [
+   {
+    "year": 1955,
+    "phase": "车库",
+    "label": "旧金山出生",
+    "title": "生于旧金山，被收养",
+    "detail": "生于旧金山，被保罗与克拉拉收养。",
+    "close": 100,
+    "beats": 4
+   },
+   {
+    "year": 1968,
+    "phase": "车库",
+    "label": "惠普实习",
+    "title": "致电惠普，获实习",
+    "detail": "少年时致电惠普创始人，获暑期实习。",
+    "close": 110,
+    "beats": 4
+   },
+   {
+    "year": 1972,
+    "phase": "车库",
+    "label": "辍学",
+    "title": "里德学院辍学",
+    "detail": "入里德学院半年后退学，旁听书法课。",
+    "close": 115,
+    "beats": 4
+   },
+   {
+    "year": 1974,
+    "phase": "车库",
+    "label": "印度朝圣",
+    "title": "印度朝圣",
+    "detail": "赴印度朝圣，回后在雅达利工作。",
+    "close": 120,
+    "beats": 4
+   },
+   {
+    "year": 1976,
+    "phase": "车库",
+    "label": "车库创业",
+    "title": "车库创立苹果",
+    "detail": "与沃兹尼亚克在车库创立苹果。",
+    "close": 170,
+    "beats": 4
+   },
+   {
+    "year": 1977,
+    "phase": "车库",
+    "label": "Apple II",
+    "title": "发布 Apple II",
+    "detail": "Apple II 发布，个人电脑走进家庭。",
+    "close": 250,
+    "beats": 4
+   },
+   {
+    "year": 1980,
+    "phase": "车库",
+    "label": "苹果上市",
+    "title": "苹果上市",
+    "detail": "苹果在纳斯达克上市，乔布斯身家过亿。",
+    "close": 290,
+    "beats": 4
+   },
+   {
+    "year": 1983,
+    "phase": "车库",
+    "label": "Lisa 失败",
+    "title": "Lisa 电脑失败",
+    "detail": "Lisa 定价过高，市场失利。",
+    "close": 275,
+    "beats": 4
+   },
+   {
+    "year": 1984,
+    "phase": "车库",
+    "label": "Macintosh",
+    "title": "推出 Macintosh",
+    "detail": "推出 Macintosh，图形界面个人电脑。",
+    "close": 330,
+    "beats": 4
+   },
+   {
+    "year": 1985,
+    "phase": "出走",
+    "label": "被逐出苹果",
+    "title": "与董事会决裂",
+    "detail": "与董事会决裂，离开苹果。",
+    "close": 140,
+    "beats": 4
+   },
+   {
+    "year": 1986,
+    "phase": "出走",
+    "label": "收购皮克斯",
+    "title": "收购皮克斯",
+    "detail": "收购皮克斯动画工作室。",
+    "close": 180,
+    "beats": 4
+   },
+   {
+    "year": 1988,
+    "phase": "出走",
+    "label": "NeXT 电脑",
+    "title": "NeXT 电脑发布",
+    "detail": "NeXT 电脑发布，定价高昂销量有限。",
+    "close": 200,
+    "beats": 4
+   },
+   {
+    "year": 1995,
+    "phase": "出走",
+    "label": "玩具总动员",
+    "title": "《玩具总动员》上映",
+    "detail": "《玩具总动员》上映，皮克斯上市。",
+    "close": 240,
+    "beats": 4
+   },
+   {
+    "year": 1997,
+    "phase": "回归",
+    "label": "回归苹果",
+    "title": "回归苹果",
+    "detail": "回归苹果，任临时 CEO。",
+    "close": 320,
+    "beats": 4
+   },
+   {
+    "year": 1998,
+    "phase": "回归",
+    "label": "iMac",
+    "title": "推出 iMac",
+    "detail": "推出 iMac，苹果起死回生。",
+    "close": 400,
+    "beats": 4
+   },
+   {
+    "year": 2001,
+    "phase": "巅峰",
+    "label": "iPod",
+    "title": "推出 iPod",
+    "detail": "推出 iPod，改变音乐产业。",
+    "close": 470,
+    "beats": 4
+   },
+   {
+    "year": 2003,
+    "phase": "巅峰",
+    "label": "确诊癌症",
+    "title": "确诊胰腺神经内分泌肿瘤",
+    "detail": "确诊胰腺神经内分泌肿瘤，推迟手术。",
+    "close": 430,
+    "beats": 4
+   },
+   {
+    "year": 2007,
+    "phase": "巅峰",
+    "label": "iPhone",
+    "title": "发布 iPhone",
+    "detail": "发布 iPhone，重新定义手机。",
+    "close": 620,
+    "beats": 4
+   },
+   {
+    "year": 2010,
+    "phase": "巅峰",
+    "label": "iPad",
+    "title": "推出 iPad",
+    "detail": "推出 iPad，开辟平板市场。",
+    "close": 660,
+    "beats": 4
+   },
+   {
+    "year": 2011,
+    "phase": "巅峰",
+    "label": "去世",
+    "title": "辞任 CEO，病逝",
+    "detail": "8 月辞任 CEO，10 月 5 日病逝，年五十六。",
+    "close": 520,
+    "beats": 4
+   }
+  ]
+ },
+ {
+  "person": "丘吉尔",
+  "scope": "英国首相 · 二战领袖",
+  "birthYear": 1874,
+  "birthplace": "英国布莱尼姆宫",
+  "profile": "beat",
+  "rhythm": "user",
+  "chartOnly": false,
+  "initialScore": 100,
+  "phases": [
+   {
+    "name": "早年",
+    "glyph": "早",
+    "role": "军人与议员"
+   },
+   {
+    "name": "一战",
+    "glyph": "战",
+    "role": "海军大臣"
+   },
+   {
+    "name": "二战",
+    "glyph": "二",
+    "role": "战时首相"
+   },
+   {
+    "name": "战后",
+    "glyph": "后",
+    "role": "再任首相"
+   }
+  ],
+  "sources": {
+   "百科": "https://en.wikipedia.org/wiki/Winston_Churchill"
+  },
+  "events": [
+   {
+    "year": 1874,
+    "phase": "早年",
+    "label": "出生",
+    "title": "丘吉尔生于布莱尼姆宫",
+    "detail": "1874 年生于英国贵族家庭。",
+    "close": 100,
+    "beats": 4
+   },
+   {
+    "year": 1895,
+    "phase": "早年",
+    "label": "骑兵军官",
+    "title": "加入骑兵团",
+    "detail": "军校毕业后成为骑兵军官。",
+    "close": 120,
+    "beats": 4
+   },
+   {
+    "year": 1899,
+    "phase": "早年",
+    "label": "布尔战争被俘",
+    "title": "越狱成名",
+    "detail": "南非布尔战争被俘，越狱后成了英雄。",
+    "close": 150,
+    "beats": 4
+   },
+   {
+    "year": 1900,
+    "phase": "早年",
+    "label": "当选议员",
+    "title": "进入下议院",
+    "detail": "1900 年当选议员，开始政治生涯。",
+    "close": 180,
+    "beats": 4
+   },
+   {
+    "year": 1911,
+    "phase": "一战",
+    "label": "海军大臣",
+    "title": "出任第一海务大臣",
+    "detail": "他推动海军现代化，站到权力中心。",
+    "close": 220,
+    "beats": 4
+   },
+   {
+    "year": 1915,
+    "phase": "一战",
+    "label": "加里波利失败",
+    "title": "辞职",
+    "detail": "加里波利登陆惨败，他被迫辞职。",
+    "close": 120,
+    "beats": 4
+   },
+   {
+    "year": 1924,
+    "phase": "一战",
+    "label": "财政大臣",
+    "title": "重返内阁",
+    "detail": "1924 年出任财政大臣，重回权力中心。",
+    "close": 200,
+    "beats": 4
+   },
+   {
+    "year": 1929,
+    "phase": "一战",
+    "label": "荒野十年",
+    "title": "失去席位",
+    "detail": "保守党失利，他进入长达十年的政治荒野。",
+    "close": 100,
+    "beats": 4
+   },
+   {
+    "year": 1939,
+    "phase": "二战",
+    "label": "重返海军部",
+    "title": "二战爆发",
+    "detail": "二战爆发，他被召回海军部。",
+    "close": 180,
+    "beats": 4
+   },
+   {
+    "year": 1940,
+    "phase": "二战",
+    "label": "出任首相",
+    "title": "接任战时首相",
+    "detail": "1940 年 5 月，他接任首相。",
+    "close": 400,
+    "beats": 4
+   },
+   {
+    "year": 1940,
+    "phase": "二战",
+    "label": "敦刻尔克",
+    "title": "大撤退",
+    "detail": "敦刻尔克大撤退，他说“我们绝不投降”。",
+    "close": 650,
+    "beats": 4
+   },
+   {
+    "year": 1941,
+    "phase": "二战",
+    "label": "永不投降",
+    "title": "领导英国独撑",
+    "detail": "在最黑暗的年份，他成了英国的声音。",
+    "close": 700,
+    "beats": 4
+   },
+   {
+    "year": 1941,
+    "phase": "二战",
+    "label": "大西洋宪章",
+    "title": "与罗斯福会晤",
+    "detail": "与罗斯福发表《大西洋宪章》。",
+    "close": 720,
+    "beats": 4
+   },
+   {
+    "year": 1945,
+    "phase": "战后",
+    "label": "二战胜利却落选",
+    "title": "工党大胜",
+    "detail": "战争赢了，选民却把他赶下台。",
+    "close": 300,
+    "beats": 4
+   },
+   {
+    "year": 1946,
+    "phase": "战后",
+    "label": "铁幕演说",
+    "title": "冷战开场",
+    "detail": "富尔顿“铁幕”演说，冷战格局成形。",
+    "close": 350,
+    "beats": 4
+   },
+   {
+    "year": 1951,
+    "phase": "战后",
+    "label": "再任首相",
+    "title": "重返唐宁街",
+    "detail": "1951 年，他再次出任首相。",
+    "close": 500,
+    "beats": 4
+   },
+   {
+    "year": 1953,
+    "phase": "战后",
+    "label": "诺贝尔文学奖",
+    "title": "获文学奖",
+    "detail": "1953 年获诺贝尔文学奖。",
+    "close": 550,
+    "beats": 4
+   },
+   {
+    "year": 1965,
+    "phase": "战后",
+    "label": "逝世",
+    "title": "伦敦国葬",
+    "detail": "1965 年逝世，英国为他举行国葬。",
+    "close": 530,
+    "beats": 4
+   }
+  ],
+  "neonEnding": true
+ },
+ {
+  "person": "宋江",
+  "scope": "梁山泊主 · 天魁星",
+  "birthYear": 1086,
+  "birthplace": "郓城县宋家村",
+  "profile": "beat",
+  "rhythm": "user",
+  "chartOnly": false,
+  "initialScore": 100,
+  "note": "《水浒传》文学人物；生年按出场「年及三旬」推算为约 1086 年，各事件年份均为叙事推算，非史实纪年。",
+  "phases": [
+   {
+    "name": "郓城",
+    "glyph": "吏",
+    "role": "郓城押司"
+   },
+   {
+    "name": "梁山",
+    "glyph": "梁",
+    "role": "梁山泊主"
+   },
+   {
+    "name": "招安",
+    "glyph": "安",
+    "role": "朝廷命官"
+   },
+   {
+    "name": "南征",
+    "glyph": "征",
+    "role": "征方腊先锋"
+   }
+  ],
+  "sources": {
+   "水浒": "https://zh.wikisource.org/wiki/水滸傳"
+  },
+  "events": [
+   {
+    "year": 1086,
+    "phase": "郓城",
+    "label": "郓城出生",
+    "title": "生于郓城县宋家村",
+    "detail": "生于郓城县宋家村，家中排行第三。",
+    "close": 100,
+    "beats": 4
+   },
+   {
+    "year": 1105,
+    "phase": "郓城",
+    "label": "郓城押司",
+    "title": "在郓城县做押司",
+    "detail": "在郓城县做押司，人称孝义黑三郎。",
+    "close": 120,
+    "beats": 4
+   },
+   {
+    "year": 1112,
+    "phase": "郓城",
+    "label": "江湖扬名",
+    "title": "仗义疏财，名满山东",
+    "detail": "仗义疏财，江湖人称及时雨。",
+    "close": 132,
+    "beats": 4
+   },
+   {
+    "year": 1116,
+    "phase": "郓城",
+    "label": "私放晁盖",
+    "title": "私放晁盖，义字当头",
+    "detail": "晁盖劫生辰纲事发，宋江冒死报信。",
+    "close": 145,
+    "beats": 4
+   },
+   {
+    "year": 1117,
+    "phase": "郓城",
+    "label": "怒杀阎婆惜",
+    "title": "怒杀阎婆惜",
+    "detail": "阎婆惜以书信相胁，宋江怒而杀之。",
+    "close": 85,
+    "beats": 4
+   },
+   {
+    "year": 1117,
+    "phase": "梁山",
+    "label": "柴进庄避难",
+    "title": "投柴进庄避难",
+    "detail": "杀惜后逃亡，投奔柴进庄。",
+    "close": 105,
+    "beats": 4
+   },
+   {
+    "year": 1118,
+    "phase": "梁山",
+    "label": "清风山落草",
+    "title": "清风山结识花荣",
+    "detail": "逃亡途中结识花荣，清风山落草。",
+    "close": 130,
+    "beats": 4
+   },
+   {
+    "year": 1118,
+    "phase": "梁山",
+    "label": "收秦明",
+    "title": "设计收秦明、黄信",
+    "detail": "设计收降秦明、黄信，势力渐成。",
+    "close": 155,
+    "beats": 4
+   },
+   {
+    "year": 1119,
+    "phase": "梁山",
+    "label": "江州题反诗",
+    "title": "浔阳楼题反诗",
+    "detail": "浔阳楼题反诗，被判死罪。",
+    "close": 95,
+    "beats": 4
+   },
+   {
+    "year": 1119,
+    "phase": "梁山",
+    "label": "劫法场",
+    "title": "梁山好汉劫法场",
+    "detail": "梁山好汉劫法场，宋江上梁山。",
+    "close": 200,
+    "beats": 4
+   },
+   {
+    "year": 1119,
+    "phase": "梁山",
+    "label": "白龙庙聚义",
+    "title": "白龙庙小聚义",
+    "detail": "白龙庙二十九人聚义，同上梁山。",
+    "close": 215,
+    "beats": 4
+   },
+   {
+    "year": 1120,
+    "phase": "梁山",
+    "label": "三打祝家庄",
+    "title": "三打祝家庄",
+    "detail": "三打祝家庄，梁山粮草渐丰。",
+    "close": 260,
+    "beats": 4
+   },
+   {
+    "year": 1120,
+    "phase": "梁山",
+    "label": "大破高唐州",
+    "title": "大破高唐州",
+    "detail": "大破高唐州，救出柴进。",
+    "close": 280,
+    "beats": 4
+   },
+   {
+    "year": 1120,
+    "phase": "梁山",
+    "label": "晁盖中箭",
+    "title": "晁盖中箭，继任寨主",
+    "detail": "晁盖中箭身亡，宋江继任寨主。",
+    "close": 310,
+    "beats": 4
+   },
+   {
+    "year": 1121,
+    "phase": "梁山",
+    "label": "智取大名府",
+    "title": "智取大名府",
+    "detail": "智取大名府，救卢俊义、石秀。",
+    "close": 350,
+    "beats": 4
+   },
+   {
+    "year": 1121,
+    "phase": "梁山",
+    "label": "梁山聚义",
+    "title": "一百单八将排座次",
+    "detail": "一百单八将排座次，梁山全盛。",
+    "close": 560,
+    "beats": 4
+   },
+   {
+    "year": 1121,
+    "phase": "梁山",
+    "label": "两赢童贯",
+    "title": "两赢童贯，三败高俅",
+    "detail": "两赢童贯、三败高俅，官军奈何不得。",
+    "close": 600,
+    "beats": 4
+   },
+   {
+    "year": 1122,
+    "phase": "招安",
+    "label": "全伙招安",
+    "title": "全伙受招安",
+    "detail": "全伙受招安，梁山从此为朝廷所用。",
+    "close": 240,
+    "beats": 4
+   },
+   {
+    "year": 1123,
+    "phase": "招安",
+    "label": "奉诏征辽",
+    "title": "奉诏征辽",
+    "detail": "奉诏征辽，凯旋而归。",
+    "close": 300,
+    "beats": 4
+   },
+   {
+    "year": 1124,
+    "phase": "南征",
+    "label": "征方腊",
+    "title": "征方腊，十去七八",
+    "detail": "征方腊，弟兄十去七八。",
+    "close": 120,
+    "beats": 4
+   },
+   {
+    "year": 1125,
+    "phase": "南征",
+    "label": "封楚州",
+    "title": "封楚州安抚使",
+    "detail": "封楚州安抚使，衣锦还乡。",
+    "close": 150,
+    "beats": 4
+   },
+   {
+    "year": 1125,
+    "phase": "南征",
+    "label": "饮鸩而亡",
+    "title": "饮下御赐毒酒",
+    "detail": "饮下御赐毒酒，葬于蓼儿洼。",
+    "close": 80,
+    "beats": 4
+   }
+  ]
+ },
+ {
+  "person": "孙悟空",
+  "scope": "齐天大圣 · 斗战胜佛",
+  "birthYear": 1,
+  "birthplace": "东胜神洲花果山",
+  "profile": "beat",
+  "rhythm": "user",
+  "chartOnly": false,
+  "initialScore": 100,
+  "phases": [
+   {
+    "name": "花果山",
+    "glyph": "猴",
+    "role": "美猴王"
+   },
+   {
+    "name": "天庭",
+    "glyph": "天",
+    "role": "齐天大圣"
+   },
+   {
+    "name": "五行山",
+    "glyph": "压",
+    "role": "被压五百年"
+   },
+   {
+    "name": "取经",
+    "glyph": "经",
+    "role": "取经人 · 斗战胜佛"
+   }
+  ],
+  "sources": {
+   "西游": "https://zh.wikisource.org/wiki/西遊記"
+  },
+  "events": [
+   {
+    "year": 1,
+    "phase": "花果山",
+    "label": "石猴出世",
+    "title": "花果山顶仙石迸裂，石猴出世",
+    "detail": "花果山顶一块仙石迸裂，石猴出世。",
+    "close": 100,
+    "beats": 4
+   },
+   {
+    "year": 300,
+    "phase": "花果山",
+    "label": "花果山称王",
+    "title": "跳进水帘洞，被众猴拜为美猴王",
+    "detail": "跳进水帘洞，被众猴拜为美猴王。",
+    "close": 180,
+    "beats": 4
+   },
+   {
+    "year": 320,
+    "phase": "花果山",
+    "label": "漂洋过海拜师",
+    "title": "拜菩提祖师为师",
+    "detail": "漂洋过海到灵台方寸山，拜菩提祖师为师。",
+    "close": 260,
+    "beats": 4
+   },
+   {
+    "year": 340,
+    "phase": "花果山",
+    "label": "学成七十二变",
+    "title": "学得七十二变与筋斗云",
+    "detail": "学得七十二变与筋斗云。",
+    "close": 340,
+    "beats": 4
+   },
+   {
+    "year": 350,
+    "phase": "花果山",
+    "label": "龙宫取金箍棒",
+    "title": "东海龙宫取得如意金箍棒",
+    "detail": "到东海龙宫取得如意金箍棒。",
+    "close": 420,
+    "beats": 4
+   },
+   {
+    "year": 355,
+    "phase": "花果山",
+    "label": "大闹地府",
+    "title": "勾销生死簿",
+    "detail": "大闹地府，勾销生死簿。",
+    "close": 470,
+    "beats": 4
+   },
+   {
+    "year": 357,
+    "phase": "花果山",
+    "label": "花果山结义",
+    "title": "与牛魔王等结拜七大圣",
+    "detail": "与牛魔王等六妖结拜，自称七大圣。",
+    "close": 500,
+    "beats": 4
+   },
+   {
+    "year": 360,
+    "phase": "天庭",
+    "label": "天庭招安做弼马温",
+    "title": "只封了个养马的弼马温",
+    "detail": "天庭招安，只封了个养马的弼马温。",
+    "close": 330,
+    "beats": 4
+   },
+   {
+    "year": 365,
+    "phase": "天庭",
+    "label": "自封齐天大圣",
+    "title": "返回花果山，自封齐天大圣",
+    "detail": "返回花果山，自封齐天大圣。",
+    "close": 460,
+    "beats": 4
+   },
+   {
+    "year": 367,
+    "phase": "天庭",
+    "label": "看管蟠桃园",
+    "title": "二次招安，封齐天大圣看管蟠桃园",
+    "detail": "二次招安，封齐天大圣，看管蟠桃园。",
+    "close": 520,
+    "beats": 4
+   },
+   {
+    "year": 370,
+    "phase": "天庭",
+    "label": "大闹天宫",
+    "title": "偷吃蟠桃仙丹，打上凌霄宝殿",
+    "detail": "偷吃蟠桃、仙丹，打上凌霄宝殿。",
+    "close": 880,
+    "beats": 4
+   },
+   {
+    "year": 380,
+    "phase": "五行山",
+    "label": "被压五行山",
+    "title": "被如来压在五行山下五百年",
+    "detail": "被如来压在五行山下五百年。",
+    "close": 120,
+    "beats": 4
+   },
+   {
+    "year": 880,
+    "phase": "取经",
+    "label": "唐僧揭帖收徒",
+    "title": "唐僧揭去封帖，收他为徒",
+    "detail": "唐僧揭去封帖，收他为徒。",
+    "close": 220,
+    "beats": 4
+   },
+   {
+    "year": 882,
+    "phase": "取经",
+    "label": "高老庄收八戒",
+    "title": "高老庄收猪八戒",
+    "detail": "高老庄收猪八戒为二徒弟。",
+    "close": 260,
+    "beats": 4
+   },
+   {
+    "year": 884,
+    "phase": "取经",
+    "label": "流沙河收沙僧",
+    "title": "流沙河收沙僧",
+    "detail": "流沙河收沙僧为三徒弟。",
+    "close": 290,
+    "beats": 4
+   },
+   {
+    "year": 886,
+    "phase": "取经",
+    "label": "五庄观人参果",
+    "title": "偷吃人参果，推倒果树",
+    "detail": "偷吃人参果，推倒果树，赔礼收场。",
+    "close": 250,
+    "beats": 4
+   },
+   {
+    "year": 890,
+    "phase": "取经",
+    "label": "三打白骨精被逐",
+    "title": "三打白骨精，被唐僧误逐",
+    "detail": "三打白骨精，被唐僧误逐。",
+    "close": 150,
+    "beats": 4
+   },
+   {
+    "year": 900,
+    "phase": "取经",
+    "label": "真假美猴王",
+    "title": "六耳猕猴冒充，真假美猴王",
+    "detail": "六耳猕猴冒充，真假美猴王。",
+    "close": 200,
+    "beats": 4
+   },
+   {
+    "year": 905,
+    "phase": "取经",
+    "label": "车迟国斗法",
+    "title": "车迟国与三妖斗法，连胜",
+    "detail": "车迟国与三妖斗法，连胜。",
+    "close": 260,
+    "beats": 4
+   },
+   {
+    "year": 908,
+    "phase": "取经",
+    "label": "女儿国情关",
+    "title": "女儿国一关，情字最难",
+    "detail": "女儿国一关，情字最难；不是低谷，是取经路上最难忘的一段。",
+    "close": 280,
+    "beats": 4
+   },
+   {
+    "year": 910,
+    "phase": "取经",
+    "label": "三借芭蕉扇",
+    "title": "过火焰山",
+    "detail": "三借芭蕉扇，过火焰山。",
+    "close": 300,
+    "beats": 4
+   },
+   {
+    "year": 912,
+    "phase": "取经",
+    "label": "小雷音寺",
+    "title": "黄眉怪假佛真妖",
+    "detail": "小雷音寺黄眉怪，假佛真妖。",
+    "close": 270,
+    "beats": 4
+   },
+   {
+    "year": 915,
+    "phase": "取经",
+    "label": "狮驼岭八十一难",
+    "title": "狮驼岭三妖，九九八十一难",
+    "detail": "狮驼岭三妖，九九八十一难。",
+    "close": 360,
+    "beats": 4
+   },
+   {
+    "year": 918,
+    "phase": "取经",
+    "label": "通天河最后一难",
+    "title": "老龟掀翻经书",
+    "detail": "通天河老龟掀翻经书，最后一难。",
+    "close": 320,
+    "beats": 4
+   },
+   {
+    "year": 920,
+    "phase": "取经",
+    "label": "斗战胜佛",
+    "title": "取经功成，封斗战胜佛",
+    "detail": "取经功成，封斗战胜佛。",
+    "close": 760,
+    "beats": 4
+   }
+  ]
+ },
+ {
+  "profile": "beat",
+  "person": "王力宏",
+  "scope": "金曲歌王 · 一场风波",
+  "birthYear": 1976,
+  "birthDate": "1976-05-17",
+  "birthplace": "美国纽约州罗切斯特",
+  "initialScore": 100,
+  "bpm": 112.5,
+  "phases": [
+   {
+    "name": "初试啼声",
+    "glyph": "唱",
+    "role": "新人歌手"
+   },
+   {
+    "name": "金曲年代",
+    "glyph": "曲",
+    "role": "创作歌手"
+   },
+   {
+    "name": "华人嘻哈",
+    "glyph": "潮",
+    "role": "唱作人 · 制作人"
+   },
+   {
+    "name": "全能巅峰",
+    "glyph": "峰",
+    "role": "歌手 · 演员 · 导演"
+   },
+   {
+    "name": "婚变风波",
+    "glyph": "波",
+    "role": "当事人"
+   },
+   {
+    "name": "重回舞台",
+    "glyph": "返",
+    "role": "巡演歌手"
+   }
+  ],
+  "sources": {
+   "中文百科": "https://zh.wikipedia.org/wiki/王力宏",
+   "英文百科": "https://en.wikipedia.org/wiki/Wang_Leehom",
+   "金曲奖": "https://zh.wikipedia.org/wiki/王力宏",
+   "鸟巢个唱": "https://zh.wikipedia.org/wiki/王力宏",
+   "婚变与复出": "https://zh.wikipedia.org/wiki/王力宏"
+  },
+  "events": [
+   {
+    "year": 1976,
+    "phase": "初试啼声",
+    "label": "出生",
+    "title": "生于美国纽约州罗切斯特",
+    "detail": "1976 年出生于美国纽约州罗切斯特。",
+    "close": 100,
+    "beats": 4
+   },
+   {
+    "year": 1995,
+    "phase": "初试啼声",
+    "label": "《情敌贝多芬》",
+    "title": "第一张华语专辑《情敌贝多芬》",
+    "detail": "在台湾发行，正式进入华语乐坛。",
+    "close": 118,
+    "beats": 2
+   },
+   {
+    "year": 1996,
+    "phase": "初试啼声",
+    "label": "第二张专辑",
+    "title": "《如果你听见我的歌》",
+    "detail": "同年还有《好想你》，一年两张专辑。",
+    "close": 132,
+    "beats": 2
+   },
+   {
+    "year": 1998,
+    "phase": "金曲年代",
+    "label": "《公转自转》",
+    "title": "加盟新力，发行《公转自转》",
+    "detail": "开始自己包办专辑的作曲与编曲。",
+    "close": 168,
+    "beats": 4
+   },
+   {
+    "year": 1999,
+    "phase": "金曲年代",
+    "label": "首夺金曲歌王",
+    "title": "第 10 届金曲奖拿下两座奖",
+    "detail": "凭《公转自转》获最佳国语男演唱人与最佳唱片制作人。",
+    "close": 245,
+    "beats": 4
+   },
+   {
+    "year": 2001,
+    "phase": "金曲年代",
+    "label": "《唯一》",
+    "title": "《唯一》",
+    "detail": "这张专辑让他进入一线创作歌手行列。",
+    "close": 292,
+    "beats": 2
+   },
+   {
+    "year": 2002,
+    "phase": "金曲年代",
+    "label": "首次春晚",
+    "title": "第一次登上央视春晚",
+    "detail": "与羽泉合唱《美丽新世界》。",
+    "close": 322,
+    "beats": 2
+   },
+   {
+    "year": 2003,
+    "phase": "金曲年代",
+    "label": "《不可思议》",
+    "title": "《不可思议》",
+    "detail": "同年与陶喆写《手牵手》，八十七位歌手合唱。",
+    "close": 355,
+    "beats": 2
+   },
+   {
+    "year": 2004,
+    "phase": "华人嘻哈",
+    "label": "chinked-out",
+    "title": "《心中的日月》开创华人嘻哈",
+    "detail": "同年获第 15 届金曲奖最佳专辑制作人。",
+    "close": 402,
+    "beats": 4
+   },
+   {
+    "year": 2005,
+    "phase": "华人嘻哈",
+    "label": "《盖世英雄》",
+    "title": "《盖世英雄》",
+    "detail": "看完《霸王别姬》后做的专辑，延续华人嘻哈路线。",
+    "close": 438,
+    "beats": 2
+   },
+   {
+    "year": 2006,
+    "phase": "华人嘻哈",
+    "label": "二度歌王",
+    "title": "第 17 届金曲奖二度封王",
+    "detail": "凭《盖世英雄》再获最佳国语男演唱人；同年首登红磡。",
+    "close": 492,
+    "beats": 4
+   },
+   {
+    "year": 2007,
+    "phase": "全能巅峰",
+    "label": "《色，戒》",
+    "title": "出演李安《色，戒》",
+    "detail": "同年推出环保主题专辑《改变自己》。",
+    "close": 522,
+    "beats": 4
+   },
+   {
+    "year": 2008,
+    "phase": "全能巅峰",
+    "label": "奥运火炬",
+    "title": "北京奥运火炬手",
+    "detail": "3 月在希腊境内传递圣火；9 月重返台北小巨蛋开唱。",
+    "close": 552,
+    "beats": 2
+   },
+   {
+    "year": 2009,
+    "phase": "全能巅峰",
+    "label": "《大兵小将》",
+    "title": "主演成龙电影《大兵小将》",
+    "detail": "巡演美国站结束后进组，担纲男主角。",
+    "close": 565,
+    "beats": 2
+   },
+   {
+    "year": 2010,
+    "phase": "全能巅峰",
+    "label": "自导自演",
+    "title": "自导自演《恋爱通告》",
+    "detail": "同月发行《十八般武艺》，歌手之外多了导演身份。",
+    "close": 592,
+    "beats": 4
+   },
+   {
+    "year": 2011,
+    "phase": "全能巅峰",
+    "label": "火力全开",
+    "title": "自立门户，启动火力全开巡演",
+    "detail": "与索尼合约到期后自己开公司，巡演历时四年、观众超两百万。",
+    "close": 622,
+    "beats": 4
+   },
+   {
+    "year": 2012,
+    "phase": "全能巅峰",
+    "label": "唱进鸟巢",
+    "title": "第一个在鸟巢开个唱的流行歌手",
+    "detail": "同年还与李云迪在春晚合奏《金蛇狂舞》。",
+    "close": 662,
+    "beats": 4
+   },
+   {
+    "year": 2013,
+    "phase": "全能巅峰",
+    "label": "结婚",
+    "title": "登记结婚，同年赴牛津演讲",
+    "detail": "在美国与李靓蕾登记；此前受邀到牛津大学讲「认识华流」。",
+    "close": 682,
+    "beats": 4
+   },
+   {
+    "year": 2015,
+    "phase": "全能巅峰",
+    "label": "年度人气",
+    "title": "《你的爱。》与年度最高人气",
+    "detail": "QQ 音乐盛典年度总试听量约 12.09 亿人次。",
+    "close": 690,
+    "beats": 2
+   },
+   {
+    "year": 2017,
+    "phase": "全能巅峰",
+    "label": "《A.I. 爱》",
+    "title": "《A.I. 爱》",
+    "detail": "以人工智能为主题的专辑，市场反响不如巅峰期。",
+    "close": 660,
+    "beats": 2
+   },
+   {
+    "year": 2019,
+    "phase": "全能巅峰",
+    "label": "当导师",
+    "title": "担任《中国好声音》导师",
+    "detail": "以导师身份回到主流音乐综艺。",
+    "close": 668,
+    "beats": 2
+   },
+   {
+    "year": 2021,
+    "phase": "婚变风波",
+    "label": "签字离婚",
+    "title": "双方签字离婚",
+    "detail": "八年婚姻走到签字这一步，当时并未公开。",
+    "close": 600,
+    "beats": 2
+   },
+   {
+    "year": 2021,
+    "phase": "婚变风波",
+    "label": "承认离婚",
+    "title": "承认结束八年婚姻",
+    "detail": "当天下午在社群媒体发文确认。",
+    "close": 560,
+    "beats": 2
+   },
+   {
+    "year": 2021,
+    "phase": "婚变风波",
+    "label": "长文指控",
+    "title": "李靓蕾发长文提出多项指控",
+    "detail": "指控其出轨、召妓等；王力宏随后否认。Yumi 与徐若瑄亦否认相关说法。",
+    "close": 300,
+    "beats": 4
+   },
+   {
+    "year": 2021,
+    "phase": "婚变风波",
+    "label": "道歉退场",
+    "title": "发表道歉声明，宣布暂时退出工作",
+    "detail": "12 月下旬道歉并暂停演艺工作，代言与演出陆续中止。",
+    "close": 200,
+    "beats": 4
+   },
+   {
+    "year": 2022,
+    "phase": "重回舞台",
+    "label": "宣布复出",
+    "title": "宣布拉斯维加斯演唱会",
+    "detail": "定档 2023 年 1 月 28 日，是风波后的第一场个人演出。",
+    "close": 240,
+    "beats": 2
+   },
+   {
+    "year": 2023,
+    "phase": "重回舞台",
+    "label": "拉斯维加斯",
+    "title": "《ONE Leehom Wang》拉斯维加斯开唱",
+    "detail": "风波后首次登台，以现场演出重启事业。",
+    "close": 330,
+    "beats": 4
+   },
+   {
+    "year": 2023,
+    "phase": "重回舞台",
+    "label": "离婚生效",
+    "title": "纽约法院批准离婚",
+    "detail": "婚姻关系在法律上正式结束。",
+    "close": 300,
+    "beats": 2
+   },
+   {
+    "year": 2023,
+    "phase": "重回舞台",
+    "label": "马来西亚",
+    "title": "马来西亚开唱",
+    "detail": "特别选唱已故马来西亚歌手比·南利的经典曲目。",
+    "close": 320,
+    "beats": 2
+   },
+   {
+    "year": 2024,
+    "phase": "重回舞台",
+    "label": "内地电视复出",
+    "title": "澳门「湾区升明月」晚会",
+    "detail": "风波后首度出现在中国电视荧屏，演唱《我们的歌》。",
+    "close": 392,
+    "beats": 4
+   }
+  ],
+  "chartOnly": false,
+  "rhythm": "user"
+ },
+ {
+  "profile": "beat",
+  "person": "吴亦凡",
+  "scope": "顶流十年 · 一夜归零",
+  "birthYear": 1990,
+  "birthDate": "1990-11-06",
+  "birthplace": "广东广州",
+  "initialScore": 100,
+  "bpm": 112.5,
+  "phases": [
+   {
+    "name": "赴韩练习",
+    "glyph": "练",
+    "role": "SM 练习生"
+   },
+   {
+    "name": "组合出道",
+    "glyph": "团",
+    "role": "EXO-M 队长"
+   },
+   {
+    "name": "回国爆红",
+    "glyph": "红",
+    "role": "演员 · 歌手"
+   },
+   {
+    "name": "顶流巅峰",
+    "glyph": "顶",
+    "role": "国际代言人"
+   },
+   {
+    "name": "争议与坠落",
+    "glyph": "落",
+    "role": "被告人"
+   },
+   {
+    "name": "判决之后",
+    "glyph": "刑",
+    "role": "服刑人员"
+   }
+  ],
+  "sources": {
+   "中文百科": "https://zh.wikipedia.org/wiki/吴亦凡",
+   "英文百科": "https://en.wikipedia.org/wiki/Kris_Wu",
+   "刑拘通报": "https://zh.wikipedia.org/wiki/吴亦凡",
+   "一审宣判": "https://zh.wikipedia.org/wiki/吴亦凡",
+   "二审宣判": "https://zh.wikipedia.org/wiki/吴亦凡",
+   "税务处罚": "https://zh.wikipedia.org/wiki/吴亦凡",
+   "Billboard审计": "https://zh.wikipedia.org/wiki/吴亦凡"
+  },
+  "events": [
+   {
+    "year": 1990,
+    "phase": "赴韩练习",
+    "label": "出生",
+    "title": "生于广东广州",
+    "detail": "1990 年出生于广东广州。",
+    "close": 100,
+    "beats": 4
+   },
+   {
+    "year": 2007,
+    "phase": "赴韩练习",
+    "label": "被SM选中",
+    "title": "陪朋友参加 SM 选秀被选中",
+    "detail": "十七岁在温哥华通过选拔，第二年独自赴韩受训。",
+    "close": 112,
+    "beats": 2
+   },
+   {
+    "year": 2012,
+    "phase": "组合出道",
+    "label": "EXO-M队长",
+    "title": "以 EXO-M 队长身份出道",
+    "detail": "艺名 Kris，在第十二届音乐风云榜颁奖典礼正式出道。",
+    "close": 175,
+    "beats": 4
+   },
+   {
+    "year": 2014,
+    "phase": "组合出道",
+    "label": "起诉解约",
+    "title": "起诉 SM 要求解约",
+    "detail": "称不满公司对中国艺人的待遇，年末回中国发展。",
+    "close": 205,
+    "beats": 4
+   },
+   {
+    "year": 2015,
+    "phase": "回国爆红",
+    "label": "演员起步",
+    "title": "第一部电影上映",
+    "detail": "《有一个地方只有我们知道》上映，演员之路开始。",
+    "close": 245,
+    "beats": 2
+   },
+   {
+    "year": 2015,
+    "phase": "回国爆红",
+    "label": "《老炮儿》",
+    "title": "《老炮儿》里的富二代小飞",
+    "detail": "凭这个角色拿到微博之夜年度电影新力量男演员奖。",
+    "close": 280,
+    "beats": 2
+   },
+   {
+    "year": 2016,
+    "phase": "回国爆红",
+    "label": "《爵迹》",
+    "title": "《爵迹》票房 3.82 亿",
+    "detail": "同年还上映了《夏有乔木 雅望天堂》和《致青春·原来你还在这里》。",
+    "close": 330,
+    "beats": 4
+   },
+   {
+    "year": 2016,
+    "phase": "回国爆红",
+    "label": "《July》",
+    "title": "首支英文单曲《July》",
+    "detail": "进入美国 iTunes 下载榜前 50，拿到咪咕年度十大金曲。",
+    "close": 365,
+    "beats": 2
+   },
+   {
+    "year": 2017,
+    "phase": "顶流巅峰",
+    "label": "两部大片",
+    "title": "《极限特工3》与《西游伏妖篇》",
+    "detail": "《西游伏妖篇》国内最终票房 16.5 亿元。",
+    "close": 420,
+    "beats": 4
+   },
+   {
+    "year": 2017,
+    "phase": "顶流巅峰",
+    "label": "你有freestyle吗",
+    "title": "《中国有嘻哈》明星制作人",
+    "detail": "一句“你有 freestyle 吗”成为全网流行语。",
+    "close": 470,
+    "beats": 4
+   },
+   {
+    "year": 2017,
+    "phase": "顶流巅峰",
+    "label": "登顶iTunes",
+    "title": "《Deserve》登顶美国 iTunes 总榜",
+    "detail": "与特拉维斯·斯科特合作，成为首位登顶该榜的华裔歌手。",
+    "close": 530,
+    "beats": 4
+   },
+   {
+    "year": 2018,
+    "phase": "顶流巅峰",
+    "label": "进百强",
+    "title": "《Like That》进入公告牌百强",
+    "detail": "五月上线，随后进入 Billboard Hot 100 第 73 名。",
+    "close": 560,
+    "beats": 2
+   },
+   {
+    "year": 2018,
+    "phase": "顶流巅峰",
+    "label": "LV代言",
+    "title": "成为路易威登首位代言人",
+    "detail": "同期还是宝格丽、巴宝莉的代言人，商业价值到顶。",
+    "close": 620,
+    "beats": 4
+   },
+   {
+    "year": 2018,
+    "phase": "顶流巅峰",
+    "label": "刷榜质疑",
+    "title": "专辑《Antares》被质疑刷榜",
+    "detail": "美区榜单数据被质疑，公告牌随后审计，专辑列第 100 位。",
+    "close": 545,
+    "beats": 4
+   },
+   {
+    "year": 2019,
+    "phase": "顶流巅峰",
+    "label": "《大碗宽面》",
+    "title": "《大碗宽面》自嘲回应",
+    "detail": "把网络调侃写成歌，口碑回暖。",
+    "close": 575,
+    "beats": 2
+   },
+   {
+    "year": 2019,
+    "phase": "顶流巅峰",
+    "label": "个人巡演",
+    "title": "首个个人巡演开跑",
+    "detail": "南京、北京、重庆三站。",
+    "close": 600,
+    "beats": 4
+   },
+   {
+    "year": 2020,
+    "phase": "顶流巅峰",
+    "label": "赛车夺冠",
+    "title": "保时捷运动杯 GT4 组别冠军",
+    "detail": "以保时捷赛车手身份首战拿下组别冠军。",
+    "close": 625,
+    "beats": 2
+   },
+   {
+    "year": 2021,
+    "phase": "争议与坠落",
+    "label": "争议爆发",
+    "title": "涉嫌强奸案引发舆论",
+    "detail": "七月初相关指控在网络发酵。",
+    "close": 300,
+    "beats": 4
+   },
+   {
+    "year": 2021,
+    "phase": "争议与坠落",
+    "label": "刑事拘留",
+    "title": "被朝阳警方刑事拘留",
+    "detail": "7 月 31 日，北京市朝阳区警方通报其因涉嫌强奸罪被刑拘。",
+    "close": 160,
+    "beats": 4
+   },
+   {
+    "year": 2021,
+    "phase": "争议与坠落",
+    "label": "批捕",
+    "title": "被批准逮捕，账号封禁、作品下架",
+    "detail": "朝阳区检察院以涉嫌强奸罪批准逮捕；微博封禁，音乐平台下架其作品。",
+    "close": 96,
+    "beats": 4
+   },
+   {
+    "year": 2022,
+    "phase": "争议与坠落",
+    "label": "开庭",
+    "title": "案件不公开开庭审理",
+    "detail": "因涉及被害人隐私，案件不公开开庭。",
+    "close": 90,
+    "beats": 2
+   },
+   {
+    "year": 2022,
+    "phase": "判决之后",
+    "label": "一审十三年",
+    "title": "一审获刑十三年，附加驱逐出境",
+    "detail": "强奸罪判十一年六个月，聚众淫乱罪判一年十个月，数罪并罚执行十三年。",
+    "close": 74,
+    "beats": 4
+   },
+   {
+    "year": 2022,
+    "phase": "判决之后",
+    "label": "罚没6亿",
+    "title": "同日被追缴税款并处罚款共 6 亿元",
+    "detail": "税务部门认定 2019 至 2020 年偷逃税 0.95 亿元，另少缴 0.84 亿元。",
+    "close": 62,
+    "beats": 4
+   },
+   {
+    "year": 2023,
+    "phase": "判决之后",
+    "label": "二审开庭",
+    "title": "二审开庭，其方上诉",
+    "detail": "北京市第三中级人民法院依法不公开开庭审理。",
+    "close": 58,
+    "beats": 2
+   },
+   {
+    "year": 2023,
+    "phase": "判决之后",
+    "label": "维持原判",
+    "title": "二审驳回上诉，维持原判",
+    "detail": "十三年刑期与驱逐出境附加刑生效。",
+    "close": 52,
+    "beats": 4
+   }
+  ],
+  "chartOnly": false,
+  "rhythm": "user"
+ },
+ {
+  "profile": "beat",
+  "person": "小罗伯特·唐尼",
+  "birthYear": 1965,
+  "birthplace": "美国纽约",
+  "scope": "《钢铁侠》主演",
+  "initialScore": 100,
+  "bpm": 112.5,
+  "phases": [
+   {
+    "name": "初登银幕",
+    "glyph": "演",
+    "role": "电影演员"
+   },
+   {
+    "name": "事业受挫",
+    "glyph": "困",
+    "role": "影视演员"
+   },
+   {
+    "name": "重返片场",
+    "glyph": "返",
+    "role": "电影演员"
+   },
+   {
+    "name": "钢铁侠时代",
+    "glyph": "甲",
+    "role": "托尼·斯塔克的扮演者"
+   },
+   {
+    "name": "走出战甲",
+    "glyph": "变",
+    "role": "电影演员"
+   },
+   {
+    "name": "再启新角",
+    "glyph": "新",
+    "role": "电影与舞台演员"
+   },
+   {
+    "name": "舞台回看",
+    "glyph": "幕",
+    "role": "角色回看"
+   }
+  ],
+  "sources": {
+   "早年履历": "https://www.biography.com/actors/robert-downey-jr",
+   "金球奖": "https://goldenglobes.com/person/robert-downey-jr/",
+   "迪士尼影人资料": "https://d23.com/walt-disney-legend/robert-downey-jr/",
+   "奥斯卡65": "https://www.oscars.org/oscars/ceremonies/1993",
+   "英国电影学院46": "https://www.bafta.org/awards/film/?award-year=1993",
+   "1999年判决": "https://www.latimes.com/archives/la-xpm-1999-aug-06-me-63303-story.html",
+   "2000年复工": "https://www.cbsnews.com/news/robert-downey-jrs-back-to-work/",
+   "2001年剧组解约": "https://lib-dspace1.ttu.edu/bitstream/handle/20.500.12255/352837/University_Daily_2001_04_26.pdf",
+   "重返银幕": "https://www.cbsnews.com/news/robert-downey-jr-gets-a-kiss/",
+   "奥斯卡81": "https://www.oscars.org/oscars/ceremonies/2009",
+   "钢铁侠3票房": "https://thewaltdisneycompany.com/app/uploads/ir/2014/q1/q1-fy14-earnings-transcript.pdf",
+   "终局票房": "https://thewaltdisneycompany.com/news/avengers-endgame-is-fastest-ever-to-2-billion/",
+   "多力特票房": "https://www.the-numbers.com/movie/Dolittle",
+   "多力特开画报道": "https://www.thewrap.com/robert-downey-jrs-dolittle-could-lose-100-million-at-box-office/",
+   "BAFTA2024": "https://static.bafta.org/uploads_pre_202411/2024eebaftafilmawardswinsbyfilmsdistributor.pdf",
+   "奥斯卡96": "https://www.oscars.org/oscars/ceremonies/2024",
+   "美国电视学院": "https://www.televisionacademy.com/bios/robert-downey-jr",
+   "漫展官宣": "https://d23.com/marvel-studios-announces-the-return-of-robert-downey-jr-in-avengers-doomsday-among-other-san-diego-comic-con-highlights/",
+   "林肯中心剧院": "https://media.lct.org/filer_public/f6/a1/f6a19930-2c1c-4370-8e31-91d6859d3f54/announcing_mcneal_full_casting_-_july_29_2024.pdf",
+   "漫威2026展映会": "https://www.youtube.com/watch?v=XRVP9YTLMc0"
+  },
+  "events": [
+   {
+    "year": 1965,
+    "phase": "初登银幕",
+    "label": "出生",
+    "title": "生于美国纽约",
+    "detail": "1965 年出生于美国纽约。",
+    "close": 100,
+    "beats": 4
+   },
+   {
+    "year": 1970,
+    "phase": "初登银幕",
+    "label": "五岁第一次上镜",
+    "title": "五岁第一次上镜",
+    "detail": "在父亲导演的《Pound》里演一只小狗。",
+    "close": 108,
+    "beats": 4
+   },
+   {
+    "year": 1985,
+    "phase": "初登银幕",
+    "label": "加入《周六夜现场》",
+    "title": "加入《周六夜现场》",
+    "detail": "20岁，成为这档直播喜剧的班底成员。",
+    "close": 123,
+    "beats": 4
+   },
+   {
+    "year": 1987,
+    "phase": "初登银幕",
+    "label": "第一次担纲男主角",
+    "title": "第一次担纲男主角",
+    "detail": "在《泡妞专家》饰演杰克。",
+    "close": 146,
+    "beats": 4
+   },
+   {
+    "year": 1992,
+    "phase": "初登银幕",
+    "label": "演活卓别林",
+    "title": "演活卓别林",
+    "detail": "戴上礼帽和小胡子，主演传记片《卓别林》。",
+    "close": 177,
+    "beats": 4
+   },
+   {
+    "year": 1993,
+    "phase": "初登银幕",
+    "label": "首次提名奥斯卡",
+    "title": "首次提名奥斯卡",
+    "detail": "《卓别林》为他赢得最佳男主角提名。",
+    "close": 236,
+    "beats": 2
+   },
+   {
+    "year": 1993,
+    "phase": "初登银幕",
+    "label": "拿下英国电影学院奖",
+    "title": "拿下英国电影学院奖",
+    "detail": "凭同一角色获最佳男主角。",
+    "close": 248,
+    "beats": 2
+   },
+   {
+    "year": 1996,
+    "phase": "事业受挫",
+    "label": "被判缓刑",
+    "title": "被判缓刑",
+    "detail": "涉毒案后，法院判处三年缓刑。",
+    "close": 159,
+    "beats": 4
+   },
+   {
+    "year": 1999,
+    "phase": "事业受挫",
+    "label": "违反缓刑，被判入狱",
+    "title": "违反缓刑，被判入狱",
+    "detail": "漏做规定药检，被判三年监禁。",
+    "close": 62,
+    "beats": 4
+   },
+   {
+    "year": 2000,
+    "phase": "事业受挫",
+    "label": "获释后再进剧组",
+    "title": "获释后再进剧组",
+    "detail": "提前获释，加入《甜心俏佳人》。",
+    "close": 108,
+    "beats": 2
+   },
+   {
+    "year": 2001,
+    "phase": "事业受挫",
+    "label": "拿到电视金球奖",
+    "title": "拿到电视金球奖",
+    "detail": "凭《甜心俏佳人》获电视类最佳男配角。",
+    "close": 127,
+    "beats": 2
+   },
+   {
+    "year": 2001,
+    "phase": "事业受挫",
+    "label": "失去刚获奖的角色",
+    "title": "失去刚获奖的角色",
+    "detail": "四月，《甜心俏佳人》剧组与他解约。",
+    "close": 49,
+    "beats": 4
+   },
+   {
+    "year": 2003,
+    "phase": "重返片场",
+    "label": "重新担纲男主角",
+    "title": "重新担纲男主角",
+    "detail": "在《唱歌神探》中饰演作家丹·达克。",
+    "close": 106,
+    "beats": 4
+   },
+   {
+    "year": 2005,
+    "phase": "重返片场",
+    "label": "出演《小贼·美女·妙探》",
+    "title": "出演《小贼·美女·妙探》",
+    "detail": "和方·基默搭档，主演犯罪喜剧。",
+    "close": 137,
+    "beats": 4
+   },
+   {
+    "year": 2007,
+    "phase": "重返片场",
+    "label": "出演《十二宫》",
+    "title": "出演《十二宫》",
+    "detail": "在大卫·芬奇的犯罪片里扮演记者。",
+    "close": 166,
+    "beats": 4
+   },
+   {
+    "year": 2008,
+    "phase": "钢铁侠时代",
+    "label": "第一次穿上钢铁战甲",
+    "title": "第一次穿上钢铁战甲",
+    "detail": "《钢铁侠》上映，他成为托尼·斯塔克。",
+    "close": 351,
+    "beats": 4
+   },
+   {
+    "year": 2009,
+    "phase": "钢铁侠时代",
+    "label": "第二次提名奥斯卡",
+    "title": "第二次提名奥斯卡",
+    "detail": "凭喜剧《热带惊雷》获最佳男配角提名。",
+    "close": 373,
+    "beats": 2
+   },
+   {
+    "year": 2009,
+    "phase": "钢铁侠时代",
+    "label": "换上福尔摩斯的外套",
+    "title": "换上福尔摩斯的外套",
+    "detail": "主演《大侦探福尔摩斯》，裘德·洛演华生。",
+    "close": 390,
+    "beats": 2
+   },
+   {
+    "year": 2010,
+    "phase": "钢铁侠时代",
+    "label": "福尔摩斯赢下金球",
+    "title": "福尔摩斯赢下金球",
+    "detail": "获音乐或喜剧类电影最佳男主角。",
+    "close": 415,
+    "beats": 4
+   },
+   {
+    "year": 2012,
+    "phase": "钢铁侠时代",
+    "label": "复仇者集结",
+    "title": "复仇者集结",
+    "detail": "在《复仇者联盟》中与美国队长等人并肩作战。",
+    "close": 452,
+    "beats": 4
+   },
+   {
+    "year": 2013,
+    "phase": "钢铁侠时代",
+    "label": "《钢铁侠3》破十亿",
+    "title": "《钢铁侠3》破十亿",
+    "detail": "全球票房超过12亿美元。",
+    "close": 510,
+    "beats": 4
+   },
+   {
+    "year": 2019,
+    "phase": "钢铁侠时代",
+    "label": "钢铁侠走到终局",
+    "title": "钢铁侠走到终局",
+    "detail": "《复仇者联盟4：终局之战》全球票房突破20亿美元。",
+    "close": 599,
+    "beats": 4
+   },
+   {
+    "year": 2020,
+    "phase": "走出战甲",
+    "label": "《多力特》开画失利",
+    "title": "《多力特》开画失利",
+    "detail": "北美首周末约2,184万美元，开画排名第二。",
+    "close": 409,
+    "beats": 4
+   },
+   {
+    "year": 2023,
+    "phase": "走出战甲",
+    "label": "脱下战甲，出演施特劳斯",
+    "title": "脱下战甲，出演施特劳斯",
+    "detail": "在《奥本海默》中饰演刘易斯·施特劳斯。",
+    "close": 455,
+    "beats": 2
+   },
+   {
+    "year": 2024,
+    "phase": "走出战甲",
+    "label": "金球男配",
+    "title": "金球男配",
+    "detail": "凭《奥本海默》获电影最佳男配角。",
+    "close": 472,
+    "beats": 2
+   },
+   {
+    "year": 2024,
+    "phase": "走出战甲",
+    "label": "英国电影学院奖男配",
+    "title": "英国电影学院奖男配",
+    "detail": "同一角色再获奖。",
+    "close": 486,
+    "beats": 2
+   },
+   {
+    "year": 2024,
+    "phase": "走出战甲",
+    "label": "第三次提名，终于获奖",
+    "title": "第三次提名，终于获奖",
+    "detail": "凭《奥本海默》摘得奥斯卡最佳男配角。",
+    "close": 650,
+    "beats": 4
+   },
+   {
+    "year": 2024,
+    "phase": "再启新角",
+    "label": "摘下面具，官宣新角色",
+    "title": "摘下面具，官宣新角色",
+    "detail": "圣迭戈漫展亮相，宣布将饰演毁灭博士。",
+    "close": 671,
+    "beats": 4
+   },
+   {
+    "year": 2024,
+    "phase": "再启新角",
+    "label": "首登百老汇",
+    "title": "首登百老汇",
+    "detail": "在舞台剧《McNeal》中饰演一位作家。",
+    "close": 682,
+    "beats": 4
+   }
+  ]
+ },
+ {
+  "person": "杨过",
+  "scope": "神雕大侠 · 西狂",
+  "birthYear": 1224,
+  "birthplace": "嘉兴",
+  "profile": "beat",
+  "rhythm": "user",
+  "chartOnly": false,
+  "initialScore": 100,
+  "phases": [
+   {
+    "name": "孤星",
+    "glyph": "孤",
+    "role": "流落少年"
+   },
+   {
+    "name": "古墓",
+    "glyph": "墓",
+    "role": "古墓派弟子"
+   },
+   {
+    "name": "断臂",
+    "glyph": "断",
+    "role": "独臂侠客"
+   },
+   {
+    "name": "神雕",
+    "glyph": "雕",
+    "role": "神雕大侠"
+   }
+  ],
+  "sources": {
+   "原著": "https://zh.wikisource.org/wiki/倚天屠龍記"
+  },
+  "events": [
+   {
+    "year": 1224,
+    "phase": "孤星",
+    "label": "出生",
+    "title": "杨过出生",
+    "detail": "杨过出生，父亲杨康早逝。",
+    "close": 100,
+    "beats": 4
+   },
+   {
+    "year": 1230,
+    "phase": "孤星",
+    "label": "母亲去世",
+    "title": "穆念慈病逝",
+    "detail": "母亲病逝，他成了流浪孤儿。",
+    "close": 60,
+    "beats": 4
+   },
+   {
+    "year": 1235,
+    "phase": "孤星",
+    "label": "桃花岛受欺",
+    "title": "被郭芙等人欺负",
+    "detail": "到桃花岛，因父亲旧事受尽冷眼。",
+    "close": 55,
+    "beats": 4
+   },
+   {
+    "year": 1236,
+    "phase": "孤星",
+    "label": "全真教",
+    "title": "被送上全真教",
+    "detail": "郭靖送他上全真教，师父却处处刁难。",
+    "close": 50,
+    "beats": 4
+   },
+   {
+    "year": 1238,
+    "phase": "古墓",
+    "label": "古墓派拜师",
+    "title": "小龙女收他为徒",
+    "detail": "逃进古墓，小龙女收他为徒。",
+    "close": 260,
+    "beats": 4
+   },
+   {
+    "year": 1240,
+    "phase": "古墓",
+    "label": "师徒情深",
+    "title": "与小龙女相依",
+    "detail": "古墓里几年，两人从师徒变成彼此唯一。",
+    "close": 320,
+    "beats": 4
+   },
+   {
+    "year": 1243,
+    "phase": "断臂",
+    "label": "被郭芙砍断右臂",
+    "title": "断臂",
+    "detail": "争执中郭芙一剑砍断他的右臂。",
+    "close": 80,
+    "beats": 4
+   },
+   {
+    "year": 1244,
+    "phase": "断臂",
+    "label": "剑冢重剑",
+    "title": "独孤求败剑冢",
+    "detail": "断臂后跌入剑冢，得玄铁重剑。",
+    "close": 340,
+    "beats": 4
+   },
+   {
+    "year": 1244,
+    "phase": "断臂",
+    "label": "神雕为伴",
+    "title": "神雕陪他练剑",
+    "detail": "神雕陪他在海潮里练剑。",
+    "close": 360,
+    "beats": 4
+   },
+   {
+    "year": 1245,
+    "phase": "断臂",
+    "label": "十六年之约",
+    "title": "与小龙女定下十六年",
+    "detail": "小龙女跳下绝情谷，留下十六年之约。",
+    "close": 150,
+    "beats": 4
+   },
+   {
+    "year": 1245,
+    "phase": "断臂",
+    "label": "情花毒",
+    "title": "绝情谷情花毒",
+    "detail": "绝情谷中情花毒发，生不如死。",
+    "close": 140,
+    "beats": 4
+   },
+   {
+    "year": 1245,
+    "phase": "断臂",
+    "label": "绝情丹",
+    "title": "裘千尺的绝情丹",
+    "detail": "为解毒吞下绝情丹，情与命都成了赌注。",
+    "close": 130,
+    "beats": 4
+   },
+   {
+    "year": 1259,
+    "phase": "神雕",
+    "label": "风陵渡口",
+    "title": "郭襄初遇神雕侠",
+    "detail": "风陵渡口，郭襄第一次听见神雕侠的名字。",
+    "close": 200,
+    "beats": 4
+   },
+   {
+    "year": 1261,
+    "phase": "神雕",
+    "label": "绝情谷重逢",
+    "title": "与小龙女重逢",
+    "detail": "十六年后绝情谷底，两人终于重逢。",
+    "close": 800,
+    "beats": 4
+   },
+   {
+    "year": 1262,
+    "phase": "神雕",
+    "label": "襄阳大战",
+    "title": "神雕侠助守襄阳",
+    "detail": "襄阳大战，他带神雕助郭靖守城。",
+    "close": 850,
+    "beats": 4
+   },
+   {
+    "year": 1262,
+    "phase": "神雕",
+    "label": "郭襄生日",
+    "title": "三件大礼轰动江湖",
+    "detail": "郭襄十六岁生日，他送上三件大礼。",
+    "close": 860,
+    "beats": 4
+   },
+   {
+    "year": 1262,
+    "phase": "神雕",
+    "label": "飞石击蒙哥",
+    "title": "一石击毙蒙哥",
+    "detail": "襄阳城下，飞石击毙蒙古大汗蒙哥。",
+    "close": 870,
+    "beats": 4
+   },
+   {
+    "year": 1265,
+    "phase": "神雕",
+    "label": "华山论剑",
+    "title": "名列西狂",
+    "detail": "华山论剑，他与东邪西毒南帝北丐并列。",
+    "close": 880,
+    "beats": 4
+   },
+   {
+    "year": 1265,
+    "phase": "神雕",
+    "label": "与小龙女归隐",
+    "title": "绝迹江湖",
+    "detail": "功成之后，他与小龙女归隐，再不出山。",
+    "close": 900,
+    "beats": 4
+   }
+  ],
+  "neonEnding": true
+ },
+ {
+  "profile": "beat",
+  "person": "伊隆·马斯克",
+  "scope": "TESLA · SPACEX · X",
+  "birthYear": 1971,
+  "birthDate": "1971-06-28",
+  "birthplace": "南非比勒陀利亚",
+  "initialScore": 100,
+  "bpm": 112.5,
+  "chartOnly": false,
+  "phases": [
+   {
+    "name": "南非少年",
+    "glyph": "少",
+    "role": "自学编程的南非少年"
+   },
+   {
+    "name": "求学北美",
+    "glyph": "学",
+    "role": "加拿大与宾大求学生"
+   },
+   {
+    "name": "互联网创业",
+    "glyph": "网",
+    "role": "Zip2 与 PayPal 创业者"
+   },
+   {
+    "name": "火箭与电车",
+    "glyph": "造",
+    "role": "SpaceX 与特斯拉掌门"
+   },
+   {
+    "name": "量产与争议",
+    "glyph": "量",
+    "role": "量产扩张与舆论中心"
+   },
+   {
+    "name": "权力与AI",
+    "glyph": "权",
+    "role": "AI、社交平台与政治参与者"
+   }
+  ],
+  "sources": {
+   "早年": "https://www.britannica.com/biography/Elon-Musk",
+   "加拿大": "https://www.cnbc.com/2018/06/12/telsas-elon-musk-tweets-he-arrived-in-north-america-at-17-with-2000.html",
+   "Zip2": "https://web.archive.org/web/20141021004422/http://news.cnet.com/Compaq+buys+Zip2/2100-1023_3-221675.html",
+   "PayPal": "https://fortune.com/2007/11/13/paypal-mafia/",
+   "SpaceX": "https://graphics.reuters.com/SPACE-EXPLORATION-SPACEX/010091Q82NF/index.html",
+   "NASA合同": "https://apnews.com/article/nasa-spacex-contract-international-space-station-339c0b8313073fdf4d9fe22056f3d51c",
+   "特斯拉公司": "https://en.wikipedia.org/wiki/Tesla,_Inc.",
+   "龙飞船": "https://www.cbsnews.com/news/spacex-dragon-returns-to-earth-ends-historic-trip/",
+   "火箭回收": "https://www.theverge.com/2016/5/27/11787532/spacex-falcon-9-rocket-landing-success-sea-drone-ship",
+   "SolarCity": "https://www.cnbc.com/2022/04/27/elon-musk-wins-shareholder-lawsuit-over-the-companys-2point6-billion-solarcity-acquisition.html",
+   "猎鹰重型": "https://www.nationalgeographic.com/news/2018/02/spacex-falcon-heavy-tesla-roadster-orbit-earth-sun-space/",
+   "SEC和解": "https://www.theverge.com/2018/9/29/17918252/elon-musk-tesla-sec-securities-fraud-lawsuit-settlement-fine-penalty",
+   "载人龙飞船": "https://web.archive.org/web/20200829112802/https://www.cnn.com/business/live-news/spacex-launch-today-may-30/index.html",
+   "万亿市值": "https://www.cnn.com/2021/10/25/investing/tesla-stock-trillion-dollar-market-cap/index.html",
+   "推特收购": "https://www.reuters.com/technology/elon-musk-says-he-will-be-twitter-ceo-2022-10-31/",
+   "xAI": "https://time.com/6294278/elon-musk-xai/",
+   "2024助选": "https://apnews.com/article/elon-musk-donald-trump-rally-butler-election-f718967ec29431a2b9858b1121e70da1",
+   "DOGE": "https://www.bbc.com/news/articles/cz9y4exj822o",
+   "决裂": "https://apnews.com/article/elon-musk-donald-trump-big-beautiful-bill-aa2bc70b0ebdb219b5dd3e9f8fae03af",
+   "薪酬方案": "https://us.cnn.com/2025/11/06/business/musk-trillion-dollar-pay-package-vote",
+   "xAI合并": "https://www.bbc.com/news/articles/cq6vnrye06po",
+   "SpaceX上市": "https://www.reuters.com/business/media-telecom/spacex-ipo-makes-elon-musk-worlds-first-trillionaire-2026-06-11/",
+   "股价腰斩": "https://finance.yahoo.com/markets/stocks/articles/trillionaire-no-more-spacex-collapse-160354848.html",
+   "中期选举": "https://www.nytimes.com/2026/11/02/us/politics/elon-musk-midterm-spending.html"
+  },
+  "events": [
+   {
+    "year": 1971,
+    "phase": "南非少年",
+    "label": "出生",
+    "title": "生于南非比勒陀利亚",
+    "detail": "1971 年出生于南非比勒陀利亚。",
+    "close": 100,
+    "beats": 4
+   },
+   {
+    "year": 1983,
+    "phase": "南非少年",
+    "label": "十二岁卖游戏",
+    "title": "十二岁卖出第一个游戏",
+    "detail": "把自制的《Blastar》卖给杂志，约得 500 美元。",
+    "close": 108,
+    "beats": 4
+   },
+   {
+    "year": 1989,
+    "phase": "求学北美",
+    "label": "独闯加拿大",
+    "title": "带着加拿大护照离开南非",
+    "detail": "18 岁移居加拿大，在农场和锯木厂打零工。",
+    "close": 114,
+    "beats": 4
+   },
+   {
+    "year": 1995,
+    "phase": "互联网创业",
+    "label": "退学创办Zip2",
+    "title": "放弃斯坦福，创办Zip2",
+    "detail": "放弃研究生入学，与弟弟金巴尔创办网络黄页公司。",
+    "close": 126,
+    "beats": 4
+   },
+   {
+    "year": 1999,
+    "phase": "互联网创业",
+    "label": "Zip2套现2200万",
+    "title": "Zip2卖出3.07亿美元",
+    "detail": "康柏以 3.07 亿美元收购，他分得 2200 万美元。",
+    "close": 165,
+    "beats": 4
+   },
+   {
+    "year": 1999,
+    "phase": "互联网创业",
+    "label": "创办X.com",
+    "title": "创办在线银行X.com",
+    "detail": "公司最初几个月就吸引超过 20 万用户。",
+    "close": 182,
+    "beats": 4
+   },
+   {
+    "year": 2000,
+    "phase": "互联网创业",
+    "label": "被董事会撤换",
+    "title": "合并后失去CEO职位",
+    "detail": "X.com 与 Confinity 合并，他在蜜月期间被董事会撤换。",
+    "close": 152,
+    "beats": 4
+   },
+   {
+    "year": 2002,
+    "phase": "互联网创业",
+    "label": "PayPal套现1.75亿",
+    "title": "PayPal卖给eBay",
+    "detail": "eBay 以 15 亿美元收购，他持股 11.7%，得 1.758 亿美元。",
+    "close": 232,
+    "beats": 4
+   },
+   {
+    "year": 2002,
+    "phase": "火箭与电车",
+    "label": "创办SpaceX",
+    "title": "自掏1亿美元创办SpaceX",
+    "detail": "目标是把火箭发射成本大幅压低。",
+    "close": 248,
+    "beats": 4
+   },
+   {
+    "year": 2004,
+    "phase": "火箭与电车",
+    "label": "入股特斯拉",
+    "title": "领投特斯拉A轮",
+    "detail": "投入 635 万美元，成为最大股东并出任董事长。",
+    "close": 266,
+    "beats": 4
+   },
+   {
+    "year": 2006,
+    "phase": "火箭与电车",
+    "label": "首枚火箭失败",
+    "title": "猎鹰1号首飞失败",
+    "detail": "火箭未入轨；前三次失败几乎耗尽资金。",
+    "close": 250,
+    "beats": 4
+   },
+   {
+    "year": 2007,
+    "phase": "火箭与电车",
+    "label": "第二、三次失败",
+    "title": "猎鹰1号再次失败",
+    "detail": "连续两次失败，账上的钱只够再发一次。",
+    "close": 230,
+    "beats": 4
+   },
+   {
+    "year": 2008,
+    "phase": "火箭与电车",
+    "label": "第三次失败，只剩最后一发",
+    "title": "三连炸，资金见底",
+    "detail": "第三次失败后，他把最后的钱押在第四次发射上；特斯拉也濒临破产。",
+    "close": 70,
+    "beats": 4
+   },
+   {
+    "year": 2008,
+    "phase": "火箭与电车",
+    "label": "第四次发射成功",
+    "title": "绝境里的最后一次发射",
+    "detail": "9 月 28 日第四次发射成功，成为首枚入轨的私人液体火箭。",
+    "close": 420,
+    "beats": 4
+   },
+   {
+    "year": 2008,
+    "phase": "火箭与电车",
+    "label": "NASA 16亿合同",
+    "title": "NASA合同让两家公司活下来",
+    "detail": "12 月 NASA 给出 16 亿美元合同，SpaceX 与特斯拉熬过 2008。",
+    "close": 560,
+    "beats": 4
+   },
+   {
+    "year": 2010,
+    "phase": "火箭与电车",
+    "label": "特斯拉上市",
+    "title": "特斯拉纳斯达克上市",
+    "detail": "IPO 募资约 2.26 亿美元，成为当时最受关注的电动车公司。",
+    "close": 620,
+    "beats": 4
+   },
+   {
+    "year": 2012,
+    "phase": "火箭与电车",
+    "label": "龙飞船对接ISS",
+    "title": "龙飞船对接国际空间站",
+    "detail": "成为首个对接国际空间站的商业飞船。",
+    "close": 660,
+    "beats": 4
+   },
+   {
+    "year": 2012,
+    "phase": "火箭与电车",
+    "label": "Model S交付",
+    "title": "Model S开始交付",
+    "detail": "长续航与加速性能刷新了外界对电动车的印象。",
+    "close": 680,
+    "beats": 4
+   },
+   {
+    "year": 2015,
+    "phase": "火箭与电车",
+    "label": "火箭首次回收",
+    "title": "猎鹰9号首次陆地回收",
+    "detail": "一级火箭垂直落回着陆场，复用路线被验证。",
+    "close": 720,
+    "beats": 4
+   },
+   {
+    "year": 2016,
+    "phase": "火箭与电车",
+    "label": "收购SolarCity",
+    "title": "特斯拉收购SolarCity",
+    "detail": "以约 26 亿美元（公告口径；现维基按约 20 亿美元计）收购关联公司，引发利益冲突诉讼。",
+    "close": 700,
+    "beats": 4
+   },
+   {
+    "year": 2018,
+    "phase": "量产与争议",
+    "label": "猎鹰重型首飞",
+    "title": "猎鹰重型首飞",
+    "detail": "把一辆特斯拉 Roadster 送入太空，全球直播。",
+    "close": 730,
+    "beats": 4
+   },
+   {
+    "year": 2018,
+    "phase": "量产与争议",
+    "label": "产能地狱与SEC",
+    "title": "Model 3地狱、私有化推文招来SEC",
+    "detail": "Model 3 产能地狱，特斯拉几周内可能破产；私有化推文招来 SEC 诉讼，和解、罚款并卸任董事长。",
+    "close": 520,
+    "beats": 4
+   },
+   {
+    "year": 2019,
+    "phase": "量产与争议",
+    "label": "上海工厂救场",
+    "title": "上海超级工厂一年建成投产",
+    "detail": "上海工厂承接产能，特斯拉从破产边缘起死回生。",
+    "close": 770,
+    "beats": 4
+   },
+   {
+    "year": 2020,
+    "phase": "量产与争议",
+    "label": "载人飞船升空",
+    "title": "载人龙飞船升空，特斯拉进入标普500",
+    "detail": "私人公司首次送宇航员入轨；特斯拉同年进入标普 500。",
+    "close": 830,
+    "beats": 4
+   },
+   {
+    "year": 2021,
+    "phase": "量产与争议",
+    "label": "市值破万亿",
+    "title": "特斯拉市值突破1万亿美元",
+    "detail": "他同时成为世界首富，个人财富主要来自特斯拉与 SpaceX。",
+    "close": 900,
+    "beats": 4
+   },
+   {
+    "year": 2022,
+    "phase": "权力与AI",
+    "label": "440亿收购推特",
+    "title": "440亿美元收购Twitter",
+    "detail": "交易完成后迅速裁员，平台后来改名 X。",
+    "close": 860,
+    "beats": 4
+   },
+   {
+    "year": 2023,
+    "phase": "权力与AI",
+    "label": "成立xAI",
+    "title": "成立xAI并发布Grok",
+    "detail": "新公司加入大模型竞赛，Grok 随后接入 X 平台。",
+    "close": 890,
+    "beats": 4
+   },
+   {
+    "year": 2024,
+    "phase": "权力与AI",
+    "label": "押注特朗普",
+    "title": "2.91亿美元押注特朗普",
+    "detail": "投入 2.91 亿美元助选；若特朗普败选，他几乎没有翻身机会。",
+    "close": 720,
+    "beats": 4
+   },
+   {
+    "year": 2024,
+    "phase": "权力与AI",
+    "label": "特朗普胜选",
+    "title": "押对了，进入权力中心",
+    "detail": "特朗普胜选，他成为最靠近权力中心的科技富豪。",
+    "close": 1030,
+    "beats": 4
+   },
+   {
+    "year": 2025,
+    "phase": "权力与AI",
+    "label": "万亿薪酬方案",
+    "title": "股东批准1万亿美元薪酬方案",
+    "detail": "方案分 10 年兑现，与市值和经营目标挂钩。",
+    "close": 1050,
+    "beats": 4
+   },
+   {
+    "year": 2026,
+    "phase": "权力与AI",
+    "label": "SpaceX吞下xAI",
+    "title": "SpaceX收购xAI",
+    "detail": "xAI 估值约 2500 亿美元，SpaceX 约 1 万亿美元，合并后合计约 1.25 万亿美元。",
+    "close": 1070,
+    "beats": 4
+   },
+   {
+    "year": 2026,
+    "phase": "权力与AI",
+    "label": "SpaceX上市",
+    "title": "SpaceX上市，成为首位万亿富翁",
+    "detail": "IPO 定价 135 美元，首日收 161 美元，市值约 2.1 万亿美元。",
+    "close": 1100,
+    "beats": 4
+   },
+   {
+    "year": 2026,
+    "phase": "权力与AI",
+    "label": "股价腰斩",
+    "title": "SpaceX股价腰斩",
+    "detail": "较峰值跌约五成，他跌出万亿富翁行列，财富蒸发约 7500 亿美元。",
+    "close": 960,
+    "beats": 4
+   }
+  ],
+  "rhythm": "user"
+ },
+ {
+  "person": "张无忌",
+  "scope": "明教教主 · 倚天屠龙",
+  "birthYear": 1337,
+  "birthplace": "冰火岛",
+  "profile": "beat",
+  "rhythm": "user",
+  "chartOnly": false,
+  "initialScore": 100,
+  "phases": [
+   {
+    "name": "冰火岛",
+    "glyph": "冰",
+    "role": "荒岛少年"
+   },
+   {
+    "name": "武当",
+    "glyph": "武",
+    "role": "武当弟子"
+   },
+   {
+    "name": "明教",
+    "glyph": "明",
+    "role": "明教教主"
+   },
+   {
+    "name": "归隐",
+    "glyph": "隐",
+    "role": "江湖归隐"
+   }
+  ],
+  "sources": {
+   "原著": "https://zh.wikisource.org/wiki/倚天屠龍記"
+  },
+  "events": [
+   {
+    "year": 1337,
+    "phase": "冰火岛",
+    "label": "荒岛出生",
+    "title": "张无忌在冰火岛出生",
+    "detail": "张翠山与殷素素在冰火岛生下张无忌。",
+    "close": 100,
+    "beats": 4
+   },
+   {
+    "year": 1347,
+    "phase": "武当",
+    "label": "回武当认亲",
+    "title": "随父母回到武当山",
+    "detail": "十岁随父母回到武当，张三丰为他取名无忌。",
+    "close": 130,
+    "beats": 4
+   },
+   {
+    "year": 1347,
+    "phase": "武当",
+    "label": "父母自刎",
+    "title": "双亲在武当自刎",
+    "detail": "父母被逼问谢逊下落，当场自刎；他成了孤儿。",
+    "close": 50,
+    "beats": 4
+   },
+   {
+    "year": 1348,
+    "phase": "武当",
+    "label": "玄冥寒毒",
+    "title": "身中玄冥神掌",
+    "detail": "寒毒缠身，张三丰也难解。",
+    "close": 40,
+    "beats": 4
+   },
+   {
+    "year": 1350,
+    "phase": "武当",
+    "label": "蝶谷医仙",
+    "title": "胡青牛为他续命",
+    "detail": "蝶谷医仙胡青牛出手，暂时压住寒毒。",
+    "close": 90,
+    "beats": 4
+   },
+   {
+    "year": 1354,
+    "phase": "明教",
+    "label": "九阳神功",
+    "title": "昆仑山谷得九阳真经",
+    "detail": "在昆仑山谷白猿腹中得到《九阳真经》，寒毒尽去。",
+    "close": 320,
+    "beats": 4
+   },
+   {
+    "year": 1356,
+    "phase": "明教",
+    "label": "乾坤大挪移",
+    "title": "光明顶密道练成",
+    "detail": "在小昭帮助下练成乾坤大挪移。",
+    "close": 420,
+    "beats": 4
+   },
+   {
+    "year": 1357,
+    "phase": "明教",
+    "label": "武当太极剑",
+    "title": "张三丰亲授太极剑",
+    "detail": "赵敏围攻武当，张三丰当场传他太极剑。",
+    "close": 660,
+    "beats": 4
+   },
+   {
+    "year": 1357,
+    "phase": "明教",
+    "label": "光明顶解围",
+    "title": "一人挡住六大派",
+    "detail": "光明顶上独战六大派，一战成名。",
+    "close": 700,
+    "beats": 4
+   },
+   {
+    "year": 1357,
+    "phase": "明教",
+    "label": "明教教主",
+    "title": "被推为明教教主",
+    "detail": "明教群雄推他做教主。",
+    "close": 780,
+    "beats": 4
+   },
+   {
+    "year": 1358,
+    "phase": "明教",
+    "label": "万安寺救六大派",
+    "title": "救出被困群雄",
+    "detail": "万安寺大火，他救出六大派高手。",
+    "close": 820,
+    "beats": 4
+   },
+   {
+    "year": 1359,
+    "phase": "明教",
+    "label": "赵敏与周芷若",
+    "title": "情字两头难",
+    "detail": "赵敏、周芷若，感情成了另一场江湖。",
+    "close": 830,
+    "beats": 4
+   },
+   {
+    "year": 1359,
+    "phase": "明教",
+    "label": "小昭远走波斯",
+    "title": "小昭回波斯明教",
+    "detail": "小昭为救众人回波斯，做了明教圣女。",
+    "close": 770,
+    "beats": 4
+   },
+   {
+    "year": 1359,
+    "phase": "明教",
+    "label": "濠州婚礼",
+    "title": "赵敏抢婚",
+    "detail": "濠州婚礼上，赵敏一句“我偏要勉强”把他带走。",
+    "close": 790,
+    "beats": 4
+   },
+   {
+    "year": 1359,
+    "phase": "明教",
+    "label": "屠狮大会",
+    "title": "少林屠狮大会",
+    "detail": "屠狮大会上，各派恩怨一起算。",
+    "close": 800,
+    "beats": 4
+   },
+   {
+    "year": 1360,
+    "phase": "明教",
+    "label": "朱元璋夺权",
+    "title": "明教转向朱元璋",
+    "detail": "朱元璋势力坐大，明教与他的路开始分岔。",
+    "close": 680,
+    "beats": 4
+   },
+   {
+    "year": 1360,
+    "phase": "明教",
+    "label": "辞去教主",
+    "title": "把教主之位交出去",
+    "detail": "他辞去教主，不愿再被权力绑住。",
+    "close": 700,
+    "beats": 4
+   },
+   {
+    "year": 1368,
+    "phase": "归隐",
+    "label": "与赵敏归隐",
+    "title": "放下江湖",
+    "detail": "天下已定，他选择与赵敏归隐。",
+    "close": 740,
+    "beats": 4
+   },
+   {
+    "year": 1369,
+    "phase": "归隐",
+    "label": "画眉之约",
+    "title": "替赵敏画眉",
+    "detail": "最后只留下一个画眉的约定。",
+    "close": 750,
+    "beats": 4
+   }
+  ],
+  "neonEnding": true
+ },
+ {
+  "profile": "beat",
+  "person": "周星驰",
+  "birthYear": 1962,
+  "birthplace": "香港",
+  "scope": "香港电影人",
+  "bpm": 112.5,
+  "initialScore": 100,
+  "phases": [
+   {
+    "name": "电视",
+    "glyph": "视",
+    "role": "电视演员"
+   },
+   {
+    "name": "银幕",
+    "glyph": "影",
+    "role": "电影演员"
+   },
+   {
+    "name": "执导",
+    "glyph": "导",
+    "role": "演员 · 导演"
+   },
+   {
+    "name": "幕后",
+    "glyph": "幕",
+    "role": "电影导演"
+   },
+   {
+    "name": "回响",
+    "glyph": "映",
+    "role": "作品回看"
+   }
+  ],
+  "sources": {
+   "香港电影资料馆": "https://www.filmarchive.gov.hk/documents/6.-Research-and-Publication/06-02-Filmmakers-Search/Chinese/Stephen-CHOW_c.pdf",
+   "金马25": "https://www.goldenhorse.org.tw/awards/nw/?ins=18&sc=8&search_regist_year=1988&serach_type=award",
+   "金像21": "https://www.hkfaa.com/winnerlist21.html",
+   "西游票房": "https://www.qianzhan.com/analyst/detail/220/141017-0413987c.html",
+   "长江七号": "https://news.sina.com.cn/c/2009-01-03/214414975147s.shtml",
+   "春节档": "https://www.chinafilmnews.cn/UploadFiles/file/20260204/202602041202002832.pdf",
+   "修复放映": "https://www.filmarchive.gov.hk/sc/web/hkfa/2026/av-day/pe-event-2026-av-day-ss.html",
+   "食神票房": "https://g-city.sass.org.cn/_upload/article/files/c2/ea/ddf07785453288d67af5f7c36970/8305c418-2698-4988-8f8c-b78fea8e565c.pdf",
+   "喜剧之王年榜": "https://eladies.sina.com.cn/amusement/news/amusenews/2000-01-28/18642.shtml",
+   "金像24": "https://www.hkfaa.com/winnerlist24.html",
+   "金马42": "https://www.goldenhorse.org.tw/awards/nw?sc=8&search_regist_year=2005&serach_type=award"
+  },
+  "events": [
+   {
+    "year": 1962,
+    "phase": "电视",
+    "label": "出生",
+    "title": "生于香港",
+    "detail": "1962 年出生于香港。",
+    "close": 100,
+    "beats": 4
+   },
+   {
+    "year": 1982,
+    "phase": "电视",
+    "label": "考入无线艺训班",
+    "title": "考入无线艺训班",
+    "detail": "入读无线第十一期艺员训练班。",
+    "close": 106,
+    "beats": 4
+   },
+   {
+    "year": 1983,
+    "phase": "电视",
+    "label": "接棒儿童节目",
+    "title": "接棒儿童节目",
+    "detail": "开始主持《430穿梭机》。",
+    "close": 116,
+    "beats": 4
+   },
+   {
+    "year": 1988,
+    "phase": "银幕",
+    "label": "第一次上银幕",
+    "title": "第一次上银幕",
+    "detail": "首部电影《捕风汉子》上映。",
+    "close": 130,
+    "beats": 4
+   },
+   {
+    "year": 1988,
+    "phase": "银幕",
+    "label": "《霹雳先锋》获奖",
+    "title": "《霹雳先锋》获奖",
+    "detail": "凭这部电影获金马奖最佳男配角。",
+    "close": 151,
+    "beats": 4
+   },
+   {
+    "year": 1990,
+    "phase": "银幕",
+    "label": "《赌圣》打破纪录",
+    "title": "《赌圣》打破纪录",
+    "detail": "香港票房突破4,000万港元。",
+    "close": 298,
+    "beats": 4
+   },
+   {
+    "year": 1991,
+    "phase": "银幕",
+    "label": "《逃学威龙》再破纪录",
+    "title": "《逃学威龙》再破纪录",
+    "detail": "一年后，再破香港票房纪录。",
+    "close": 339,
+    "beats": 4
+   },
+   {
+    "year": 1992,
+    "phase": "银幕",
+    "label": "《审死官》刷新纪录",
+    "title": "《审死官》刷新纪录",
+    "detail": "他饰演宋世杰，再创香港票房纪录。",
+    "close": 401,
+    "beats": 4
+   },
+   {
+    "year": 1994,
+    "phase": "执导",
+    "label": "第一次坐上导演椅",
+    "title": "第一次坐上导演椅",
+    "detail": "与李力持合导《国产凌凌漆》。",
+    "close": 419,
+    "beats": 4
+   },
+   {
+    "year": 1995,
+    "phase": "执导",
+    "label": "《月光宝盒》票房回落",
+    "title": "《月光宝盒》票房回落",
+    "detail": "香港约2,500万港元，低于《赌圣》。",
+    "close": 252,
+    "beats": 4
+   },
+   {
+    "year": 1995,
+    "phase": "执导",
+    "label": "《仙履奇缘》再回落",
+    "title": "《仙履奇缘》再回落",
+    "detail": "香港约2,100万港元，低于上部。",
+    "close": 222,
+    "beats": 4
+   },
+   {
+    "year": 1996,
+    "phase": "执导",
+    "label": "《食神》重回四千万",
+    "title": "《食神》重回四千万",
+    "detail": "与李力持合导，香港票房逾4,000万港元。",
+    "close": 301,
+    "beats": 4
+   },
+   {
+    "year": 1999,
+    "phase": "执导",
+    "label": "《喜剧之王》登顶",
+    "title": "《喜剧之王》登顶",
+    "detail": "香港年度华语片票房第一。",
+    "close": 334,
+    "beats": 4
+   },
+   {
+    "year": 2001,
+    "phase": "执导",
+    "label": "《少林足球》破纪录",
+    "title": "《少林足球》破纪录",
+    "detail": "自导自演，香港票房突破6,000万港元。",
+    "close": 473,
+    "beats": 2
+   },
+   {
+    "year": 2002,
+    "phase": "执导",
+    "label": "金像最佳电影",
+    "title": "《少林足球》获最佳电影",
+    "detail": "第21届香港电影金像奖。",
+    "close": 485,
+    "beats": 2
+   },
+   {
+    "year": 2002,
+    "phase": "执导",
+    "label": "导演、男主角双奖",
+    "title": "周星驰拿下导演、男主角双奖",
+    "detail": "凭《少林足球》获最佳导演、最佳男主角。",
+    "close": 506,
+    "beats": 4
+   },
+   {
+    "year": 2004,
+    "phase": "执导",
+    "label": "《功夫》超越前作",
+    "title": "《功夫》超越前作",
+    "detail": "香港逾6,100万港元，超过《少林足球》。",
+    "close": 537,
+    "beats": 2
+   },
+   {
+    "year": 2005,
+    "phase": "执导",
+    "label": "金像最佳电影",
+    "title": "《功夫》获最佳电影",
+    "detail": "第24届香港电影金像奖。",
+    "close": 543,
+    "beats": 2
+   },
+   {
+    "year": 2005,
+    "phase": "执导",
+    "label": "金马最佳导演",
+    "title": "周星驰获金马最佳导演",
+    "detail": "获奖作品《功夫》。",
+    "close": 550,
+    "beats": 2
+   },
+   {
+    "year": 2008,
+    "phase": "执导",
+    "label": "《长江七号》票房回落",
+    "title": "《长江七号》票房回落",
+    "detail": "香港约5,144万港元，低于《功夫》。",
+    "close": 467,
+    "beats": 4
+   },
+   {
+    "year": 2013,
+    "phase": "幕后",
+    "label": "回到西游，再夺年冠",
+    "title": "回到西游，再夺年冠",
+    "detail": "执导《西游·降魔篇》，内地年度票房第一。",
+    "close": 538,
+    "beats": 4
+   },
+   {
+    "year": 2016,
+    "phase": "幕后",
+    "label": "《美人鱼》创档期纪录",
+    "title": "《美人鱼》创档期纪录",
+    "detail": "内地春节档 15.04 亿元；该片内地总票房约 33 亿元，是首部破 30 亿的华语片。",
+    "close": 691,
+    "beats": 4
+   },
+   {
+    "year": 2017,
+    "phase": "幕后",
+    "label": "《伏妖篇》11.76亿",
+    "title": "《西游伏妖篇》档期回落",
+    "detail": "监制作品，内地春节档11.76亿元，仍居榜首。",
+    "close": 630,
+    "beats": 4
+   },
+   {
+    "year": 2019,
+    "phase": "幕后",
+    "label": "《新喜剧之王》档期回落",
+    "title": "《新喜剧之王》档期回落",
+    "detail": "内地春节档5.36亿元，低于《伏妖篇》。",
+    "close": 483,
+    "beats": 4
+   },
+   {
+    "year": 2026,
+    "phase": "回响",
+    "label": "至尊宝重返银幕",
+    "title": "至尊宝重返银幕",
+    "detail": "两部《大话西游》4K修复版在香港放映。",
+    "beats": 4
+   }
+  ],
+  "rhythm": "user"
+ },
+ {
+  "person": "朱元璋",
+  "scope": "明太祖 · 洪武大帝",
+  "birthYear": 1328,
+  "birthplace": "濠州钟离",
+  "profile": "beat",
+  "rhythm": "user",
+  "chartOnly": false,
+  "initialScore": 100,
+  "phases": [
+   {
+    "name": "濠州",
+    "glyph": "濠",
+    "role": "佃农之子"
+   },
+   {
+    "name": "红巾",
+    "glyph": "红",
+    "role": "红巾军"
+   },
+   {
+    "name": "吴",
+    "glyph": "吴",
+    "role": "吴王"
+   },
+   {
+    "name": "洪武",
+    "glyph": "洪",
+    "role": "洪武皇帝"
+   }
+  ],
+  "sources": {
+   "明史": "https://zh.wikisource.org/wiki/明史"
+  },
+  "events": [
+   {
+    "year": 1328,
+    "phase": "濠州",
+    "label": "钟离出生",
+    "title": "生于濠州钟离佃农之家",
+    "detail": "生于濠州钟离佃农之家，排行第八。",
+    "close": 85,
+    "beats": 4
+   },
+   {
+    "year": 1344,
+    "phase": "濠州",
+    "label": "饥荒入寺",
+    "title": "旱蝗大疫，入皇觉寺",
+    "detail": "旱蝗大疫，父母兄长相继去世，入皇觉寺。",
+    "close": 55,
+    "beats": 4
+   },
+   {
+    "year": 1347,
+    "phase": "濠州",
+    "label": "游方归来",
+    "title": "游方淮西后返回皇觉寺",
+    "detail": "出寺游方淮西三年，返回皇觉寺。",
+    "close": 62,
+    "beats": 4
+   },
+   {
+    "year": 1352,
+    "phase": "红巾",
+    "label": "投红巾军",
+    "title": "投郭子兴红巾军",
+    "detail": "投郭子兴红巾军，娶马氏。",
+    "close": 130,
+    "beats": 4
+   },
+   {
+    "year": 1354,
+    "phase": "红巾",
+    "label": "南略定远",
+    "title": "率淮西二十四将南略定远",
+    "detail": "率淮西二十四将南略定远，始独领一军。",
+    "close": 150,
+    "beats": 4
+   },
+   {
+    "year": 1355,
+    "phase": "红巾",
+    "label": "掌郭部",
+    "title": "郭子兴死，接掌其部",
+    "detail": "郭子兴病逝，朱元璋接掌其部。",
+    "close": 175,
+    "beats": 4
+   },
+   {
+    "year": 1356,
+    "phase": "红巾",
+    "label": "占集庆",
+    "title": "攻占集庆",
+    "detail": "攻占集庆，改名应天府。",
+    "close": 210,
+    "beats": 4
+   },
+   {
+    "year": 1358,
+    "phase": "红巾",
+    "label": "朱升献策",
+    "title": "朱升献九字策",
+    "detail": "朱升献「高筑墙、广积粮、缓称王」。",
+    "close": 240,
+    "beats": 4
+   },
+   {
+    "year": 1360,
+    "phase": "红巾",
+    "label": "龙湾之战",
+    "title": "龙湾大败陈友谅",
+    "detail": "龙湾设伏，大败陈友谅。",
+    "close": 290,
+    "beats": 4
+   },
+   {
+    "year": 1363,
+    "phase": "红巾",
+    "label": "鄱阳湖",
+    "title": "鄱阳湖大战",
+    "detail": "鄱阳湖大战，击败陈友谅。",
+    "close": 400,
+    "beats": 4
+   },
+   {
+    "year": 1364,
+    "phase": "吴",
+    "label": "称吴王",
+    "title": "称吴王，建百官",
+    "detail": "称吴王，建百官。",
+    "close": 450,
+    "beats": 4
+   },
+   {
+    "year": 1366,
+    "phase": "吴",
+    "label": "攻张士诚",
+    "title": "发兵攻张士诚",
+    "detail": "发兵讨张士诚，围平江。",
+    "close": 465,
+    "beats": 4
+   },
+   {
+    "year": 1367,
+    "phase": "吴",
+    "label": "灭张士诚",
+    "title": "灭张士诚",
+    "detail": "灭张士诚，平定江南。",
+    "close": 480,
+    "beats": 4
+   },
+   {
+    "year": 1368,
+    "phase": "洪武",
+    "label": "称帝",
+    "title": "称帝，国号大明",
+    "detail": "称帝，国号大明，年号洪武。",
+    "close": 680,
+    "beats": 4
+   },
+   {
+    "year": 1368,
+    "phase": "洪武",
+    "label": "克大都",
+    "title": "克大都，元亡",
+    "detail": "徐达北伐，克大都，元朝灭亡。",
+    "close": 720,
+    "beats": 4
+   },
+   {
+    "year": 1371,
+    "phase": "洪武",
+    "label": "灭夏",
+    "title": "平定四川明夏",
+    "detail": "汤和、傅友德平定四川明夏政权。",
+    "close": 730,
+    "beats": 4
+   },
+   {
+    "year": 1380,
+    "phase": "洪武",
+    "label": "胡惟庸案",
+    "title": "胡惟庸案",
+    "detail": "胡惟庸案，废丞相，株连甚广。",
+    "close": 620,
+    "beats": 4
+   },
+   {
+    "year": 1382,
+    "phase": "洪武",
+    "label": "马皇后崩",
+    "title": "马皇后崩",
+    "detail": "马皇后崩，朱元璋大哭。",
+    "close": 560,
+    "beats": 4
+   },
+   {
+    "year": 1392,
+    "phase": "洪武",
+    "label": "太子朱标死",
+    "title": "太子朱标病逝",
+    "detail": "太子朱标病逝，立皇太孙。",
+    "close": 450,
+    "beats": 4
+   },
+   {
+    "year": 1393,
+    "phase": "洪武",
+    "label": "蓝玉案",
+    "title": "蓝玉案",
+    "detail": "蓝玉案，功臣几被诛尽。",
+    "close": 410,
+    "beats": 4
+   },
+   {
+    "year": 1398,
+    "phase": "洪武",
+    "label": "驾崩",
+    "title": "驾崩于西宫",
+    "detail": "驾崩于西宫，葬孝陵。",
+    "close": 470,
+    "beats": 4
+   }
+  ]
+ },
+ {
+  "person": "J.K.罗琳",
+  "scope": "哈利·波特之母",
+  "birthYear": 1965,
+  "birthplace": "英国耶特",
+  "profile": "beat",
+  "rhythm": "user",
+  "chartOnly": false,
+  "initialScore": 100,
+  "phases": [
+   {
+    "name": "低谷",
+    "glyph": "低",
+    "role": "单亲母亲"
+   },
+   {
+    "name": "魔法",
+    "glyph": "魔",
+    "role": "哈利·波特作者"
+   },
+   {
+    "name": "争议",
+    "glyph": "议",
+    "role": "公共争议"
+   }
+  ],
+  "sources": {
+   "百科": "https://en.wikipedia.org/wiki/J._K._Rowling"
+  },
+  "events": [
+   {
+    "year": 1965,
+    "phase": "低谷",
+    "label": "出生",
+    "title": "罗琳生于英国",
+    "detail": "1965 年生于英国耶特。",
+    "close": 100,
+    "beats": 4
+   },
+   {
+    "year": 1990,
+    "phase": "低谷",
+    "label": "火车上的灵感",
+    "title": "哈利·波特诞生",
+    "detail": "1990 年，她在晚点的火车上想到哈利·波特。",
+    "close": 120,
+    "beats": 4
+   },
+   {
+    "year": 1993,
+    "phase": "低谷",
+    "label": "爱丁堡单亲妈妈",
+    "title": "靠救济金生活",
+    "detail": "离婚后带着女儿到爱丁堡，靠救济金生活，患上抑郁。",
+    "close": 60,
+    "beats": 4
+   },
+   {
+    "year": 1995,
+    "phase": "低谷",
+    "label": "手稿完成",
+    "title": "在咖啡馆写完",
+    "detail": "她在咖啡馆里写完《魔法石》手稿。",
+    "close": 80,
+    "beats": 4
+   },
+   {
+    "year": 1996,
+    "phase": "低谷",
+    "label": "十二家拒绝",
+    "title": "被出版社拒绝",
+    "detail": "手稿被十二家出版社拒绝。",
+    "close": 70,
+    "beats": 4
+   },
+   {
+    "year": 1997,
+    "phase": "魔法",
+    "label": "《魔法石》出版",
+    "title": "哈利·波特问世",
+    "detail": "1997 年，《哈利·波特与魔法石》出版。",
+    "close": 300,
+    "beats": 4
+   },
+   {
+    "year": 1998,
+    "phase": "魔法",
+    "label": "美国爆红",
+    "title": "登上畅销榜",
+    "detail": "美国版上市，哈利·波特席卷全球。",
+    "close": 420,
+    "beats": 4
+   },
+   {
+    "year": 2000,
+    "phase": "魔法",
+    "label": "《火焰杯》",
+    "title": "全球同步发售",
+    "detail": "《火焰杯》发售，书店排起长队。",
+    "close": 520,
+    "beats": 4
+   },
+   {
+    "year": 2001,
+    "phase": "魔法",
+    "label": "《魔法石》电影",
+    "title": "登上大银幕",
+    "detail": "《魔法石》电影上映，魔法世界走向银幕。",
+    "close": 450,
+    "beats": 4
+   },
+   {
+    "year": 2003,
+    "phase": "魔法",
+    "label": "《凤凰社》",
+    "title": "系列最厚一本",
+    "detail": "《凤凰社》出版，销量再破纪录。",
+    "close": 600,
+    "beats": 4
+   },
+   {
+    "year": 2004,
+    "phase": "魔法",
+    "label": "亿万富翁",
+    "title": "登上福布斯榜",
+    "detail": "2004 年，她成为首位靠写作跻身亿万富翁的作家。",
+    "close": 700,
+    "beats": 4
+   },
+   {
+    "year": 2005,
+    "phase": "魔法",
+    "label": "《混血王子》",
+    "title": "全球首日千万册",
+    "detail": "《混血王子》首日卖出上千万册。",
+    "close": 650,
+    "beats": 4
+   },
+   {
+    "year": 2007,
+    "phase": "魔法",
+    "label": "《死亡圣器》",
+    "title": "系列完结",
+    "detail": "2007 年，《死亡圣器》完结，全球读者告别。",
+    "close": 750,
+    "beats": 4
+   },
+   {
+    "year": 2011,
+    "phase": "魔法",
+    "label": "最后一部电影",
+    "title": "十年银幕落幕",
+    "detail": "《死亡圣器（下）》上映，电影系列落幕。",
+    "close": 800,
+    "beats": 4
+   },
+   {
+    "year": 2012,
+    "phase": "争议",
+    "label": "Pottermore",
+    "title": "数字世界",
+    "detail": "她推出 Pottermore，继续扩展魔法世界。",
+    "close": 810,
+    "beats": 4
+   },
+   {
+    "year": 2016,
+    "phase": "争议",
+    "label": "《神奇动物》",
+    "title": "重返魔法世界",
+    "detail": "《神奇动物在哪里》上映，她亲自编剧。",
+    "close": 820,
+    "beats": 4
+   },
+   {
+    "year": 2020,
+    "phase": "争议",
+    "label": "跨性别争议",
+    "title": "公共形象转折",
+    "detail": "2020 年，她因跨性别议题的言论引发巨大争议。",
+    "close": 600,
+    "beats": 4
+   },
+   {
+    "year": 2024,
+    "phase": "争议",
+    "label": "争议持续",
+    "title": "与演员阵营分裂",
+    "detail": "争议持续，她与部分主演公开对立。",
+    "close": 580,
+    "beats": 4
+   }
+  ],
+  "neonEnding": true
+ },
+ {
+  "profile": "beat",
+  "person": "W Y F",
+  "scope": "顶流十年 · 一夜归零",
+  "birthYear": 1990,
+  "birthDate": "1990-11-06",
+  "birthplace": "广东广州",
+  "initialScore": 100,
+  "bpm": 112.5,
+  "phases": [
+   {
+    "name": "赴韩练习",
+    "glyph": "练",
+    "role": "SM 练习生"
+   },
+   {
+    "name": "组合出道",
+    "glyph": "团",
+    "role": "EXO-M 队长"
+   },
+   {
+    "name": "回国爆红",
+    "glyph": "红",
+    "role": "演员 · 歌手"
+   },
+   {
+    "name": "顶流巅峰",
+    "glyph": "顶",
+    "role": "国际代言人"
+   },
+   {
+    "name": "争议与坠落",
+    "glyph": "落",
+    "role": "被告人"
+   },
+   {
+    "name": "判决之后",
+    "glyph": "刑",
+    "role": "服刑人员"
+   }
+  ],
+  "sources": {
+   "中文百科": "https://zh.wikipedia.org/wiki/W Y F",
+   "英文百科": "https://en.wikipedia.org/wiki/W Y F_Wu",
+   "刑拘通报": "https://zh.wikipedia.org/wiki/W Y F",
+   "一审宣判": "https://zh.wikipedia.org/wiki/W Y F",
+   "二审宣判": "https://zh.wikipedia.org/wiki/W Y F",
+   "税务处罚": "https://zh.wikipedia.org/wiki/W Y F",
+   "Billboard审计": "https://zh.wikipedia.org/wiki/W Y F"
+  },
+  "events": [
+   {
+    "year": 1990,
+    "phase": "赴韩练习",
+    "label": "出生",
+    "title": "生于广东广州",
+    "detail": "1990 年出生于广东广州。",
+    "close": 100,
+    "beats": 4
+   },
+   {
+    "year": 2007,
+    "phase": "赴韩练习",
+    "label": "被SM选中",
+    "title": "陪朋友参加 SM 选秀被选中",
+    "detail": "十七岁在温哥华通过选拔，第二年独自赴韩受训。",
+    "close": 112,
+    "beats": 2
+   },
+   {
+    "year": 2012,
+    "phase": "组合出道",
+    "label": "EXO-M队长",
+    "title": "以 EXO-M 队长身份出道",
+    "detail": "艺名 W Y F，在第十二届音乐风云榜颁奖典礼正式出道。",
+    "close": 175,
+    "beats": 4
+   },
+   {
+    "year": 2014,
+    "phase": "组合出道",
+    "label": "起诉解约",
+    "title": "起诉 SM 要求解约",
+    "detail": "称不满公司对中国艺人的待遇，年末回中国发展。",
+    "close": 205,
+    "beats": 4
+   },
+   {
+    "year": 2015,
+    "phase": "回国爆红",
+    "label": "演员起步",
+    "title": "第一部电影上映",
+    "detail": "《有一个地方只有我们知道》上映，演员之路开始。",
+    "close": 245,
+    "beats": 2
+   },
+   {
+    "year": 2015,
+    "phase": "回国爆红",
+    "label": "《老炮儿》",
+    "title": "《老炮儿》里的富二代小飞",
+    "detail": "凭这个角色拿到微博之夜年度电影新力量男演员奖。",
+    "close": 280,
+    "beats": 2
+   },
+   {
+    "year": 2016,
+    "phase": "回国爆红",
+    "label": "《爵迹》",
+    "title": "《爵迹》票房 3.82 亿",
+    "detail": "同年还上映了《夏有乔木 雅望天堂》和《致青春·原来你还在这里》。",
+    "close": 330,
+    "beats": 4
+   },
+   {
+    "year": 2016,
+    "phase": "回国爆红",
+    "label": "《July》",
+    "title": "首支英文单曲《July》",
+    "detail": "进入美国 iTunes 下载榜前 50，拿到咪咕年度十大金曲。",
+    "close": 365,
+    "beats": 2
+   },
+   {
+    "year": 2017,
+    "phase": "顶流巅峰",
+    "label": "两部大片",
+    "title": "《极限特工3》与《西游伏妖篇》",
+    "detail": "《西游伏妖篇》国内最终票房 16.5 亿元。",
+    "close": 420,
+    "beats": 4
+   },
+   {
+    "year": 2017,
+    "phase": "顶流巅峰",
+    "label": "你有freestyle吗",
+    "title": "《中国有嘻哈》明星制作人",
+    "detail": "一句“你有 freestyle 吗”成为全网流行语。",
+    "close": 470,
+    "beats": 4
+   },
+   {
+    "year": 2017,
+    "phase": "顶流巅峰",
+    "label": "登顶iTunes",
+    "title": "《Deserve》登顶美国 iTunes 总榜",
+    "detail": "与特拉维斯·斯科特合作，成为首位登顶该榜的华裔歌手。",
+    "close": 530,
+    "beats": 4
+   },
+   {
+    "year": 2018,
+    "phase": "顶流巅峰",
+    "label": "进百强",
+    "title": "《Like That》进入公告牌百强",
+    "detail": "五月上线，随后进入 Billboard Hot 100 第 73 名。",
+    "close": 560,
+    "beats": 2
+   },
+   {
+    "year": 2018,
+    "phase": "顶流巅峰",
+    "label": "LV代言",
+    "title": "成为路易威登首位代言人",
+    "detail": "同期还是宝格丽、巴宝莉的代言人，商业价值到顶。",
+    "close": 620,
+    "beats": 4
+   },
+   {
+    "year": 2018,
+    "phase": "顶流巅峰",
+    "label": "刷榜质疑",
+    "title": "专辑《Antares》被质疑刷榜",
+    "detail": "美区榜单数据被质疑，公告牌随后审计，专辑列第 100 位。",
+    "close": 545,
+    "beats": 4
+   },
+   {
+    "year": 2019,
+    "phase": "顶流巅峰",
+    "label": "《大碗宽面》",
+    "title": "《大碗宽面》自嘲回应",
+    "detail": "把网络调侃写成歌，口碑回暖。",
+    "close": 575,
+    "beats": 2
+   },
+   {
+    "year": 2019,
+    "phase": "顶流巅峰",
+    "label": "个人巡演",
+    "title": "首个个人巡演开跑",
+    "detail": "南京、北京、重庆三站。",
+    "close": 600,
+    "beats": 4
+   },
+   {
+    "year": 2020,
+    "phase": "顶流巅峰",
+    "label": "赛车夺冠",
+    "title": "保时捷运动杯 GT4 组别冠军",
+    "detail": "以保时捷赛车手身份首战拿下组别冠军。",
+    "close": 625,
+    "beats": 2
+   },
+   {
+    "year": 2021,
+    "phase": "争议与坠落",
+    "label": "争议爆发",
+    "title": "涉嫌强奸案引发舆论",
+    "detail": "七月初相关指控在网络发酵。",
+    "close": 300,
+    "beats": 4
+   },
+   {
+    "year": 2021,
+    "phase": "争议与坠落",
+    "label": "刑事拘留",
+    "title": "被朝阳警方刑事拘留",
+    "detail": "7 月 31 日，北京市朝阳区警方通报其因涉嫌强奸罪被刑拘。",
+    "close": 160,
+    "beats": 4
+   },
+   {
+    "year": 2021,
+    "phase": "争议与坠落",
+    "label": "批捕",
+    "title": "被批准逮捕，账号封禁、作品下架",
+    "detail": "朝阳区检察院以涉嫌强奸罪批准逮捕；微博封禁，音乐平台下架其作品。",
+    "close": 96,
+    "beats": 4
+   },
+   {
+    "year": 2022,
+    "phase": "争议与坠落",
+    "label": "开庭",
+    "title": "案件不公开开庭审理",
+    "detail": "因涉及被害人隐私，案件不公开开庭。",
+    "close": 90,
+    "beats": 2
+   },
+   {
+    "year": 2022,
+    "phase": "判决之后",
+    "label": "一审十三年",
+    "title": "一审获刑十三年，附加驱逐出境",
+    "detail": "强奸罪判十一年六个月，聚众淫乱罪判一年十个月，数罪并罚执行十三年。",
+    "close": 74,
+    "beats": 4
+   },
+   {
+    "year": 2022,
+    "phase": "判决之后",
+    "label": "罚没6亿",
+    "title": "同日被追缴税款并处罚款共 6 亿元",
+    "detail": "税务部门认定 2019 至 2020 年偷逃税 0.95 亿元，另少缴 0.84 亿元。",
+    "close": 62,
+    "beats": 4
+   },
+   {
+    "year": 2023,
+    "phase": "判决之后",
+    "label": "二审开庭",
+    "title": "二审开庭，其方上诉",
+    "detail": "北京市第三中级人民法院依法不公开开庭审理。",
+    "close": 58,
+    "beats": 2
+   },
+   {
+    "year": 2023,
+    "phase": "判决之后",
+    "label": "维持原判",
+    "title": "二审驳回上诉，维持原判",
+    "detail": "十三年刑期与驱逐出境附加刑生效。",
+    "close": 52,
+    "beats": 4
+   }
+  ],
+  "chartOnly": false,
+  "rhythm": "user"
+ }
+]

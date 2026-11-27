@@ -1,0 +1,954 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>人生 K 线 · 动画工具</title>
+<style>
+  :root{color-scheme:dark;--page:#131713;--surface:#191f19;--line:#364034;--ink:#f3ecdc;--muted:#a9b0a0;--gold:#f1cf88;--up:#ff8476;--down:#83e0b2;--mono:ui-monospace,Menlo,monospace;font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+  *{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--page)}button,select,textarea,input{font:inherit}button,select{border:1px solid var(--line);border-radius:5px;background:var(--surface);color:inherit;padding:8px 12px;cursor:pointer}button:hover,select:hover{border-color:var(--gold)}button:focus-visible,select:focus-visible,textarea:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:3px}button[aria-pressed="true"],.primary{background:var(--gold);border-color:var(--gold);color:#19180f}.primary{font-weight:700}button[hidden],[hidden]{display:none!important}
+  header{height:66px;padding:0 clamp(16px,4vw,56px);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px}h1,h2,p{margin:0}h1{font-size:17px;font-weight:650}h1::before{content:"";display:inline-block;width:9px;height:19px;margin-right:10px;border:2px solid var(--gold);vertical-align:-4px;box-shadow:4px 0 0 #493e2a}h2{font-size:16px}.header-actions{display:flex;gap:8px}.icon{min-width:40px;text-align:center}
+  .brand{display:flex;align-items:center;gap:14px;min-width:0}
+  .person-switcher{position:relative}
+  .person-button{display:flex;align-items:center;justify-content:space-between;gap:8px;min-width:156px;background:#1d241d;border:1px solid var(--line);border-radius:6px;padding:7px 10px;color:var(--ink);font-size:14px;cursor:pointer}
+  .person-button:hover{border-color:var(--gold)}
+  .person-name{max-width:168px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .person-caret{flex:none;opacity:.7}
+  .person-menu{position:absolute;left:0;top:calc(100% + 8px);width:304px;max-width:min(304px,calc(100vw - 32px));background:#171d17;border:1px solid var(--line);border-radius:8px;box-shadow:0 18px 50px #000a;z-index:40;overflow:hidden}
+  .person-search{padding:8px;border-bottom:1px solid var(--line)}
+  .person-search input{width:100%;padding:8px 10px;border-radius:5px;border:1px solid var(--line);background:#0f1511;color:var(--ink);font-size:13px}
+  .person-list{list-style:none;margin:0;padding:4px;max-height:min(56vh,360px);overflow:auto}
+  .person-option{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;padding:9px 10px;border:0;border-radius:5px;background:transparent;color:inherit;text-align:left;cursor:pointer}
+  .person-option .po-name{font-size:14px;white-space:nowrap}
+  .person-option .po-sub{font-size:11px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:150px}
+  .person-option:hover,.person-option.is-active{background:#242c22}
+  .person-option[aria-selected="true"]{background:#2b3326;color:var(--gold)}
+  .person-empty{margin:0;padding:14px 12px;font-size:13px;color:var(--muted)}
+  .person-group{position:sticky;top:0;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:8px;margin:2px 0;padding:7px 10px;background:#171d17;border-bottom:1px solid var(--line);color:var(--muted);font-size:11px;letter-spacing:.04em}
+  .person-group .pg-count{font:10px var(--mono);color:#6f7a6f}
+  @media(max-width:720px){header{gap:8px}.brand{gap:8px;min-width:0}h1{font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:132px}.person-button{min-width:0;max-width:150px;padding:6px 8px}.person-name{max-width:96px}.person-menu{position:fixed;left:12px;right:12px;top:62px;width:auto;max-width:none}.header-actions button{padding:6px 8px}}
+  .workspace{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,360px);min-height:calc(100svh - 66px);max-width:1440px;margin:auto}.main{min-width:0;padding:20px clamp(16px,4vw,52px) 24px;display:grid;grid-template-rows:auto auto;align-content:center;justify-items:center;gap:16px;background:repeating-linear-gradient(135deg,#fff0 0 7px,#ffffff02 7px 8px)}
+  .stage{display:grid;place-items:center;min-width:0;width:min(100%,390px,calc((100svh - 193px) * .5625));aspect-ratio:9/16;border:1px solid #4c513c;box-shadow:0 16px 50px #0006;background:#101713}.stage canvas{width:100%;height:auto;display:block}.transport{width:min(100%,630px);display:grid;gap:11px}.scrub{display:grid;grid-template-columns:1fr auto;align-items:center;gap:14px}input[type=range]{width:100%;accent-color:var(--gold);margin:0;cursor:pointer}.clock{font:12px var(--mono);color:var(--muted);white-space:nowrap}.commands{display:flex;flex-wrap:wrap;justify-content:space-between;gap:9px}.command-group,.switch{display:flex;align-items:center;gap:6px}.switch button{padding-inline:10px}
+  aside{min-width:0;border-left:1px solid var(--line);padding:25px 20px;background:#171c17}.tabs{display:flex;gap:8px;margin-bottom:22px}.tabs button{flex:1}.section-title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}.section-title span{font:12px var(--mono);color:var(--muted)}ol{list-style:none;padding:0;margin:0}.event{width:100%;display:grid;grid-template-columns:53px minmax(0,1fr) auto;align-items:center;gap:9px;text-align:left;min-height:46px;border:0;border-bottom:1px solid var(--line);border-radius:0;background:transparent;padding:8px 7px}.event[aria-current="true"]{color:var(--gold);background:#322b1c;box-shadow:inset 2px 0 var(--gold)}.event time,.event small{font:12px var(--mono)}.event span{overflow-wrap:anywhere;font-size:13px}.up{color:var(--up)}.down{color:var(--down)}.neutral{color:var(--muted)}.editor textarea{width:100%;height:min(56svh,510px);padding:12px;background:#0f1511;border:1px solid var(--line);border-radius:5px;color:var(--ink);font:12px/1.6 var(--mono);resize:vertical;tab-size:2}.editor-actions{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}#message{min-height:20px;margin-top:9px;font-size:12px;color:var(--gold)}
+  body.clean{background:#080b08;overflow:hidden}body.clean header,body.clean aside,body.clean .transport{display:none}body.clean .workspace{display:block}body.clean .main{padding:0;min-height:100svh;place-content:center;background:none}body.clean .stage{width:min(100vw,56.25svh);border:0;box-shadow:none}#leave{position:fixed;right:16px;top:16px;z-index:2;opacity:0}#leave:hover,#leave:focus-visible{opacity:1}
+  @media(max-width:720px){header{height:56px}.workspace{display:block}.main{padding:14px 13px;gap:11px}.stage{width:min(100%,355px,calc((100svh - 177px) * .5625));min-width:min(230px,100%)}aside{border-left:0;border-top:1px solid var(--line);padding:18px 14px}.tabs{margin-bottom:15px}button,select{padding:7px 9px}body.clean .stage{min-width:0}}
+  @media(min-width:721px){aside{overflow-y:auto;max-height:calc(100svh - 66px)}}
+  @media(max-height:560px) and (min-width:721px){.stage{min-width:190px}}
+  .marker{position:fixed;right:0;top:66px;bottom:0;width:min(360px,100vw);z-index:50;background:#141a14;border-left:1px solid var(--line);box-shadow:-18px 0 50px #000a;display:flex;flex-direction:column;padding:18px 16px;gap:12px;overflow-y:auto}
+  .marker::-webkit-scrollbar{width:10px}.marker::-webkit-scrollbar-track{background:#0f1511}.marker::-webkit-scrollbar-thumb{background:#3c4b3b;border-radius:5px;border:2px solid #0f1511}.marker::-webkit-scrollbar-thumb:hover{background:var(--gold)}
+  .marker-head{display:flex;align-items:center;justify-content:space-between;gap:10px}.marker-head h2{font-size:15px}.marker-head .clock{font:12px var(--mono)}
+  .marker-note{font-size:12px;line-height:1.6;color:var(--muted)}
+  .marker-tap{width:100%;padding:22px 12px;font-size:19px;font-weight:800;border-radius:10px;border:2px solid var(--gold);background:linear-gradient(160deg,#3a2f18,#241d10);color:var(--gold);letter-spacing:.06em}
+  .marker-tap:active{transform:scale(.97);background:var(--gold);color:#19180f}
+  .marker-tap[disabled]{opacity:.45;cursor:not-allowed}
+  .marker-row{display:flex;flex-wrap:wrap;gap:7px}.marker-row button{flex:1;min-width:88px}
+  .marker-stats{display:flex;gap:14px;font:12px var(--mono);color:var(--muted)}.marker-stats b{color:var(--gold);font-size:16px}
+  .marker-list{list-style:none;margin:0;padding:0;border:1px solid var(--line);border-radius:6px;max-height:34svh;overflow-y:auto;background:#0f1511}
+  .marker-list::-webkit-scrollbar{width:8px}.marker-list::-webkit-scrollbar-track{background:#0f1511}.marker-list::-webkit-scrollbar-thumb{background:#3c4b3b;border-radius:4px}.marker-list::-webkit-scrollbar-thumb:hover{background:var(--gold)}
+  .marker-list li{display:flex;justify-content:space-between;gap:10px;padding:6px 10px;font:12px var(--mono);border-bottom:1px solid #222b22}.marker-list li:last-child{border-bottom:0}.marker-list li .mi{color:var(--muted)}.marker-list li .mt{color:var(--ink)}.marker-list li .md{color:var(--down)}
+  .marker-list li.head .mt{color:var(--gold)}
+  .marker-empty{padding:12px;font-size:12px;color:var(--muted)}
+  @media(max-width:720px){.marker{top:56px;width:100vw;border-left:0}}
+</style>
+<header>
+  <div class="brand">
+    <h1>人生 K 线 · 动画工具</h1>
+    <div class="person-switcher" id="personSwitcher">
+      <button type="button" class="person-button" id="personButton" aria-haspopup="listbox" aria-expanded="false" aria-controls="personMenu" title="切换人物">
+        <span class="person-name" id="personLabel">周星驰</span>
+        <svg class="person-caret" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <div class="person-menu" id="personMenu" hidden>
+        <div class="person-search"><input id="personSearch" type="text" role="combobox" aria-controls="personList" aria-autocomplete="list" aria-expanded="true" placeholder="搜索人物…" autocomplete="off" spellcheck="false" aria-label="搜索人物"></div>
+        <ul class="person-list" id="personList" role="listbox" aria-label="人物"></ul>
+        <p class="person-empty" id="personEmpty" hidden>没有匹配的人物</p>
+      </div>
+    </div>
+  </div>
+  <div class="header-actions"><button id="markerTool" aria-pressed="false" title="人肉标定音乐鼓点，导出 JSON 供排柱继承">标记音乐工具</button><button id="sound" aria-pressed="true">声音</button><button id="clean" title="隐藏工具界面，按 Escape 退出">纯画面</button></div>
+</header>
+<main class="workspace">
+  <section class="main" aria-label="动画预览">
+    <div class="stage"><canvas id="chart" width="1080" height="1920" role="img" aria-label="人物生平动画图表，事件文字见右侧节点列表"></canvas></div>
+    <div class="transport">
+      <div class="scrub"><input id="seek" type="range" min="0" max="45" step="0.01" value="0" aria-label="播放进度"><output class="clock" id="clock"></output></div>
+      <div class="commands">
+        <div class="command-group"><button class="primary" id="play">播放</button><button class="icon" id="restart" title="从头播放" aria-label="从头播放">↺</button><select id="speed" aria-label="播放速度"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option></select></div>
+        <div class="switch" aria-label="图表类型"><button id="candles" aria-pressed="true">K 线</button><button id="line" aria-pressed="false">折线</button><button id="overview" aria-pressed="false" title="切换全时期视图">全景</button></div>
+      </div>
+    </div>
+  </section>
+  <aside>
+    <div class="tabs" aria-label="工具面板"><button id="eventsTab" aria-pressed="true" aria-controls="eventsPanel">事件</button><button id="configTab" aria-pressed="false" aria-controls="configPanel">JSON 配置</button></div>
+    <section id="eventsPanel"><div class="section-title"><h2 id="person"></h2><span id="count"></span></div><ol id="events"></ol></section>
+    <section class="editor" id="configPanel" hidden><textarea id="config" spellcheck="false" aria-label="动画 JSON 配置"></textarea><div class="editor-actions"><button class="primary" id="apply">应用</button><button id="import">导入 JSON</button><button id="importCsv">导入 CSV</button><button id="export">下载 JSON</button><button id="reset">载入示例</button></div><input type="file" id="file" accept=".json,application/json" hidden><input type="file" id="csvFile" accept=".csv,text/csv" hidden><p id="message" role="status"></p></section>
+  </aside>
+</main>
+<section class="marker" id="markerPanel" hidden aria-label="标记音乐工具">
+  <div class="marker-head"><h2>标记音乐工具</h2><output class="clock" id="markerClock">0.00 秒</output></div>
+  <p class="marker-note">点「播放音乐」后，每听到一个鼓点就点一次大按钮（或按空格）。时间相对音乐起点记录，导出 JSON 后即为鼓点底稿，排柱时直接继承，无需再分析音乐。两个标记点之间可有一根或多根柱子，但任何标记点都不能空着。</p>
+  <button type="button" class="marker-tap" id="markerTap" disabled>打拍子 · 空格</button>
+  <div class="marker-row"><button type="button" class="primary" id="markerPlay">播放音乐</button><button type="button" id="markerUndo">撤销</button><button type="button" id="markerClear">清空</button></div>
+  <div class="marker-stats"><span>标记 <b id="markerCount">0</b></span><span>间隔 <b id="markerGap">—</b></span><span>BPM <b>112.5</b></span></div>
+  <ol class="marker-list" id="markerList"></ol>
+  <p class="marker-empty" id="markerEmpty">还没有标记。播放音乐后开始打拍子。</p>
+  <div class="marker-row"><button type="button" class="primary" id="markerDownload">下载 JSON</button><button type="button" id="markerImport">导入 JSON</button><button type="button" id="markerClose">关闭</button></div>
+  <input type="file" id="markerFile" accept=".json,application/json" hidden>
+</section>
+<button id="leave" hidden>退出纯画面</button>
+<script type="application/json" id="example">
+{
+  "person": "周星驰",
+  "scope": "职业轨迹",
+  "intro": {"title":"票房高点之后，他怎么再翻身？","detail":"从儿童节目主持人，到港片票房纪录"},
+  "years": [1981, 2028],
+  "score": [0, 100],
+  "initialScore": 20,
+  "duration": 148,
+  "candleSeconds": 1.75,
+  "effects": {"volume":0.82,"particles":24,"shake":8,"slowRate":0.65,"slowRamp":0.8},
+  "camera": [
+    {"at":0,"x":[1981,1991],"y":[8,57]},
+    {"at":13,"x":[1983,1993],"y":[15,66]},
+    {"at":23,"x":[1985,1996],"y":[31,98]},
+    {"at":36,"x":[1988,1998],"y":[52,103]},
+    {"at":43,"x":[1990,1998],"y":[50,102]},
+    {"at":48,"x":[1990,2003],"y":[44,103]},
+    {"at":62,"x":[1995,2007],"y":[49,103]},
+    {"at":76,"x":[1998,2010],"y":[68,104]},
+    {"at":88,"x":[2001,2013],"y":[64,104]},
+    {"at":101,"x":[2007,2020],"y":[65,105]},
+    {"at":112,"x":[2011,2021],"y":[71,106]},
+    {"at":123,"x":[2014,2023],"y":[58,105]},
+    {"at":131,"x":[2015,2028],"y":[53,103]},
+    {"at":143,"x":[1981,2028],"y":[0,100]}
+  ],
+  "events": [
+    {"at":4,"year":1983,"close":28,"title":"主持《430穿梭机》","detail":"在无线电视主持儿童节目","caption":"在电影观众认识他之前，他先在电视里给孩子们主持节目。"},
+    {"at":10,"year":1988,"close":52,"title":"《霹雳先锋》","detail":"获金马奖最佳男配角","caption":"这一年他进入电影圈，也拿到了第一座金马奖。"},
+    {"at":20,"year":1990,"close":79,"title":"《赌圣》","detail":"香港票房超过 4000 万港元","caption":"从电视转入电影，《赌圣》刷新当时的香港票房纪录。"},
+    {"at":30,"year":1992,"close":89,"title":"《审死官》","detail":"《家有喜事》《审死官》接连破纪录","caption":"两部电影接连把香港票房纪录推高。"},
+    {"at":41,"year":1995,"close":61,"title":"《大话西游》","detail":"上部香港票房约 2500 万港元","caption":"《月光宝盒》的香港票房没追上《赌圣》。"},
+    {"at":52,"year":1999,"close":76,"title":"《喜剧之王》","detail":"与李力持联合执导，并担任主演","caption":"他既在镜头前演一个跑龙套的演员，也在镜头后参与执导。"},
+    {"at":63,"year":2001,"close":93,"title":"《少林足球》","detail":"刷新香港票房纪录","caption":"次年，他凭这部电影拿下香港金像奖最佳导演和最佳男主角。"},
+    {"at":74,"year":2004,"close":97,"title":"《功夫》","detail":"香港票房逾 6100 万港元","caption":"《功夫》打破他自己用《少林足球》创下的纪录。"},
+    {"at":85,"year":2008,"close":80,"title":"《长江七号》","detail":"香港票房约 5144 万港元","caption":"它是当年香港最卖座的港产片，票房低于《功夫》。"},
+    {"at":97,"year":2013,"close":91,"title":"《西游·降魔篇》","detail":"中国内地年度票房冠军","caption":"《长江七号》之后，他把重心转到幕后，再次拍起西游故事。"},
+    {"at":109,"year":2016,"close":99,"title":"《美人鱼》","detail":"内地春节档票房约 15.04 亿元","caption":"这部电影刷新当时内地春节档单片纪录。"},
+    {"at":121,"year":2019,"close":70,"title":"《新喜剧之王》","detail":"内地春节档票房约 5.36 亿元","caption":"同样比较春节档，《新喜剧之王》约为《美人鱼》的三分之一。"},
+    {"at":134,"year":2026,"title":"《大话西游》重回大银幕","detail":"香港电影资料馆放映两部 4K 修复版","caption":"从第一次上映到修复版放映，已经过去了三十一年。"}
+  ]
+}
+</script>
+<script src="音效/sounds.js"></script>
+<script src="音效/开智小曲.js"></script>
+<script src="音效/钟声.js"></script>
+<script src="音效/用户鼓点.js"></script>
+<script src="playback.js"></script>
+<script src="portrait.js"></script>
+<script src="score.js"></script>
+<script src="music.js"></script>
+<script src="opening.js"></script>
+<script src="tape.js"></script>
+
+<script>
+"use strict";
+const el = id => document.getElementById(id);
+const canvas = el('chart');
+const ctx = canvas.getContext('2d');
+const gold = '#f1cf88', ink = '#f5eddb', muted = '#a5b5a4';
+const up = '#ff8273', down = '#83e0b2', neutral = '#a5b5a4';
+const mono = 'ui-monospace, Menlo, monospace';
+const sans = '"PingFang SC", "Microsoft YaHei", sans-serif';
+const serif = '"Songti SC", "Noto Serif CJK SC", serif';
+const plot = {left:39, right:465, top:238, bottom:596};
+const clamp = (n, low, high) => Math.max(low, Math.min(high, n));
+const mix = (a, b, f) => a + (b-a)*f;
+const ease = n => n*n*(3-2*n);
+const number = n => Number.isInteger(n) ? String(n) : n.toFixed(1);
+const example = JSON.stringify(window.lifeKDefault??JSON.parse(el('example').textContent),null,2);
+const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+const state = { time:0, playing:false, mode:'candles', overview:false, speed:1, frame:0, last:0, clean:false };
+let config, nodes, buttons, effects, previewAudio, currentIndex = -2;
+let soundEnabled=true;
+let project,stopBeatAudio,beatClock,audioVersion=0;
+
+function validate(data) {
+  const assert = (check, message) => { if (!check) throw new Error(message); };
+  const range = pair => Array.isArray(pair) && pair.length===2 && pair.every(Number.isFinite) && pair[0]<pair[1];
+  const fits = (n, pair) => Number.isFinite(n) && n>=pair[0] && n<=pair[1];
+  assert(data && typeof data==='object' && typeof data.person==='string' && data.person.trim(), '请填写人物名称 person。');
+  assert(data.scope === undefined || typeof data.scope === 'string', 'scope 须为文字。');
+  assert(data.intro===undefined || (data.intro && typeof data.intro.title==='string' && (data.intro.detail===undefined || typeof data.intro.detail==='string')), 'intro 需要文字标题 title。');
+  assert(range(data.years) && range(data.score), 'years 和 score 都需要两个递增的数值。');
+  assert(fits(data.initialScore, data.score), 'initialScore 须在评分范围内。');
+  assert(data.openingPrice===undefined || Number.isFinite(data.openingPrice), 'openingPrice 须为数值。');
+  assert(Number.isFinite(data.duration) && data.duration>0 && data.duration<=3600, 'duration 须大于 0 秒且不超过 3600 秒。');
+  assert(data.candleSeconds===undefined || (Number.isFinite(data.candleSeconds) && data.candleSeconds>=0), 'candleSeconds 须为非负数。');
+  assert(data.effects===undefined || (data.effects && typeof data.effects==='object' && !Array.isArray(data.effects)), 'effects 须为对象。');
+  for (const [key, min, max] of [['volume',0,1],['particles',0,60],['shake',0,18],['slowRate',.25,1],['slowRamp',0,2]]) {
+    assert(data.effects?.[key]===undefined || fits(data.effects[key],[min,max]), `effects.${key} 须介于 ${min} 与 ${max}。`);
+  }
+  assert(Array.isArray(data.events) && data.events.length>0, '至少需要一个事件。');
+  let previousTime = -1, previousYear = -Infinity, previousScore = data.initialScore;
+  const prepared = data.events.map((event, index) => {
+    const name = `第 ${index+1} 个事件`;
+    assert(event && typeof event==='object', `${name}须为对象。`);
+    assert(fits(event.at, [0, data.duration]) && event.at>previousTime && event.at<data.duration, `${name}的 at 须递增且早于片尾。`);
+    assert(Number.isInteger(event.year) && fits(event.year, data.years) && event.year>=previousYear, `${name}的 year 须按年份排列。`);
+    assert(typeof event.title==='string' && event.title.trim() && ['detail','caption'].every(key=>event[key]===undefined || typeof event[key]==='string'), `${name}需要 title，detail 和 caption 须为文字。`);
+    for (const optional of ['open','low','high']) {
+      assert(event[optional]===undefined || Number.isFinite(event[optional]), `${name}的 ${optional} 须为数值。`);
+    }
+    previousTime = event.at;
+    previousYear = event.year;
+    if (event.close===undefined) return {...event, index, marker:true};
+    const open = event.open ?? previousScore;
+    const close = event.close;
+    const low = event.low ?? Math.max(data.score[0], Math.min(open, close)-4);
+    const high = event.high ?? Math.min(data.score[1], Math.max(open, close)+4);
+    assert(fits(open,data.score) && fits(close,data.score) && fits(low,data.score) && fits(high,data.score) && low<=Math.min(open,close) && high>=Math.max(open,close), `${name}的 OHLC 超出范围或高低值顺序有误。`);
+    previousScore = close;
+    return {...event, index, open, close, low, high, delta:close-open};
+  });
+  assert(data.camera===undefined || Array.isArray(data.camera), 'camera 须为数组。');
+  let last = -1;
+  for (const camera of data.camera ?? []) {
+    assert(camera && fits(camera.at,[0,data.duration]) && camera.at>last && range(camera.x) && range(camera.y), '镜头关键帧的 at 须递增，x 和 y 各需两个递增的数值。');
+    last = camera.at;
+  }
+  return KPlayback.withIntensity(prepared);
+}
+
+function cameraAt(time) {
+  const frames = config.camera ?? [];
+  if (state.overview || !frames.length) return {x:config.years,y:config.score};
+  const next = frames.findIndex(frame => frame.at>time);
+  if (next===0) return frames[0];
+  if (next===-1) return frames.at(-1);
+  const first = frames[next-1], second = frames[next];
+  const progress = ease((time-first.at)/(second.at-first.at));
+  return {x:first.x.map((value,i)=>mix(value,second.x[i],progress)),y:first.y.map((value,i)=>mix(value,second.y[i],progress))};
+}
+
+function drawText(value, x, y, size, color, options={}) {
+  const {align='left',family=sans,weight=500,max=Infinity} = options;
+  ctx.font = `${weight} ${size}px ${family}`;
+  if (ctx.measureText(value).width>max) {
+    size *= max/ctx.measureText(value).width;
+    ctx.font = `${weight} ${size}px ${family}`;
+  }
+  ctx.fillStyle=color;
+  ctx.textAlign=align;
+  ctx.textBaseline='middle';
+  ctx.fillText(value,x,y);
+}
+
+function stroke(x1,y1,x2,y2,color,width=1) {
+  ctx.beginPath();ctx.moveTo(x1,y1);ctx.lineTo(x2,y2);ctx.strokeStyle=color;ctx.lineWidth=width;ctx.stroke();
+}
+
+function tickValues([min,max], target, integer=false) {
+  const raw = (max-min)/target;
+  const magnitude = 10 ** Math.floor(Math.log10(raw));
+  const factor = [1,2,2.5,5,10].find(value=>value*magnitude>=raw) ?? 10;
+  const step = integer ? Math.max(1,Math.ceil(factor*magnitude)) : factor*magnitude;
+  const values=[];
+  const first=Math.ceil(min/step);
+  for (let offset=0; offset<20 && (first+offset)*step<=max; offset++) values.push((first+offset)*step);
+  return values;
+}
+
+function drawAxes(camera, x, y) {
+  ctx.fillStyle='#111c16';ctx.fillRect(plot.left,plot.top,plot.right-plot.left,plot.bottom-plot.top);
+  for (const value of tickValues(camera.y,5)) {
+    const at=y(value);
+    stroke(plot.left,at,plot.right,at,'#314034');
+    drawText(number(value),plot.right+9,at,11,muted,{family:mono,max:44});
+  }
+  for (const year of tickValues(camera.x,5,true)) {
+    const at=x(year);
+    stroke(at,plot.top,at,plot.bottom,'#28392e');
+    drawText(number(year),at,plot.bottom+19,11,muted,{align:'center',family:mono,max:40});
+  }
+  ctx.strokeStyle='#3c4b3b';ctx.lineWidth=1;ctx.strokeRect(plot.left,plot.top,plot.right-plot.left,plot.bottom-plot.top);
+}
+
+function yearAt(time, current, next) {
+  const first = current ?? {at:0,year:config.years[0]};
+  if (!next) return first.year;
+  return mix(first.year,next.year,clamp((time-first.at)/(next.at-first.at),0,1));
+}
+
+function chartValues(node, time) {
+  const elapsed = Math.max(0,time-node.at);
+  const next = nodes[node.index+1];
+  const lead = node.intensity>.75 ? .18 : 0;
+  const length = Math.min(config.candleSeconds ?? 1, next ? next.at-node.at : config.duration-node.at);
+  const progress = length <= lead ? 1 : clamp((elapsed-lead)/(length-lead),0,1);
+  const grow = 1-(1-progress)**3;
+  const remaining = clamp(1-elapsed/1.5,0,1);
+  const shake = reduced.matches || node.intensity<.4 ? 0 : Math.sin(elapsed*39)*effects.shake*node.intensity*remaining**2;
+  const settle = value => mix(node.open,value,grow);
+  return {close:settle(node.close),high:settle(node.high),low:settle(node.low),shake,
+    rebound:!reduced.matches && node.intensity>=.4 ? Math.sin(progress*Math.PI*4)*4*node.intensity*(1-progress)**2 : 0};
+}
+
+function drawSeries(time, x, y, camera, current, year) {
+  ctx.save();ctx.beginPath();ctx.rect(plot.left,plot.top,plot.right-plot.left,plot.bottom-plot.top);ctx.clip();
+  const shown=nodes.filter(node=>node.at<=time && !node.marker);
+  const cursor=x(year);
+  ctx.setLineDash([4,5]);stroke(cursor,plot.top,cursor,plot.bottom,'#dece8d8c');ctx.setLineDash([]);
+  let displayed=config.initialScore, currentPoint=null;
+  if(state.mode==='line' && shown.length) {
+    ctx.beginPath();ctx.moveTo(x(config.years[0]),y(config.initialScore));
+    for(const node of shown) {
+      const value=chartValues(node,time);
+      ctx.lineTo(x(node.year)+value.shake,y(value.close));
+    }
+    ctx.strokeStyle=gold;ctx.lineWidth=2.5;ctx.stroke();
+  }
+  for (const node of shown) {
+    const value=chartValues(node,time);
+    displayed=value.close;
+    const px=x(node.year)+value.shake, py=y(value.close)+value.rebound*Math.sign(node.delta)*-1;
+    const color=node.delta>0 ? up : node.delta<0 ? down : neutral;
+    const width=clamp(130/(camera.x[1]-camera.x[0])+7,8,20);
+    const active=node===current;
+    if(state.mode==='candles') {
+      stroke(px,y(value.high),px,y(value.low),color,1.5);
+      ctx.save();
+      ctx.shadowColor=color;
+      ctx.shadowBlur=active ? 5+node.intensity*26 : 5;
+      ctx.fillStyle=color;
+      const top=Math.min(y(node.open),py), height=Math.max(2,Math.abs(y(node.open)-py));
+      ctx.fillRect(px-width/2,top,width,height);
+      ctx.shadowBlur=0;
+      ctx.strokeStyle='#ffeed773';
+      ctx.strokeRect(px-width/2+.5,top+.5,width-1,height-1);
+      ctx.restore();
+    } else {
+      ctx.fillStyle=color;ctx.beginPath();ctx.arc(px,py,active?4:2.3,0,Math.PI*2);ctx.fill();
+    }
+    if(active) currentPoint={px,py,color};
+  }
+  if (currentPoint) {
+    const {px,py,color}=currentPoint;
+    ctx.strokeStyle=color;ctx.lineWidth=1.5;ctx.beginPath();ctx.arc(px,py,8,0,Math.PI*2);ctx.stroke();
+    ctx.setLineDash([3,5]);stroke(px,py,plot.right,py,color+'88');ctx.setLineDash([]);
+    if(!reduced.matches) KPlayback.particles(ctx,current,state.time-KPlayback.cueTime(current),
+      px,py,color,effects.particles);
+  }
+  ctx.restore();
+  if(cursor>=plot.left && cursor<=plot.right) {
+    const tag=clamp(cursor,plot.left+22,plot.right-22);
+    ctx.fillStyle=gold;ctx.fillRect(tag-22,plot.bottom-3,44,17);
+    drawText(String(Math.floor(year+1e-6)),tag,plot.bottom+5,10,'#19180f',{align:'center',family:mono,max:40});
+  }
+  return displayed;
+}
+
+function drawHistory(index,time) {
+  const current=nodes[index];
+  const age=time-current.at;
+  const reveal=reduced.matches ? 1 : ease(clamp(age/.36,0,1));
+  const detailIn=reduced.matches ? 1 : ease(clamp((age-.55)/.55,0,1));
+  const textIn=reduced.matches ? 1 : ease(clamp((age-1.3)/.65,0,1));
+  ctx.save();
+  ctx.beginPath();ctx.rect(32,657,476,239);ctx.clip();
+  for(let offset=2;offset>=0;offset--) {
+    const row=nodes[index-offset];
+    if(!row) continue;
+    const y=offset===0 ? 676+(1-reveal)*11 : mix(offset===1 ? 721 : 811,offset===1 ? 811 : 853,reveal);
+    const color=row.marker ? gold : row.delta>0 ? up : row.delta<0 ? down : neutral;
+    if(offset===0) {
+      ctx.globalAlpha=.6+.4*reveal;
+      ctx.fillStyle='#17231b';ctx.fillRect(35,y-10,469,126);
+      ctx.fillStyle=color;ctx.fillRect(35,y-10,3,126);
+      drawText(String(row.year),52,y+10,18,color,{family:mono});
+      drawText(row.title,50,y+46,31,ink,{family:serif,weight:800,max:438});
+      ctx.globalAlpha=detailIn;
+      drawText(row.detail||'',52,y+76,18,ink,{max:439});
+      ctx.globalAlpha=textIn;
+      drawText(row.caption||'',52,y+101,16,muted,{max:439});
+    } else {
+      ctx.globalAlpha=mix(offset===1?.95:.48,offset===1?.55:.33,reveal);
+      stroke(36,y-18,503,y-18,'#536252');
+      drawText(String(row.year),42,y,14,color,{family:mono});
+      drawText(row.title,108,y,17,ink,{max:326});
+    }
+  }
+  ctx.restore();
+}
+
+function draw(time) {
+  if(config.profile==='beat') return Tape.frame(ctx,config,nodes,time,state.mode,state.overview,reduced.matches);
+  ctx.setTransform(2,0,0,2,0,0);
+  ctx.fillStyle='#101713';ctx.fillRect(0,0,540,960);
+  const index=nodes.findLastIndex(node=>node.at<=time);
+  const current=nodes[index], next=nodes[index+1];
+  if(config.intro && time<Math.min(4,nodes[0].at)) {
+    const reveal=reduced.matches ? 1 : ease(clamp((time-.32)/.8,0,1));
+    ctx.fillStyle='#090d0a';ctx.fillRect(0,0,540,960);
+    stroke(56,409,484,409,'#55482c');
+    drawText('今日开盘',270,451,68,gold,{align:'center',family:serif,weight:800,max:414});
+    ctx.globalAlpha=reveal;
+    drawPortrait(ctx,270,329,0,1,0,true);
+    drawText(config.person,270,525,42,ink,{align:'center',family:serif,weight:800,max:414});
+    drawText(config.intro.title,270,579,21,ink,{align:'center',max:409});
+    drawText(`开盘价 ${number(config.initialScore)}`,270,638,22,gold,{align:'center',family:mono,max:390});
+    ctx.globalAlpha=1;
+    stroke(36,902,504,902,'#3c4b3b',2);
+    stroke(36,902,mix(36,504,time/config.duration),902,gold,2);
+    canvas.dataset.year='';
+    return index;
+  }
+  const motionTime=KPlayback.motionTime(time,nodes,effects);
+  const camera=cameraAt(motionTime);
+  const x=year=>mix(plot.left,plot.right,(year-camera.x[0])/(camera.x[1]-camera.x[0]));
+  const y=score=>mix(plot.bottom,plot.top,(score-camera.y[0])/(camera.y[1]-camera.y[0]));
+  const age=current ? time-current.at : 0;
+  const priceNode=nodes.slice(0,index+1).findLast(node=>!node.marker);
+  const vibration=!reduced.matches && current?.intensity>=.9
+    ? effects.shake*(clamp(1-age/.36,0,1))**2 : 0;
+  ctx.save();
+  ctx.translate(Math.sin(age*89)*vibration,Math.sin(age*113)*vibration*.48);
+  stroke(35,49,505,49,gold);
+  drawText('人生 K 线',35,72,20,gold,{weight:650});
+  drawText(config.scope||'',505,73,13,muted,{align:'right',max:174});
+  drawPortrait(ctx,80,134,Math.sign(priceNode?.delta??0),current===priceNode ? age : 1,priceNode?.intensity??0,reduced.matches);
+  drawText(config.person,135,137,54,ink,{family:serif,weight:800,max:239});
+  drawText('↑ 涨',432,219,13,up,{align:'right'});
+  drawText('↓ 跌',477,219,13,down,{align:'right'});
+  drawAxes(camera,x,y);
+  const displayed=drawSeries(motionTime,x,y,camera,current,yearAt(motionTime,current,next));
+  drawText(String(Math.round(displayed)),503,137,46,gold,{family:mono,align:'right',max:99});
+  if(priceNode && current===priceNode) {
+    const delta=priceNode.delta;
+    drawText(`${delta>0?'↑ +':delta<0?'↓ −':''}${number(Math.abs(delta))}`,502,171,17,delta>0?up:delta<0?down:neutral,{align:'right',family:mono,max:114});
+  }
+  drawText('年份',39,633,12,muted);
+  const full=camera.x.every((value,i)=>Math.abs(value-config.years[i])<.001) && camera.y.every((value,i)=>Math.abs(value-config.score[i])<.001);
+  const mode=full ? '全景' : '跟随';
+  drawText(mode,465,633,12,muted,{align:'right'});
+  stroke(36,651,504,651,'#3c4b3b');
+  ctx.restore();
+  if(current) drawHistory(index,time);
+  stroke(36,902,504,902,'#3c4b3b',2);
+  stroke(36,902,mix(36,504,time/config.duration),902,gold,2);
+  canvas.dataset.year=String(current?.year ?? '');
+  canvas.dataset.camera=JSON.stringify([camera.x,camera.y]);
+  canvas.dataset.mode=state.mode;
+  return index;
+}
+
+function selectTime(seconds) {
+  state.time=clamp(seconds,0,config.duration);
+  const idx=draw(state.time);
+  if(idx!==currentIndex) {
+    buttons[currentIndex]?.removeAttribute('aria-current');
+    buttons[idx]?.setAttribute('aria-current','true');
+    currentIndex=idx;
+  }
+  el('seek').value=state.time;
+  el('clock').value=`${state.time.toFixed(1)} / ${number(config.duration)} 秒`;
+}
+
+function loop(now) {
+  if(!state.playing) return;
+  if(state.last) {
+    const previous=state.time;
+    let clockTime=state.time+(now-state.last)*state.speed/1000;
+    if(beatClock){
+      const {context,start,offset,speed}=beatClock;
+      const output=context.getOutputTimestamp?.();
+      const audible=output?.performanceTime>0
+        ? Math.min(context.currentTime,output.contextTime+(now-output.performanceTime)/1000)
+        : context.currentTime;
+      clockTime=offset+Math.max(0,audible-start)*speed;
+    }
+    selectTime(clockTime);
+    if(config.profile!=='beat' && soundEnabled && previewAudio) for(const node of nodes) {
+      const cue=KPlayback.cueTime(node);
+      if(node.delta && cue>previous && cue<=state.time) KPlayback.playCue(previewAudio,node,effects.volume);
+    }
+  }
+  state.last=now;
+  if(state.time>=config.duration) setPlaying(false);
+  else state.frame=requestAnimationFrame(loop);
+}
+
+function setPlaying(value) {
+  if(state.playing===value) return;
+  if(value && state.time>=config.duration) selectTime(0);
+  state.playing=value;
+  state.last=0;
+  el('play').textContent=value?'暂停':'播放';
+  if(value) state.frame=requestAnimationFrame(loop);
+  else {cancelAnimationFrame(state.frame);audioVersion++;stopBeatAudio?.();stopBeatAudio=null;beatClock=null;KPlayback.stopCues();}
+}
+
+function playFromGesture(value) {
+  setPlaying(value);
+  if(value && soundEnabled) {
+    const version=++audioVersion;
+    KPlayback.unlock().then(async audio=>{
+      const loop=await BeatMusic.prepare(audio.context);
+      if(version!==audioVersion || !state.playing || !soundEnabled)return;
+      previewAudio=audio;
+      stopBeatAudio?.();
+      beatClock={context:audio.context,start:audio.context.currentTime,offset:state.time,speed:state.speed};
+      stopBeatAudio=BeatMusic.schedule(audio.context,loop,audio.buffers,config,nodes,audio.context.destination,beatClock.start,state.time,state.speed,config.profile==='beat');
+    }).catch(()=>{
+      el('sound').title='浏览器未能播放配乐或音效';
+    });
+  }
+}
+
+function load(data) {
+  const compiled=BeatScore.compile(data);
+  const prepared=validate(compiled);
+  setPlaying(false);
+  project=data;config=compiled;nodes=prepared;effects={...KPlayback.defaults,...data.effects};currentIndex=-2;
+  el('seek').max=config.duration;
+  el('person').textContent=config.person;
+  el('personLabel').textContent=config.person;
+  el('count').textContent=`${nodes.length} 个节点`;
+  el('events').replaceChildren();
+  buttons=nodes.map(node=>{
+    const row=document.createElement('li'), button=document.createElement('button');
+    const year=document.createElement('time'), title=document.createElement('span'), change=document.createElement('small');
+    button.className='event';year.textContent=node.year;title.textContent=node.title;
+    change.textContent=node.marker?'回看':`${node.delta>0?'+':''}${number(node.delta)}`;
+    change.className=node.marker || !node.delta?'neutral':node.delta>0?'up':'down';
+    button.append(year,title,change);row.append(button);el('events').append(row);
+    button.addEventListener('click',()=>{setPlaying(false);selectTime(node.at+Math.min(.65,((nodes[node.index+1]?.at ?? config.duration)-node.at)/2));});
+    return button;
+  });
+  selectTime(config.intro ? 0 : Math.min(nodes[0].at+.1,config.duration));
+  if(config.profile==='beat') {
+    selectTime(0);
+    Tape.portraits(config.avatars).then(()=>selectTime(state.time)).catch(()=>{el('message').textContent='头像读取失败，请检查人物配置中的图片。';});
+  }
+}
+
+function openPanel(editor) {
+  el('eventsPanel').hidden=editor;el('configPanel').hidden=!editor;
+  el('eventsTab').setAttribute('aria-pressed',String(!editor));
+  el('configTab').setAttribute('aria-pressed',String(editor));
+}
+
+function applyConfig(raw, csv=false) {
+  try {
+    const data=csv ? {...BeatScore.convertArchive(project),events:KPlayback.parseCSV(raw)} : JSON.parse(raw);
+    load(data);
+    el('config').value=JSON.stringify(data,null,2);
+    el('message').textContent=`已应用 ${nodes.length} 个节点`;
+  } catch(error) {
+    el('message').textContent=error instanceof SyntaxError ? 'JSON 格式错误，请检查标点与括号。' : error.message;
+  }
+}
+
+function setClean(value) {
+  state.clean=value;
+  document.body.classList.toggle('clean',value);
+  el('leave').hidden=!value;
+  if(!value) el('clean').focus();
+}
+
+el('play').onclick=()=>playFromGesture(!state.playing);
+el('restart').onclick=()=>{setPlaying(false);selectTime(0);playFromGesture(true);};
+el('seek').oninput=event=>{setPlaying(false);selectTime(+event.target.value);};
+el('speed').onchange=event=>{state.speed=+event.target.value;if(state.playing)playFromGesture(true);};
+for(const mode of ['candles','line']) el(mode).onclick=()=>{
+  state.mode=mode;
+  for(const key of ['candles','line']) el(key).setAttribute('aria-pressed',String(mode===key));
+  selectTime(state.time);
+};
+el('overview').onclick=()=>{
+  state.overview=!state.overview;
+  el('overview').setAttribute('aria-pressed',String(state.overview));
+  selectTime(state.time);
+};
+el('clean').onclick=()=>{setPlaying(false);setClean(true);selectTime(0);playFromGesture(true);};
+el('leave').onclick=()=>setClean(false);
+el('sound').onclick=()=>{
+  soundEnabled=!soundEnabled;
+  el('sound').setAttribute('aria-pressed',String(soundEnabled));
+  audioVersion++;stopBeatAudio?.();stopBeatAudio=null;beatClock=null;
+  if(!soundEnabled) KPlayback.stopCues();
+  else if(state.playing)playFromGesture(true);
+};
+document.addEventListener('keydown',event=>{
+  if(event.key==='Escape'){ if(state.clean) setClean(false); else if(marker.open) setMarker(false); }
+  if(event.code==='Space'){
+    if(marker.open){ event.preventDefault(); if(marker.playing) markerTap(); return; }
+    if(event.target===document.body || state.clean){ event.preventDefault();playFromGesture(!state.playing); }
+  }
+});
+el('eventsTab').onclick=()=>openPanel(false);
+el('configTab').onclick=()=>openPanel(true);
+el('apply').onclick=()=>applyConfig(el('config').value);
+el('reset').onclick=()=>applyConfig(example);
+for(const [button,input,csv] of [['import','file',false],['importCsv','csvFile',true]]) {
+  if(!csv){el(input).multiple=true;el(input).accept='.json,.png,.jpg,.jpeg,.webp';}
+  el(button).onclick=()=>el(input).click();
+  el(input).onchange=async event=>{
+    const files=Array.from(event.target.files);
+    const file=csv?files[0]:files.find(item=>item.name.toLowerCase().endsWith('.json'));
+    if(file) {
+      try{
+        const raw=await file.text();
+        if(csv)applyConfig(raw,true);
+        else {
+          const data=JSON.parse(raw);
+          for(const [key,path] of Object.entries(data.avatars??{})){
+            if(path.startsWith('data:image/'))continue;
+            const picture=files.find(item=>item.name===path.split('/').at(-1));
+            if(!picture) throw Error('请同时选择人物图片：'+path);
+            data.avatars[key]=await new Promise((resolve,reject)=>{
+              const reader=new FileReader();reader.onload=()=>resolve(reader.result);reader.onerror=reject;reader.readAsDataURL(picture);
+            });
+          }
+          applyConfig(JSON.stringify(data));
+        }
+      }catch(error){el('message').textContent=error.message||'无法读取文件。';}
+    }
+    event.target.value='';
+  };
+}
+el('export').onclick=()=>{
+  const url=URL.createObjectURL(new Blob([JSON.stringify(project,null,2)+'\n'],{type:'application/json'}));
+  const link=document.createElement('a');link.href=url;link.download='人生K线-配置.json';link.click();
+  setTimeout(()=>URL.revokeObjectURL(url),1000);
+};
+
+const marker={open:false,playing:false,ctx:null,start:0,src:null,gain:null,taps:[],raf:0};
+function markerNow(){
+  if(!marker.ctx) return 0;
+  const out=marker.ctx.getOutputTimestamp?.();
+  const audible=out?.performanceTime>0?Math.min(marker.ctx.currentTime,out.contextTime+(performance.now()-out.performanceTime)/1000):marker.ctx.currentTime;
+  return Math.max(0,audible-marker.start);
+}
+function renderTaps(){
+  el('markerCount').textContent=marker.taps.length;
+  const last=marker.taps.at(-1), prev=marker.taps.at(-2);
+  el('markerGap').textContent=last!==undefined&&prev!==undefined?(last-prev).toFixed(2)+'s':'—';
+  const list=el('markerList');list.replaceChildren();
+  marker.taps.forEach((t,i)=>{
+    const li=document.createElement('li');
+    const mi=document.createElement('span');mi.className='mi';mi.textContent='#'+(i+1);
+    const mt=document.createElement('span');mt.className='mt';mt.textContent=t.toFixed(3)+'s';
+    const md=document.createElement('span');md.className='md';md.textContent=i?('+'+(t-marker.taps[i-1]).toFixed(2)):'起点';
+    li.append(mi,mt,md);list.append(li);
+  });
+  el('markerEmpty').hidden=marker.taps.length>0;
+  list.scrollTop=list.scrollHeight;
+}
+function markerTick(){
+  if(!marker.playing)return;
+  el('markerClock').textContent=markerNow().toFixed(2)+' 秒';
+  marker.raf=requestAnimationFrame(markerTick);
+}
+async function markerPlay(){
+  if(marker.playing){markerStop();return;}
+  setPlaying(false);
+  try{
+    const audio=await KPlayback.unlock();
+    const loop=await BeatMusic.prepare(audio.context);
+    const ctx=audio.context, beat=60/112.5;
+    const src=ctx.createBufferSource();src.buffer=loop;src.loop=true;
+    src.playbackRate.value=loop.duration/(128*beat);
+    const gain=ctx.createGain();gain.gain.value=.64;
+    src.loopStart=32*loop.duration/128;src.loopEnd=loop.duration;
+    src.connect(gain).connect(ctx.destination);
+    const start=ctx.currentTime+.06;
+    src.start(start,src.loopStart);
+    Object.assign(marker,{ctx,start,src,gain,playing:true});
+    el('markerPlay').textContent='停止';
+    el('markerTap').disabled=false;
+    el('markerEmpty').hidden=marker.taps.length>0;
+    markerTick();
+  }catch(error){
+    el('markerEmpty').hidden=false;
+    el('markerEmpty').textContent='浏览器未能播放音乐：请再点一次「播放音乐」（需用户手势解锁音频）。';
+  }
+}
+function markerStop(){
+  if(!marker.playing)return;
+  try{marker.src.stop();}catch{}
+  marker.src.disconnect();marker.gain.disconnect();
+  marker.playing=false;marker.src=null;marker.gain=null;
+  cancelAnimationFrame(marker.raf);
+  el('markerPlay').textContent='播放音乐';
+  el('markerTap').disabled=true;
+}
+function markerTap(){
+  if(!marker.playing)return;
+  const t=markerNow();
+  if(marker.taps.length&&t<=marker.taps.at(-1))return;
+  marker.taps.push(Math.round(t*1000)/1000);
+  renderTaps();
+}
+function setMarker(open){
+  marker.open=open;
+  el('markerPanel').hidden=!open;
+  el('markerTool').setAttribute('aria-pressed',String(open));
+  if(!open)markerStop();
+  else renderTaps();
+}
+el('markerTool').onclick=()=>setMarker(!marker.open);
+el('markerClose').onclick=()=>setMarker(false);
+el('markerPlay').onclick=()=>markerPlay();
+el('markerTap').onclick=()=>markerTap();
+el('markerUndo').onclick=()=>{marker.taps.pop();renderTaps();};
+el('markerClear').onclick=()=>{marker.taps=[];renderTaps();};
+el('markerDownload').onclick=()=>{
+  const payload={tool:'标记音乐工具',music:'We Never · 若如初见（开智小曲）',bpm:112.5,
+    base:'loop-body 秒（录音第 32 拍起，即 user 节奏 animation 0）',
+    taps:marker.taps,count:marker.taps.length,recordedAt:new Date().toISOString()};
+  const url=URL.createObjectURL(new Blob([JSON.stringify(payload,null,2)+'\n'],{type:'application/json'}));
+  const link=document.createElement('a');link.href=url;link.download='音乐鼓点-用户标记.json';link.click();
+  setTimeout(()=>URL.revokeObjectURL(url),1000);
+};
+el('markerImport').onclick=()=>el('markerFile').click();
+el('markerFile').onchange=async event=>{
+  const file=event.target.files[0];
+  if(file){try{const data=JSON.parse(await file.text());
+    const taps=Array.isArray(data.taps)?data.taps:Array.isArray(data)?data:null;
+    if(!taps||taps.some(v=>!Number.isFinite(v)))throw Error('JSON 需含 taps 秒数数组。');
+    marker.taps=taps.map(v=>Math.round(v*1000)/1000).sort((a,b)=>a-b);renderTaps();
+  }catch(err){el('markerEmpty').hidden=false;el('markerEmpty').textContent=err.message;}}
+  event.target.value='';
+};
+
+const PEOPLE_INDEX='人物/人物清单.json';
+let peopleList=[], peopleLoading=null, menuActive=0, currentPersonKey='人物/周星驰/人物.json';
+const personSwitcher=el('personSwitcher'),personButton=el('personButton'),personMenu=el('personMenu'),
+  personSearch=el('personSearch'),personListEl=el('personList'),personEmpty=el('personEmpty');
+const normText=value=>String(value||'').toLowerCase().replace(/\s+/g,'');
+function personMatches(person,query){
+  if(!query) return true;
+  const q=normText(query);
+  return [person.name,person.subtitle,...(person.aliases||[])].some(value=>normText(value).includes(q));
+}
+function ensurePeople(){
+  if(peopleList.length) return Promise.resolve(peopleList);
+  if(!peopleLoading) peopleLoading=fetch(PEOPLE_INDEX).then(response=>{
+    if(!response.ok) throw Error('HTTP '+response.status);
+    return response.json();
+  }).then(data=>{peopleList=Array.isArray(data.people)?data.people:[];return peopleList;})
+    .catch(()=>{peopleList=[];return peopleList;});
+  return peopleLoading;
+}
+function formatDay(date){
+  const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(date||'');
+  return m?`${+m[2]}月${+m[3]}日`:'更早';
+}
+function filteredPeople(query=''){
+  return peopleList.filter(person=>personMatches(person,query))
+    .sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')));
+}
+function renderPeople(query=''){
+  const items=filteredPeople(query);
+  const counts=new Map();
+  for(const person of items) counts.set(person.date,(counts.get(person.date)||0)+1);
+  personListEl.replaceChildren();
+  let lastDate=null;
+  items.forEach((person,index)=>{
+    if(person.date!==lastDate){
+      lastDate=person.date;
+      const head=document.createElement('li');
+      head.className='person-group';head.setAttribute('role','presentation');
+      const label=document.createElement('span');label.textContent=formatDay(person.date);
+      const count=document.createElement('span');count.className='pg-count';count.textContent=(counts.get(person.date)||0)+' 人';
+      head.append(label,count);personListEl.append(head);
+    }
+    const li=document.createElement('li');
+    const option=document.createElement('button');
+    option.type='button';option.className='person-option';option.id='person-option-'+index;
+    option.setAttribute('role','option');
+    option.setAttribute('aria-selected',String(person.config===currentPersonKey));
+    if(index===menuActive) option.classList.add('is-active');
+    const name=document.createElement('span');name.className='po-name';name.textContent=person.name;
+    const sub=document.createElement('span');sub.className='po-sub';sub.textContent=person.subtitle||'';
+    option.append(name,sub);
+    option.addEventListener('click',()=>selectPerson(person));
+    li.append(option);personListEl.append(li);
+  });
+  personEmpty.hidden=items.length>0;
+  personSearch.setAttribute('aria-activedescendant',items.length?'person-option-'+Math.min(menuActive,items.length-1):'');
+  const active=personListEl.querySelector('.person-option.is-active');
+  if(active) active.scrollIntoView({block:'nearest'});
+}
+async function openPersonMenu(){
+  if(!personMenu.hidden) return;
+  await ensurePeople();
+  menuActive=Math.max(0,peopleList.findIndex(person=>person.config===currentPersonKey));
+  personMenu.hidden=false;personButton.setAttribute('aria-expanded','true');
+  personSearch.value='';
+  renderPeople('');
+  personSearch.focus();
+}
+function closePersonMenu(focusButton=true){
+  if(personMenu.hidden) return;
+  personMenu.hidden=true;personButton.setAttribute('aria-expanded','false');
+  if(focusButton) personButton.focus();
+}
+async function loadConfigFromPath(path,label){
+  try{
+    const response=await fetch(path);
+    if(!response.ok) throw Error('HTTP '+response.status);
+    const data=await response.json();
+    const dir=path.slice(0,path.lastIndexOf('/')+1);
+    for(const [key,src] of Object.entries(data.avatars??{}))
+      if(typeof src==='string' && !/^(data:|https?:|\/)/.test(src)) data.avatars[key]=dir+src;
+    el('config').value=JSON.stringify(data,null,2);
+    load(data);
+    currentPersonKey=path;
+    el('personLabel').textContent=label||data.person;
+    const next='?config='+encodeURIComponent(path);
+    if(location.search!==next) history.replaceState(null,'',next);
+    return true;
+  }catch(error){
+    el('message').textContent='配置读取失败：'+error.message;
+    return false;
+  }
+}
+function selectPerson(person){
+  closePersonMenu(false);
+  loadConfigFromPath(person.config,person.name);
+}
+personButton.addEventListener('click',()=>{ if(personMenu.hidden) openPersonMenu(); else closePersonMenu(); });
+personButton.addEventListener('keydown',event=>{
+  if(event.key==='ArrowDown'||event.key==='Enter'||event.key===' '){event.preventDefault();openPersonMenu();}
+});
+personSearch.addEventListener('input',()=>{menuActive=0;renderPeople(personSearch.value);});
+personSearch.addEventListener('keydown',event=>{
+  const items=filteredPeople(personSearch.value);
+  if(event.key==='Escape'){event.preventDefault();closePersonMenu();}
+  else if(event.key==='ArrowDown'){event.preventDefault();menuActive=Math.min(menuActive+1,Math.max(0,items.length-1));renderPeople(personSearch.value);}
+  else if(event.key==='ArrowUp'){event.preventDefault();menuActive=Math.max(menuActive-1,0);renderPeople(personSearch.value);}
+  else if(event.key==='Enter'){event.preventDefault();const person=items[Math.min(menuActive,items.length-1)];if(person) selectPerson(person);}
+});
+document.addEventListener('click',event=>{ if(!personSwitcher.contains(event.target)) closePersonMenu(false); });
+
+const params=new URLSearchParams(location.search);
+const configPath=params.get('config');
+function startExample(){
+  el('config').value=example;
+  load(JSON.parse(example));
+  currentPersonKey='人物/周星驰/人物.json';
+  el('personLabel').textContent=config.person;
+  if(params.has('play') && !reduced.matches){selectTime(0);setPlaying(true);}
+}
+if(configPath){
+  loadConfigFromPath(configPath).then(ok=>{
+    if(!ok){startExample();return;}
+    if(params.has('play') && !reduced.matches){selectTime(0);setPlaying(true);}
+  });
+}else startExample();
+
+window.captureLifeK = async () => {
+  setPlaying(false);
+  setClean(true);
+  selectTime(0);
+  const audio=await KPlayback.unlock();
+  const musicLoop=await BeatMusic.prepare(audio.context);
+  if(config.profile==='beat')await Tape.ready();
+  const destination=audio.context.createMediaStreamDestination();
+  const framer=createVideoFramer(canvas);
+  framer.draw();
+  const stream=framer.canvas.captureStream(30);
+  stream.addTrack(destination.stream.getAudioTracks()[0]);
+  const mimeType=['video/webm;codecs=vp9,opus','video/webm;codecs=vp8,opus'].find(type=>MediaRecorder.isTypeSupported(type));
+  if(!mimeType) {
+    stream.getTracks().forEach(track=>track.stop());
+    throw new Error('浏览器不支持 WebM 录制');
+  }
+  const recorder=new MediaRecorder(stream,{mimeType,videoBitsPerSecond:1850000,audioBitsPerSecond:128000});
+  const chunks=[];
+  const file=new Promise((resolve,reject)=>{
+    recorder.ondataavailable=event=>{if(event.data.size) chunks.push(event.data);};
+    recorder.onerror=event=>reject(event.error);
+    recorder.onstop=()=>resolve(new Blob(chunks,{type:mimeType}));
+  });
+  let frame;
+  try {
+    const start=audio.context.currentTime+.055;
+    recorder.start(1000);
+    stopBeatAudio=BeatMusic.schedule(audio.context,musicLoop,audio.buffers,config,nodes,destination,start,0,1,config.profile==='beat');
+    if(config.profile!=='beat') for(const node of nodes) {
+      if(node.delta) KPlayback.playCue(audio,node,effects.volume,destination,start+KPlayback.cueTime(node));
+    }
+    function recordFrame() {
+      const elapsed=audio.context.currentTime-start;
+      selectTime(elapsed);
+      framer.draw();
+      if(elapsed>=config.duration) recorder.stop();
+      else frame=requestAnimationFrame(recordFrame);
+    }
+    frame=requestAnimationFrame(recordFrame);
+    return await file;
+  } finally {
+    cancelAnimationFrame(frame);
+    KPlayback.stopCues();
+    stopBeatAudio?.();stopBeatAudio=null;
+    stream.getTracks().forEach(track=>track.stop());
+  }
+};
+</script>
+<script src="export.js"></script>
+<style id="embed-css">
+  body.embed{--page:#0a0b0d;--surface:#121317;--line:rgba(255,255,255,.08);--ink:#edeef0;--muted:#8a8f98;
+    background:#0a0b0d;overflow:hidden;overscroll-behavior:none}
+  body.embed header,body.embed aside,body.embed .marker,body.embed #leave{display:none!important}
+  body.embed .workspace{display:flex;flex-direction:column;height:100dvh;max-width:none;margin:0}
+  body.embed .main{flex:1;min-height:0;display:flex;flex-direction:column;padding:0;gap:0;
+    background:none;place-content:initial;align-content:initial;justify-items:stretch}
+  body.embed .stage{flex:1;min-height:0;width:100%;height:auto;aspect-ratio:auto;border:0;box-shadow:none;
+    background:transparent;display:flex;align-items:center;justify-content:center;padding:10px}
+  body.embed .stage canvas{height:100%;width:auto;max-width:100%;object-fit:contain;
+    border:1px solid rgba(255,255,255,.08);border-radius:4px;background:#090b0f}
+  body.embed .transport{width:100%;max-width:none;padding:10px 14px 12px;gap:9px;
+    background:#0a0b0d;border-top:1px solid rgba(255,255,255,.08);flex:none}
+  body.embed .clock{color:#8a8f98}
+  body.embed button,body.embed select{border-radius:4px;border:1px solid rgba(255,255,255,.12);
+    background:#121317;color:#edeef0;font-size:13px;padding:7px 12px}
+  body.embed button:hover,body.embed select:hover{border-color:rgba(255,255,255,.28);background:#17191e}
+  body.embed .primary,body.embed button[aria-pressed="true"]{background:rgba(124,255,107,.1);
+    border-color:#7cff6b;color:#7cff6b;font-weight:600}
+  body.embed input[type=range]{accent-color:#7cff6b}
+  body.embed button:focus-visible,body.embed input:focus-visible{outline:1px solid #7cff6b;outline-offset:2px}
+  body.embed .stage{position:relative}
+  @media(max-width:640px){body.embed .transport{padding:8px 10px 10px}body.embed button,body.embed select{padding:6px 9px;font-size:12px}}
+</style>
+<script>
+(function(){
+  var p=new URLSearchParams(location.search);
+  if(!p.has('embed') && window.name!=='kline-embed')return;
+  document.documentElement.classList.add('embed-mode');
+  function ready(){document.body.classList.add('embed');}
+  if(document.body)ready();else document.addEventListener('DOMContentLoaded',ready);
+  function post(msg){try{parent.postMessage(msg,'*');}catch(e){}}
+  window.addEventListener('load',function(){post({type:'kline-ready'});});
+  window.addEventListener('message',async function(e){
+    var d=e.data||{};
+    if(d.type==='export'){
+      post({type:'kline-export-start'});
+      try{
+        if(typeof window.captureLifeK!=='function')throw new Error('exporter unavailable');
+        var blob=await window.captureLifeK();
+        var url=URL.createObjectURL(blob);
+        var a=document.createElement('a');
+        a.href=url;a.download='life-kline-'+Date.now()+'.webm';
+        document.body.appendChild(a);a.click();a.remove();
+        setTimeout(function(){URL.revokeObjectURL(url);},8000);
+        post({type:'kline-export-done'});
+      }catch(err){post({type:'kline-export-error',message:String((err&&err.message)||err)});}
+    }
+    if(d.type==='play'&&typeof window.__klinePlay==='function')window.__klinePlay();
+  });
+})();
+</script>
+
+</html>
