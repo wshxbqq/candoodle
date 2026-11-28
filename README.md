@@ -14,6 +14,12 @@ Candoodle 是一个开源的 AI 图形游乐场。首页有三个入口：
 
 站点本身是播放器：不存视频，只存几 KB 的 JSON / SVG。导出视频在用户浏览器里完成，服务器不参与渲染。
 
+## 给 Candoodle 留一行
+
+如果你用 Candoodle 做了视频，分享时方便的话，欢迎在片尾或简介里提一句。看到自己做的小工具出现在你的作品里，我会很开心。
+
+> 本视频使用 wshxbqq 开源的 Candoodle 制作 · [github.com/wshxbqq/candoodle](https://github.com/wshxbqq/candoodle)
+
 ## 功能
 
 - 人生 K 线：14–22 个节点、阶段、人物海报、K 线动画、事件账本、全景收尾。
